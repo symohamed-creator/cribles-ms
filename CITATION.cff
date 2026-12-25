@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Pour citer ces programmes, citez l'article « Les cribles MS » et ce dépôt."
+title: "Les cribles MS : programmes"
+type: software
+authors:
+  - family-names: Sy
+    given-names: Mohamed
+    email: mohamedeosy@gmail.com
+license: MIT
+repository-code: "https://github.com/symohamed-creator/cribles-ms"
+keywords:
+  - nombres premiers
+  - crible
+  - cribles MS

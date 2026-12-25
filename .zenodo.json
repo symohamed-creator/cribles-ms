@@ -1,0 +1,24 @@
+{
+  "title": "Les cribles MS : programmes",
+  "upload_type": "software",
+  "description": "<p>Programmes qui produisent les mesures, tableaux et figures de l'article « Les cribles MS : les nombres premiers en colonnes » et de ses textes compagnons (dossier technique, Collatz vu depuis la racine, Addition et multiplication, note sur la règle du gardien). Les cribles MS rangent les entiers dans les colonnes d'une roue de largeur N = 2 × 3 × 5 × … (MS-6, MS-30, MS-210…). Les programmes en C et en Python mesurent variances et covariances entre colonnes (règle du gardien), loi de Legendre, jumeaux et Sophie Germain, Brocard des rayons, test de la roue, Goldbach en colonnes, et leurs analogues dans F_q[t]. Ce sont des observations sur des bornes finies.</p>",
+  "creators": [
+    {
+      "name": "Sy, Mohamed"
+    }
+  ],
+  "license": "MIT",
+  "language": "fra",
+  "keywords": [
+    "nombres premiers",
+    "crible",
+    "cribles MS",
+    "roue",
+    "classes résiduelles",
+    "séries singulières",
+    "Hardy-Littlewood",
+    "Collatz",
+    "prime numbers",
+    "sieve"
+  ]
+}
