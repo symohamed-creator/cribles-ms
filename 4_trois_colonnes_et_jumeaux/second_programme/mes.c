@@ -1,0 +1,14 @@
+// mes.c — moments d'ordre 1, 2, 3 des comptes de premiers par colonne, roues 78 et 102, blocs de 12 tours alignes.
+
+#include <stdio.h>
+
+#include <stdlib.h>
+
+#include <string.h>
+
+#include <math.h>
+
+#include <stdint.h>
+
+#define SEG (15912L*16)
+static int gcd(int a,int b){while(b){int t=a%b;a=b;b=t;}return a;} typedef struct { int N,BL,nb,k; int map[128]; uint64_t S1[2][16],S2[2][16] [16],*S3[2]; int nt; } W; static void init(W*w,int N){ w->N=N; w->BL=12*N; w->nb=SEG/w->BL; int k0=0,k1=0; for(int r=0;r<N;r++){ w->map[r]=-1; if(gcd(r,N)==1){ if(r%6==1) w->map[r]=k0++; else w->map[r]=16+k1++; } } w->k=k0; w->nt=k0*(k0-1)*(k0-2)/6; for(int c=0;c<2;c++) w->S3[c]=calloc(w->nt,8); } static void zero(W*w){ memset(w->S1,0,sizeof w->S1); memset(w->S2,0,sizeof w->S2); for(int c=0;c<2;c++) memset(w->S3[c],0,8*w->nt); } static void acc(W*w,const uint8_t*cnt){ int k=w->k; for(int b=0;b<w->nb;b++){ const uint8_t*x0=cnt+b*32; for(int c=0;c<2;c++){ const uint8_t*x=x0+16*c; uint64_t*s3=w->S3[c]; int t=0; for(int i=0;i<k;i++){ w->S1[c][i]+=x[i]; for(int j=i+1;j<k;j++){ unsigned xy=x[i]*x[j]; w->S2[c][i][j]+=xy; if(xy){ for(int l=j+1;l<k;l++) s3[t++]+=xy*x[l]; } else t+=k-j-1; } } } } } static void dump(FILE*f,W*w,long nblk,double L1,double L3){ fprintf(f,"%d %ld %.12g %.12g",w->N,nblk,L1,L3); int k=w->k; for(int c=0;c<2;c++){ for(int i=0;i<k;i++) fprintf(f," %lu",w->S1[c][i]); for(int i=0;i<k;i++) for(int j=i+1;j<k;j++) fprintf(f," %lu",w->S2[c][i][j]); for(int t=0;t<w->nt;t++) fprintf(f," %lu",w->S3[c][t]); } fprintf(f,"\n"); fflush(f); } int main(int argc,char**argv){ long s0=atol(argv[1]),ns=atol(argv[2]),slab=atol(argv[3]); FILE*f=fopen(argv[4],"w"); int PM=350000; char*c=calloc(PM+1,1); int*pr=malloc(40000*sizeof(int)),np=0; for(int i=3;i<=PM;i+=2) if(!c[i]){ pr[np++]=i; for(long j=(long)i*i;j<=PM;j+=2*i) c[j]=1; } W w78,w102; init(&w78,78); init(&w102,102); zero(&w78); zero(&w102); uint8_t*sv=malloc(SEG/2); uint8_t*c78=malloc(w78.nb*32),*c102=malloc(w102.nb*32); double L1=0,L3=0; long done=0; for(long s=s0;s<s0+ns;s++){ long lo=s*SEG; memset(sv,1,SEG/2); for(int q=0;q<np;q++){ long p=pr[q]; if(p*p>=lo+SEG) break; long st=p*p; if(st<lo){ st=((lo+p-1)/p)*p; if(!(st&1)) st+=p; } for(long j=(st-lo- 1)/2;j<SEG/2;j+=p) sv[j]=0; } memset(c78,0,w78.nb*32); memset(c102,0,w102.nb*32); for(long i=0;i<SEG/2;i++) if(sv[i]){ long o=2*i+1,n=lo+o; int  m=w78.map[n%78]; if(m>=0) c78[(o/936)*32+m]++; m=w102.map[n%102]; if(m>=0) c102[(o/1224)*32+m]++; } acc(&w78,c78); acc(&w102,c102); double l=log(lo+SEG/2.0); L1+=1/l; L3+=1/(l*l*l); done++; if(done==slab||s==s0+ns-1){ dump(f,&w78,done*w78.nb,L1/done,L3/done); dump(f,&w102,done*w102.nb,L1/done,L3/done); zero(&w78); zero(&w102); L1=L3=0; done=0; } } return 0; }   

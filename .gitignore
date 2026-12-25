@@ -1,0 +1,12 @@
+# exécutables et fichiers de compilation
+*.o
+*.out.bin
+a.out
+*.exe
+# Python
+__pycache__/
+*.pyc
+.venv/
+# systèmes
+.DS_Store
+Thumbs.db

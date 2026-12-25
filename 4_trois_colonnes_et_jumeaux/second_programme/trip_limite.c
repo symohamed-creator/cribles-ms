@@ -1,0 +1,8 @@
+// trip.c — kappa (3e cumulant / moyenne * ln^2 x) entre trois colonnes a,b,c d'une roue N (6 | N), limite H grand.
+
+#include <stdio.h>
+
+#include <stdlib.h>
+
+#include <math.h>
+typedef long double R; static long gcdl(long a,long b){while(b){long t=a%b;a=b;b=t;}return a;} int main(int argc,char**argv){ long N=atol(argv[1]),H=atol(argv[2]); int a=atoi(argv[3]),b=atoi(argv[4]),c=atoi(argv[5]); int *spf=calloc(H+1,sizeof(int)); double *A=malloc((H+1)*8),*G=malloc((H+1)*8),*B=malloc((H+1)*8); for(long i=2;i<=H;i++) if(!spf[i]) for(long j=i;j<=H;j+=i) if(!spf[j]) spf[j]=i; A[1]=G[1]=B[1]=1; for(long n=2;n<=H;n++){int p=spf[n]; long m=n/p; while(m%p==0)m/=p; double x=1,g=1,bb=1; if(N%p){x=(p-2.0)/(p-3.0); g=(p-1.0)/(p-2.0); bb=(p-1.0)*(p-3.0)*(p- 3.0)/((p-2.0)*(p-2.0)*(p-2.0));} A[n]=A[m]*x; G[n]=G[m]*g; B[n]=B[m]*bb;} R C2=0.66016181584686957392781211001455577843L, C3=0.63516635460427120720669659127252241734L; long phi=N; for(long p=2,M=N;p<=M;p++) if(M%p==0){ while(M%p==0)M/=p; phi=phi/p*(p-1); if(p>=3) C2/=(1-1.0L/((p-1)*(p-1))); if(p>=5) C3/=((R)p*p*(p-3))/((R)(p-1)*(p-1)* (p-1)); } double c2=C2,c3=C3; double *S=calloc(H+1,8); long r1=((b-a)%N+N)%N, r2=((c-a)%N+N)%N; for(long h1=r1-((H-1+r1)/N)*N; h1<H; h1+=N){ long a1=labs(h1); for(long h2=r2-((H-1+r2)/N)*N; h2<H; h2+=N){ long a2=labs(h2), d=labs(h2-h1); long mx=h1>h2?h1:h2; if(mx<0)mx=0; long mn=h1<h2?h1:h2; if(mn>0)mn=0; long sp=mx-mn; if(sp>=H) continue; long g=gcdl(a1,a2); S[sp]+= c3*A[a1]*A[a2]*A[d]*B[g] - c2*(G[a1]+G[a2]+G[d]) + 2.0; } } R f=(R)N/phi; f*=f; for(long Hp=H/8;Hp<=H;Hp+=H/8){ R s=0; for(long t=1;t<Hp;t++) s+=(R)(Hp-t)*S[t]; printf("%ld:%.4Lf ",Hp,f*s/Hp);} printf("\n"); return 0; }   

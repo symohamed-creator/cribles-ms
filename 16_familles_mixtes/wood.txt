@@ -1,0 +1,7 @@
+tranche 10^0 : n 9 survivants 1 (0.1111, aleatoire 0.0774) prevu 37.282 naif 6.481
+tranche 10^1 : n 90 survivants 4 (0.0444, aleatoire 0.0774) prevu 2.431 naif 5.790
+tranche 10^2 : n 900 survivants 53 (0.0589, aleatoire 0.0774) prevu 4.551 naif 6.463
+tranche 10^3 : n 9000 survivants 554 (0.0616, aleatoire 0.0774) prevu 5.395 naif 6.617
+tranche 10^4 : n 90000 survivants 5849 (0.0650, aleatoire 0.0774) prevu 5.565 naif 6.640
+tranche 10^5 : n 1 survivants 0 (0.0000, aleatoire 0.0774) prevu 0.000 naif 0.000
+TOTAL prevu 55.22 naif 31.99

@@ -1,0 +1,6 @@
+Note de recherche « Covariances entre classes » et ses trois points ouverts (dossier 9.R).
+note_correlations.tex : source LaTeX de la note (pdflatex, deux passes).
+diagQ0.py K : diagonale privée des gardiens dans F_3[T] (théorème F), énumération contre forme close, k = K (utilise classes.py ; K = 10 ≈ 1 min).
+transition.py : profil de Dickman des criblés, ordres 1 et 2, contre les variances exactes de 9.P.2.
+friable.py : G_z(H) sur les Q z-friables contre (1/V) e^{−γ} ∫ρ + c1 ρ(u) (z = 30, 100, 1000).
+sd.py : Selberg–Delange explicite, premiers (κ = 1) et jumeaux (κ = 2), H de 10² à 10⁶.

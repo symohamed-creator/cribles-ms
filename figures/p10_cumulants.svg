@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="700" viewBox="0 0 1700 700" font-family="Helvetica,Arial,sans-serif">
+<rect width="1700" height="700" fill="#fff"/>
+<text x="60.0" y="58.0" font-size="36" font-weight="700" fill="#212529" text-anchor="start">AU-DELÀ DE DEUX COLONNES</text>
+<text x="60.0" y="98.0" font-size="22" font-weight="400" fill="#495057" text-anchor="start">Prévu sous Hardy–Littlewood, mesuré sur les vrais premiers du MS-30.</text>
+<text x="60.0" y="170.0" font-size="29.7" font-weight="700" fill="#212529" text-anchor="start">1.  Trois colonnes à la fois</text>
+<text x="60.0" y="198.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">troisième cumulant κ de quelques triplets : prévu en gris, mesuré en violet</text>
+<polygon points="130,400 350,400 240,280" fill="none" stroke="#5f3dc4" stroke-width="2.4" stroke-opacity="0.7"/>
+<rect x="100.0" y="380.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="131.0" y="407.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">1</text>
+<rect x="320.0" y="380.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="351.0" y="407.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">7</text>
+<rect x="210.0" y="260.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="241.0" y="287.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">17</text>
+<text x="240.0" y="350.0" font-size="18.9" font-weight="400" fill="#495057" text-anchor="middle">0,349</text>
+<text x="240.0" y="370.0" font-size="18.9" font-weight="700" fill="#5f3dc4" text-anchor="middle">0,350</text>
+<polygon points="520,400 740,400 630,280" fill="none" stroke="#5f3dc4" stroke-width="2.4" stroke-opacity="0.7"/>
+<rect x="490.0" y="380.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="521.0" y="407.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">1</text>
+<rect x="710.0" y="380.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="741.0" y="407.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">11</text>
+<rect x="600.0" y="260.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="631.0" y="287.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">13</text>
+<text x="630.0" y="350.0" font-size="18.9" font-weight="400" fill="#495057" text-anchor="middle">0,333</text>
+<text x="630.0" y="370.0" font-size="18.9" font-weight="700" fill="#5f3dc4" text-anchor="middle">0,330</text>
+<polygon points="130,610 350,610 240,490" fill="none" stroke="#5f3dc4" stroke-width="2.4" stroke-opacity="0.7"/>
+<rect x="100.0" y="590.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="131.0" y="617.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">1</text>
+<rect x="320.0" y="590.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="351.0" y="617.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">7</text>
+<rect x="210.0" y="470.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="241.0" y="497.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">13</text>
+<text x="240.0" y="560.0" font-size="18.9" font-weight="400" fill="#495057" text-anchor="middle">0,270</text>
+<text x="240.0" y="580.0" font-size="18.9" font-weight="700" fill="#5f3dc4" text-anchor="middle">0,259</text>
+<polygon points="520,610 740,610 630,490" fill="none" stroke="#5f3dc4" stroke-width="2.4" stroke-opacity="0.7"/>
+<rect x="490.0" y="590.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="521.0" y="617.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">1</text>
+<rect x="710.0" y="590.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="741.0" y="617.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">7</text>
+<rect x="600.0" y="470.0" width="62.0" height="42.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="631.0" y="497.5" font-size="24.3" font-weight="700" fill="#2b8a3e" text-anchor="middle">11</text>
+<text x="630.0" y="560.0" font-size="18.9" font-weight="400" fill="#495057" text-anchor="middle">−0,107</text>
+<text x="630.0" y="580.0" font-size="18.9" font-weight="700" fill="#5f3dc4" text-anchor="middle">−0,116</text>
+<text x="60.0" y="670.0" font-size="20.2" font-weight="700" fill="#212529" text-anchor="start">Sur les 56 triplets, de 10⁹ à 1,2·10¹¹ : 1,000 ± 0,017 fois la prévision.</text>
+<text x="900.0" y="170.0" font-size="29.7" font-weight="700" fill="#212529" text-anchor="start">2.  Les jumeaux ont leur règle</text>
+<text x="900.0" y="198.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">colonnes de jumeaux cousines par 5, de 1 à 40 milliards</text>
+<rect x="900.0" y="270.0" width="90.0" height="56.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="945.0" y="305.9" font-size="29.7" font-weight="700" fill="#2b8a3e" text-anchor="middle">11</text>
+<rect x="1150.0" y="270.0" width="90.0" height="56.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="1195.0" y="305.9" font-size="29.7" font-weight="700" fill="#2b8a3e" text-anchor="middle">17</text>
+<line x1="992" y1="298" x2="1148" y2="298" stroke="#e8590c" stroke-width="4"/>
+<text x="1070.0" y="288.0" font-size="18.9" font-weight="700" fill="#e8590c" text-anchor="middle">par 5</text>
+<text x="1280.0" y="292.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">prévu −0,364</text>
+<text x="1280.0" y="320.0" font-size="21.6" font-weight="700" fill="#e8590c" text-anchor="start">mesuré −0,365 ± 0,019</text>
+<rect x="900.0" y="440.0" width="90.0" height="56.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="945.0" y="475.9" font-size="29.7" font-weight="700" fill="#2b8a3e" text-anchor="middle">11</text>
+<rect x="1150.0" y="440.0" width="90.0" height="56.0" rx="6" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="1195.0" y="475.9" font-size="29.7" font-weight="700" fill="#2b8a3e" text-anchor="middle">29</text>
+<line x1="992" y1="468" x2="1148" y2="468" stroke="#e8590c" stroke-width="4"/>
+<text x="1070.0" y="458.0" font-size="18.9" font-weight="700" fill="#e8590c" text-anchor="middle">par 5</text>
+<text x="1280.0" y="462.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">prévu −0,495</text>
+<text x="1280.0" y="490.0" font-size="21.6" font-weight="700" fill="#e8590c" text-anchor="start">mesuré −0,502 ± 0,013</text>
+<text x="900.0" y="620.0" font-size="20.2" font-weight="400" fill="#212529" text-anchor="start">Un premier ôte deux restes aux jumeaux : pôle double,</text>
+<text x="900.0" y="648.0" font-size="20.2" font-weight="400" fill="#212529" text-anchor="start">la règle des premiers multipliée par ln H ÷ ln x.</text>
+</svg>

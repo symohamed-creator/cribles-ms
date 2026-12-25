@@ -1,0 +1,7 @@
+Brocard des rayons : constante explicite sous Riemann (dossier, 4.C.7) et échantillonnage aux carrés de premiers (4.C.8).
+- constante.py : calcule C(X) dans F(X) <= C(X) ln^2 X (fenêtres proportionnelles, majorant de Beurling-Selberg,
+  décompte explicite des zéros de Trudgian 2014 et de Bennett-Martin-O'Bryant-Rechnitzer 2021).
+  Résultat : C = 16,47 (1e16), 15,97 (1e20), 15,24 (1e30), 14,56 (1e50), 13,94 (1e100).
+- ancre.c : gcc -O3 -o ancre ancre.c -lm ; ./ancre 1e10
+  Pour chaque marche (p^2, q^2), X < p^2 <= 2X, écarts relatifs d sur les deux moitiés et les deux rayons ;
+  imprime somme d^2 (0,34) et somme d^4 (1,7e-5 en 1e11). Si somme d^2 < 1, aucune marche du bloc n'échoue.

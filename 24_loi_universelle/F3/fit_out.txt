@@ -1,0 +1,24 @@
+n=14: pente -0.0694 (1/n = 0.0714), 1/pente = 14.42, beta=1.64, résidu rms 0.0199, max 0.1005, points 304
+  k 1 moy 0.810  min 0.769 max 0.899  N=64  prévu 1-(k+1.64)/n=0.811
+  k 2 moy 0.754  min 0.733 max 0.811  N=64  prévu 1-(k+1.64)/n=0.740
+  k 3 moy 0.682  min 0.659 max 0.703  N=64  prévu 1-(k+1.64)/n=0.669
+  k 4 moy 0.608  min 0.578 max 0.645  N=57  prévu 1-(k+1.64)/n=0.597
+  k 5 moy 0.538  min 0.520 max 0.640  N=36  prévu 1-(k+1.64)/n=0.526
+  k 6 moy 0.467  min 0.452 max 0.502  N=14  prévu 1-(k+1.64)/n=0.454
+  k 7 moy 0.397  min 0.395 max 0.398  N=4  prévu 1-(k+1.64)/n=0.383
+n=15: pente -0.0661 (1/n = 0.0667), 1/pente = 15.13, beta=1.57, résidu rms 0.0171, max 0.0514, points 304
+  k 1 moy 0.823  min 0.786 max 0.881  N=64  prévu 1-(k+1.57)/n=0.828
+  k 2 moy 0.772  min 0.752 max 0.802  N=64  prévu 1-(k+1.57)/n=0.762
+  k 3 moy 0.699  min 0.656 max 0.710  N=64  prévu 1-(k+1.57)/n=0.695
+  k 4 moy 0.631  min 0.610 max 0.660  N=57  prévu 1-(k+1.57)/n=0.628
+  k 5 moy 0.560  min 0.521 max 0.575  N=36  prévu 1-(k+1.57)/n=0.562
+  k 6 moy 0.502  min 0.479 max 0.526  N=14  prévu 1-(k+1.57)/n=0.495
+  k 7 moy 0.436  min 0.434 max 0.441  N=4  prévu 1-(k+1.57)/n=0.428
+n=16: pente -0.0610 (1/n = 0.0625), 1/pente = 16.40, beta=1.64, résidu rms 0.0145, max 0.0536, points 304
+  k 1 moy 0.833  min 0.794 max 0.893  N=64  prévu 1-(k+1.64)/n=0.835
+  k 2 moy 0.784  min 0.770 max 0.805  N=64  prévu 1-(k+1.64)/n=0.773
+  k 3 moy 0.719  min 0.687 max 0.728  N=64  prévu 1-(k+1.64)/n=0.710
+  k 4 moy 0.655  min 0.643 max 0.662  N=57  prévu 1-(k+1.64)/n=0.648
+  k 5 moy 0.596  min 0.588 max 0.643  N=36  prévu 1-(k+1.64)/n=0.585
+  k 6 moy 0.532  min 0.528 max 0.549  N=14  prévu 1-(k+1.64)/n=0.523
+  k 7 moy 0.464  min 0.449 max 0.469  N=4  prévu 1-(k+1.64)/n=0.460

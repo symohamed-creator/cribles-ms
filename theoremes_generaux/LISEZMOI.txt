@@ -1,0 +1,8 @@
+Vérification des théorèmes généraux (dossier technique et article « Addition et multiplication »).
+nt.py : crible jusqu'à 2·10⁶ et petites fonctions arithmétiques.
+v1.py : parties 1 à 5 du dossier (compte de la roue, fille qui meurt, faux amis à deux étages, roue 24).
+v2.py : parties 6, 7 et 9 (colonnes ouvertes, triangle, conservation de la règle du gardien).
+v3.py : partie 8 (rapports des paires (n, n + h)).
+v4.py : section 2 de l'article (Goldbach à la main).
+v5.py : sections 1, 3 et 4 de l'article (principe local, colonnes carrées, formes à une classe).
+Lancer : python3 v1.py (etc.), dans ce dossier.

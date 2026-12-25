@@ -1,0 +1,9 @@
+Loi universelle des covariances (dossier technique, 9.N ; article, partie 10).
+fourier.py : vérifie l'identité du conducteur (1/φ(N)) Σ χ(c) ln cond χ = A(N) ou −Λ(m)/φ(m), pour N ≤ 79 et quelques N jusqu'à 420.
+hcond.c : variance des sommes tordues S_χ par blocs H = 9720, 3240, 1944, 648, premiers de X0 à X1, MS-30.
+  gcc -O3 -march=native -o hcond hcond.c -lm ; ./hcond 1000000000 4000000000   (environ 25 s)
+hcond_out.txt : la sortie utilisée dans le texte.
+F3/ : la même loi dans F₃[T] (dossier 9.N.3). ff3.c (copie du dossier 18) : ./ff3 n hp pour n = 14, 15, 16 et hp = h + 1 = 1..10 (fichiers o<n>_<hp>.txt, environ 8 min sur deux cœurs, non joints).
+spec.py : valeurs propres des 64 caractères modulo T(T−1)(T−2)(T²+1) → spec.json. fit.py : ajustement en k = h + 1 − deg cond → fit_out.txt.
+wcond.c : la même mesure avec trois formes de blocs (net, triangle, sin²), H = 9720 et 3240 : ./wcond 1000000000 3000000000 (≈ 45 s) → wcond_out.txt. Comparée sans paramètre à 1 − ln(2π e^γ H_w / cond χ)/ln x (dossier 9.O.2).
+ssw.py : vérifie le lemme 9.O.1, Σ_{h≠0} r_w(h)(S(h) − 1) = − r_w(0)[ln H + γ + ln 2π + D_w − 1], pour H jusqu'à 4·10⁵ → ssw_out.txt (dernière colonne : écart ÷ r(0) à la formule écrite sans le « − 1 » ; il vaut 1, ce qui confirme ce terme).

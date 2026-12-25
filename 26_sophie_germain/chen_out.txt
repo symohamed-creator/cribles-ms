@@ -1,0 +1,3 @@
+partenaires premiers 56030 ; P2 162216 dont 37712 à facteurs > racine cubique
+parmi premiers + P2 à grands facteurs : 59.8 % premiers, 40.2 % P2
+P2 : 162216, avec un facteur sur chaque rayon : 162216

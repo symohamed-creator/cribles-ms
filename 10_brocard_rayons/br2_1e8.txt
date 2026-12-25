@@ -1,0 +1,6 @@
+p<1e+03 marches 166 echecs 0 ; part maximale de marche necessaire 0.667 (p=5,q=7) ; jumeaux 0.667 (p=5)
+p<1e+04 marches 1227 echecs 0 ; part maximale de marche necessaire 0.024 (p=1877,q=1879) ; jumeaux 0.024 (p=1877)
+p<1e+05 marches 9590 echecs 0 ; part maximale de marche necessaire 0.004 (p=13001,q=13003) ; jumeaux 0.004 (p=13001)
+p<1e+06 marches 78496 echecs 0 ; part maximale de marche necessaire 0.001 (p=101117,q=101119) ; jumeaux 0.001 (p=101117)
+p<1e+07 marches 664577 echecs 0 ; part maximale de marche necessaire 0.000 (p=1071149,q=1071151) ; jumeaux 0.000 (p=1071149)
+FIN p<100000000 marches 5761452 echecs 0 ; pire part 0.000 (p=13468757,q=13468759)

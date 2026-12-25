@@ -1,0 +1,9 @@
+Les égalités de la roue à 8 gardiens (2 à 19) lues modulo un premier extérieur q (dossier 9.W).
+triples8.txt : les 3 649 égalités (produites par abcd.c, dossier 30).
+disc.py : χ²/ddl et Erdős–Turán des restes x = a/c mod q, q de 23 à 400, contre le hasard (moyenne 0,67 contre 1,02).
+ctrl.py : contrôles (paires de S-unités sans équation : 1,01 ; paires distinctes : 0,92 ; c seul : 3,67) et découpage par hauteur (c < q : ≈ 0,5 ; c > q² : ≈ 1).
+sousgr.py : premiers q où les gardiens engendrent un sous-groupe d'indice d ≥ 2 (q = 10 559, 15 791, 18 191, 31 391 : d = 2) ; les égalités tombent toutes dans H ∩ (1 − H), 1/4 des classes.
+crible.c B R : crible des colonnes extérieures avec R premiers d'indice 2 sur toutes les paires (a, c) de S-unités ≤ B ; survivantes par profondeur (B = 10⁸, R = 40 : 12 701 fausses, toutes c − a = u·m²).
+crible2.c : idem, écrit les fausses survivantes (DUMPF=1).
+crible3.c B k d1 d2 … : k premiers pour chaque indice d (10⁸, 12, 2, 3 : 0 fausse sur 19 699 225 paires, 14 s ; 10¹², 12, 2, 3 : 1 fausse accidentelle sur 470 223 764, 10 min).
+Résultats et preuve du « pas de verrou local » (2^(1+kλ) − 1) : dossier 9.W.3.

@@ -1,0 +1,2 @@
+n 13 hp 6 intervalles 2187 irreductibles 122640
+rayonT 61320 61320 rayonQ 61320 61320 rayon3 61236 61404

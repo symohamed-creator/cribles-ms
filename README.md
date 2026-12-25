@@ -1,0 +1,51 @@
+# Les cribles MS — programmes
+
+**Mohamed Sy** · [mohamedeosy@gmail.com](mailto:mohamedeosy@gmail.com) · Instagram [@baach_made_it](https://www.instagram.com/baach_made_it/)
+
+Ce dépôt réunit les programmes qui produisent les mesures, les tableaux et les figures de l'article
+**« Les cribles MS : les nombres premiers en colonnes »**, de son dossier technique et de ses textes compagnons
+(« Collatz vu depuis la racine », « Addition et multiplication », note sur la règle du gardien…).
+
+Les cribles MS rangent les entiers dans les colonnes d'une roue de largeur N = 2 × 3 × 5 × … (MS-6, MS-30, MS-210…).
+Les nombres premiers ne vivent que dans les colonnes ouvertes, et les composés qui s'y glissent sont les *faux amis*.
+Les programmes mesurent ce que ces colonnes disent des premiers : variances et covariances entre colonnes
+(règle du gardien), loi de Legendre, jumeaux et Sophie Germain, Brocard des rayons, test de la roue,
+Goldbach en colonnes, analogues dans les anneaux de polynômes F₂[x], F₃[x]…
+
+> Ce sont des observations sur des bornes finies : elles ne démontrent rien au-delà de ces bornes.
+> Le statut de chaque résultat (démontré, classique, calculé, observé, conjecture) est donné dans l'article.
+
+## Utilisation
+
+Programmes C :
+
+```sh
+gcc -O3 -march=native fichier.c -o fichier -lm      # ajouter -fopenmp quand le programme l'utilise
+```
+
+Scripts Python : Python 3 avec `numpy` (et `matplotlib` pour les figures).
+
+Le détail de chaque programme (ce qu'il calcule, borne par défaut, ligne de commande, partie de l'article)
+est dans **[LISEZMOI.md](LISEZMOI.md)**. Plusieurs dossiers ont aussi leur propre `LISEZMOI`.
+Les fichiers `.txt`, `.log` et `.json` sont les sorties obtenues, gardées pour comparaison.
+
+## Organisation
+
+| Dossiers | Contenu |
+|---|---|
+| `1_colonnes`, `1_crible_et_suite` | statistiques de base des cribles MS, variances et covariances des colonnes |
+| `2_ramanujan_riemann` | marches de l'escalier, sommes de Ramanujan, zéros de zêta (`zeros.txt`) |
+| `3_regle_du_gardien`, `32_annexe_R_preuves_regle_du_gardien` | la règle du gardien (partie 9) et ses vérifications |
+| `4_trois_colonnes_et_jumeaux`, `36`–`38`, `44`, `45` | au-delà de deux colonnes : troisième et quatrième cumulants, jumeaux, loi de Legendre |
+| `5_triangle_et_test_de_la_roue`, `19_course_sur_la_roue` | le triangle de Pascal replié et le test de la roue (partie 7) |
+| `4_familles`, `6_familles_et_colonnes_ouvertes`, `14`–`17` | familles polynomiales et exponentielles, colonnes ouvertes, loi de densité |
+| `7_corps_de_fonctions`, `18`, `20`, `23`, `polynomes_F3`, `50` | les mêmes questions dans F_q[t] |
+| `10`, `33`–`35` | le Brocard des rayons |
+| `26_sophie_germain`, `22_artin_2_3_5` | Sophie Germain, la règle du 2, Artin |
+| `30`, `31`, `42`, `43` | Goldbach en colonnes, abc |
+| `addition_multiplication`, `duel_des_rayons`, `theoremes_generaux` | textes compagnons |
+| `figures` | scripts des figures de l'article |
+
+## Licence
+
+Code sous licence MIT (voir [LICENSE](LICENSE)). Pour citer ce travail, citez l'article « Les cribles MS » et ce dépôt.

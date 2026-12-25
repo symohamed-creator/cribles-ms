@@ -1,0 +1,4 @@
+Sophie Germain, ce qui est démontré (article, partie 5 ; dossier, annexe A5).
+sg.c : constante K_j de la paire (p, 2^j(p+1)−1), j = 1..6, p ≤ 2·10⁶ ; plus petit doublement pour p ≤ 2·10⁵ → sg_out.txt (bitset de 820 Mo / 8).
+chen.c : partenaires 2p+1 premiers ou produits de deux premiers jusqu'à 10⁷ → chen_out.txt.
+p673.py : 2^j·674 − 1 composé pour j < 11 676, premier probable à j = 11 676 → p673.out (quelques minutes).

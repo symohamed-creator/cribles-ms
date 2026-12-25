@@ -1,0 +1,5 @@
+q=5 n=10 h=6 k=1 : 976248 irréductibles, 625 intervalles, moyenne par classe 390.374
+T 1 2 3 -0.383419
+T 1 2 4 -0.053472
+T 1 3 4 -0.053472
+T 2 3 4 -0.383174

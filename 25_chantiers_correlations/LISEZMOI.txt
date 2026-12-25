@@ -1,0 +1,8 @@
+Les quatre chantiers de la théorie des corrélations (dossier technique, 9.P).
+kup.py : lemme de Kuperberg avec un poids (9.P.1) : sommes de séries singulières par classe modulo 30, blocs net, triangle, sin² → kup_out.txt.
+farey.py : identité exacte des criblés (9.P.2), comparée à la variance directe sur une période (z = 13).
+crible.py, crible2.py : la loi des criblés et sa plage H ≤ z (z = 10³, 10⁴, 10⁵ ; H jusqu'à 10⁷) → crible_out.txt, crible2_out.txt (constante κ).
+beta.py (q = 3), betaq.py q K (q = 5, 7) : somme exacte S_k des séries singulières sur un sous-espace de F_q[T] (9.P.3) → beta_S*.json ; S_k = −(k + 1/(q−1)).
+skproof.py : forme exacte de S_k (9.P.5), S_k = 1 − C Σ_F min(1, q^k/|F|)/Φ₂(F), comparée à l'énumération de beta.py.
+classes.py K : terme du conducteur classe par classe dans F_3[T] (9.P.6) → classes9.txt, classes10.txt.
+lerchF.py : identité de Lerch des polynômes (9.P.7, étape 6), G(M) = Φ(M)/(q−1) − Λ(M), vérifiée par énumération.

@@ -1,0 +1,407 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{babel}
+\babelprovide[import,main]{french}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theoreme}{Théorème}
+\renewcommand{\thetheoreme}{\Alph{theoreme}}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemme}[proposition]{Lemme}
+\newtheorem{corollaire}[proposition]{Corollaire}
+\theoremstyle{definition}
+\newtheorem{definition}[proposition]{Définition}
+\theoremstyle{remark}
+\newtheorem{remarque}[proposition]{Remarque}
+
+\newcommand{\Sing}{\mathfrak{S}}
+\newcommand{\Fq}{\mathbb{F}_q}
+\newcommand{\cond}{\operatorname{cond}}
+\newcommand{\pgcd}{\operatorname{pgcd}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\E}{\mathbb{E}}
+
+\title[Covariances entre classes]{Les colonnes se parlent : une forme close des covariances entre classes de résidus, et trois théorèmes dans $\Fq[T]$}
+\author{Mohamed Sy}
+\date{24 décembre 2026. Version de travail, à relire}
+
+\begin{document}
+
+\begin{abstract}
+On compte les nombres premiers dans des blocs de longueur $H$, tordus par un caractère de Dirichlet $\chi$ modulo $N$, avec un poids $w$ quelconque. Au niveau des séries singulières de Hardy et Littlewood, on montre que la variance, rapportée à sa valeur poissonnienne, vaut
+\[
+\lambda(\chi)=1-\frac{1}{\ln x}\,\ln\!\Big(\frac{2\pi e^{\gamma}H_w}{\cond\chi}\Big),\qquad H_w=H\,e^{D_w},
+\]
+où $D_w$ ne dépend que de la forme du poids. Cette formule réunit trois résultats classiques (Montgomery–Soundararajan, Fiorilli–Martin, Kuperberg) en une seule loi, sans paramètre libre. Elle contient la « règle du gardien » entre colonnes cousines, et elle suit 80 valeurs propres mesurées sur les vrais premiers à $10^{-3}$ près. On en tire une identité exacte pour les entiers criblés, une loi de dimension pour les familles (jumeaux compris), un profil de Dickman pour les criblés au-delà de $z$, et, dans $\Fq[T]$ à $q$ impair fixé, trois théorèmes sans hypothèse : la somme des séries singulières sur un sous-espace vaut $-(k+1/(q-1))$, la diagonale privée des gardiens a une forme close analogue, et la covariance entre classes est donnée par une identité de Möbius de type Lerch ; la loi en découle pour tout caractère. Pour les vrais premiers, tout reste conditionnel à une forme moyenne de Hardy--Littlewood, équivalente à la corrélation des paires des zéros.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction et énoncés}
+
+Rangeons les entiers en colonnes modulo $N$ et comptons, dans chaque bloc $]t,t+H]$, les nombres premiers de chaque colonne $a$, premiers à $N$. Les comptes fluctuent d'un bloc à l'autre, et ils ne fluctuent pas indépendamment. Deux colonnes dont les résidus ne diffèrent que modulo un seul premier $q\mid N$ (deux \emph{cousines}) se compensent légèrement. Deux colonnes qui diffèrent modulo deux premiers s'ignorent au premier ordre. Le calcul qui porte ce phénomène est connu : c'est une somme de séries singulières le long d'une progression arithmétique, évaluée par Kuperberg~\cite{Kup}. Fiorilli et Martin~\cite{FM} ont relié ces quantités aux conducteurs des caractères. Pour le cas $N=1$, la variance dans les intervalles courts est celle de Montgomery et Soundararajan~\cite{MS}.
+
+Ce texte assemble ces ingrédients en une seule formule fermée, pour tout module, tout caractère et toute forme de bloc. Il en tire des conséquences pour les criblés, les familles et les polynômes.
+
+\subsection*{Notations}
+On note $\Sing(h)$ la série singulière des paires ($\Sing(h)=0$ pour $h$ impair) et $\Sing^{(N)}(h)$ la même série privée des facteurs locaux des premiers divisant $N$, normalisée de moyenne~$1$. Un \emph{poids} est une fonction $w$ à variation bornée sur $[0,1]$. On pose $r(h)=\sum_t w(t/H)\,w((t+h)/H)$, $\rho(u)=r(uH)/r(0)$ et
+\[
+D_w=\int_0^1 \ln u\; d\big(-\rho(u)\big).
+\]
+Pour le bloc net $w=\mathbf 1$, on a $\rho(u)=1-u$ et $D_w=-1$. Pour un bloc triangulaire, $D_w=-1{,}1402$ ; pour $w(u)=\sin^2(\pi u)$, $D_w=-1{,}2535$. On note $A(N)=\ln N-\sum_{q\mid N}\frac{\ln q}{q-1}$.
+
+Pour un caractère $\chi$ modulo $N$, on pose $S_\chi=\sum_n w((n-t)/H)\,\chi(n)\mathbf 1_{\mathcal P}(n)$, recentrée pour $\chi=\chi_0$, et l'on note $\lambda(\chi)$ le rapport $\Var S_\chi/\E S_{\chi_0}$ lorsque $t$ parcourt $[x,2x]$.
+
+\begin{theoreme}[forme close, ordre deux]\label{thA}
+Au niveau des séries singulières, c'est-à-dire en remplaçant chaque densité de paires par le modèle de Hardy--Littlewood, on a pour $H\to\infty$, $N/H\to0$ :
+\[
+\lambda(\chi)=1-\delta\,\ln\!\Big(\frac{2\pi e^{\gamma}H e^{D_w}}{\cond\chi}\Big)+o(\delta),\qquad \delta=\frac1{\ln x}.
+\]
+Pour les nombres premiers, cette asymptotique vaut sous l'hypothèse de Riemann pour les caractères modulo $N$ et sous la forme moyenne de Hardy--Littlewood \textup{(H2)} de la section~\ref{secH2}.
+\end{theoreme}
+
+\begin{theoreme}[criblés, identité exacte]\label{thB}
+Pour les entiers sans facteur premier $\le z$, l'origine $t$ étant tirée uniformément sur une période, on a l'identité exacte \eqref{farey}. La loi du théorème~\ref{thA}, avec $\delta=V(z)=\prod_{p\le z}(1-1/p)$, vaut pour $H\le z$. Au-delà, elle suit le profil de Dickman du théorème~\ref{thG}.
+\end{theoreme}
+
+\begin{theoreme}[familles, dimension]\label{thC}
+Pour une famille définie par des résidus permis $A_q$ modulo chaque premier, de dimension $\kappa$, la variance par blocs vaut exactement \eqref{famille}. Au premier ordre, elle s'écrit $1-(\ln H/\ln x)^{\kappa}/\kappa!$ : la constante de Hardy--Littlewood disparaît.
+\end{theoreme}
+
+\begin{theoreme}[$\Fq{[T]}$, somme sur un sous-espace]\label{thD}
+Soit $q$ impair et $V_k=\{g\in\Fq[T]:\deg g<k\}$. Alors
+\[
+\sum_{0\ne g\in V_k}\big(\Sing(g)-1\big)=1-C\sum_{F}\frac{\mu^2(F)}{\Phi_2(F)}\min\!\Big(1,\frac{q^k}{|F|}\Big)=-\Big(k+\frac1{q-1}\Big)+O\big(q^{-k/2+\varepsilon}\big).
+\]
+\end{theoreme}
+
+\begin{theoreme}[$\Fq{[T]}$, classes]\label{thE}
+Soit $Q_0$ sans facteur carré, $c\not\equiv0\pmod{Q_0}$ et $M=Q_0/\pgcd(c,Q_0)$. Alors
+\[
+\sum_{\substack{g\in V_k\\ g\equiv c\ (Q_0)}}\big(\Sing^{(Q_0)}(g)-1\big)=-\frac{\Phi(Q_0)}{|Q_0|}\,\frac{\Lambda(M)}{\Phi(M)}+O\big(q^{-(k-\deg Q_0)/2+\varepsilon}\big).
+\]
+\end{theoreme}
+
+\begin{theoreme}[$\Fq{[T]}$, diagonale]\label{thEp}
+Avec les mêmes notations, posons $\delta_0=\Phi(Q_0)/|Q_0|$ et $A(Q_0)=\deg Q_0-\sum_{P\mid Q_0}\deg P/(|P|-1)$. Alors
+\[
+\sum_{\substack{0\ne g\in V_k\\ Q_0\mid g}}\big(\Sing^{(Q_0)}(g)-1\big)=1-\delta_0\Big(k+\frac{q}{q-1}-A(Q_0)\Big)+O\big(q^{-(k-\deg Q_0)/2+\varepsilon}\big).
+\]
+\end{theoreme}
+
+\begin{corollaire}
+Au niveau des séries singulières, la loi $\lambda(\chi)=1-\delta\big(k-\deg\cond\chi+\tfrac{q}{q-1}\big)$, avec $\delta=1/n$, vaut dans $\Fq[T]$ à tout $q$ impair fixé, pour tout caractère $\chi$ modulo $Q_0$ sans facteur carré. La parité de $\chi$ n'y intervient pas.
+\end{corollaire}
+
+Le tableau~\ref{tab:statuts} résume les statuts.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Énoncé & Statut & Vérification numérique\\
+\midrule
+Lemme \ref{lem:cond} (conducteur) & classique \cite{FM}, preuve élémentaire & $3\cdot10^{-14}$, $N\le 420$\\
+Prop.~\ref{prop:MSw} (MS pondéré) & démontré à partir de \cite{MS} & $10^{-4}$, $H\le4\cdot10^5$\\
+Prop.~\ref{prop:Kw} (Kuperberg pondéré) & démontré à partir de \cite{Kup} & $0{,}3\,\%$, $H\le3\cdot10^5$\\
+Théorème \ref{thA}, premiers & conditionnel (H2) & $80$ valeurs propres, $10^{-3}$\\
+Théorème \ref{thB} & identité : théorème ; plage : à relire & $10^{-15}$ ; $z\le10^5$\\
+Théorème \ref{thC} & criblés : théorème ; familles : conditionnel & jumeaux : $0{,}5\,\%$\\
+Théorèmes \ref{thD}, \ref{thE}, \ref{thEp} & démontrés, à relire & $10^{-6}$ ; $10^{-3}$ ; $10^{-6}$\\
+Corollaire & démontré, à relire & $1\,920$ val. propres, $3\cdot10^{-3}$\\
+Théorème \ref{thG} (transition) & démontré, à relire & $\le1{,}1\,V/\ln z$\\
+Lemme~\ref{lem:SD} (Selberg--Delange) & démontré, à relire & $\le3{,}5/\sqrt H$\\
+\bottomrule
+\end{tabular}
+\caption{Statuts.}\label{tab:statuts}
+\end{table}
+
+\section{L'identité du conducteur}
+
+\begin{lemme}\label{lem:cond}
+Pour tout $N\ge3$ et toute unité $c$ modulo $N$, avec $m=N/\pgcd(c-1,N)$,
+\[
+\frac1{\varphi(N)}\sum_{\chi\bmod N}\chi(c)\ln\cond\chi=\begin{cases}A(N)&\text{si }c\equiv1,\\[2pt]-\dfrac{\Lambda(m)}{\varphi(m)}&\text{sinon.}\end{cases}
+\]
+\end{lemme}
+
+\begin{proof}
+Écrivons $N=\prod q^{k_q}$ et $\chi=\prod\chi_q$, de sorte que $\ln\cond\chi=\sum_q\ln\cond\chi_q$. Dans la somme, le terme attaché à $q$ est multiplié par $\prod_{q'\ne q}\sum_{\chi_{q'}}\chi_{q'}(c)$, qui vaut $\varphi(q'^{k_{q'}})$ si $c\equiv1\pmod{q'^{k_{q'}}}$ et $0$ sinon. Seules subsistent les unités $c$ qui ne diffèrent de $1$ qu'en un seul premier $q$. Pour celles-ci, posons $S_j=\sum_{\chi\bmod q^j}\chi(c)$, qui vaut $\varphi(q^j)$ si $c\equiv1\pmod{q^j}$ et $0$ sinon. Les caractères de conducteur $q^j$ contribuent $S_j-S_{j-1}$, d'où, par télescopage,
+\[
+\sum_{\chi\bmod q^{k}}\chi(c)\ln\cond\chi=\ln q\Big(kS_k-\sum_{j<k}S_j\Big).
+\]
+Si $c\equiv1\pmod{q^i}$ exactement, avec $i<k$, il reste $-\ln q\sum_{j\le i}\varphi(q^j)=-q^i\ln q$. En divisant par $\varphi(q^k)$, on obtient $-\ln q/\varphi(q^{k-i})=-\Lambda(m)/\varphi(m)$. Le cas $c\equiv1$ se traite de la même façon.
+\end{proof}
+
+\begin{remarque}
+C'est la forme élémentaire de la formule de Lerch $\ln\Phi_m(1)=\Lambda(m)$ qu'utilise Kuperberg. L'hypothèse « sans facteur carré » y est inutile.
+\end{remarque}
+
+\section{Deux sommes de séries singulières pondérées}
+
+\begin{proposition}[Montgomery--Soundararajan pondéré]\label{prop:MSw}
+Pour tout poids $w$,
+\[
+\sum_{h\ne0}r(h)\big(\Sing(h)-1\big)=-r(0)\big[\ln H+\gamma+\ln2\pi+D_w-1\big]+O\big(H^{1/2+\varepsilon}\big).
+\]
+\end{proposition}
+
+\begin{proof}
+Montgomery et Soundararajan~\cite{MS} montrent que $T(y)=\sum_{1\le h\le y}(y-h)\Sing(h)=\tfrac12y^2-\tfrac12y\ln y+\tfrac12(1-\gamma-\ln2\pi)y+O(y^{1/2+\varepsilon})$. Posons $\widetilde T(y)=T(y)-y(y-1)/2$, qui correspond à $\Sing-1$. La fonction $r$ est lipschitzienne, $r'$ est à variation bornée et $r(H)=0$. Deux sommations par parties donnent
+\[
+\sum_{h\ge1}r(h)\big(\Sing(h)-1\big)=-r'(H)\widetilde T(H)+\int_0^H\widetilde T(y)\,dr'(y).
+\]
+On y porte la formule de $T$ ; la partie linéaire de $\widetilde T$ est $\tfrac12(2-\gamma-\ln2\pi)y$. Le terme $-\tfrac12y\ln y$ donne $-\tfrac12 r(0)(\ln H+D_w+1)$, par la définition de $D_w$ et le changement d'échelle $y=uH$. Le terme linéaire donne $-\tfrac12r(0)(\gamma+\ln2\pi-2)$, car un terme $cy$ contribue $c\,r(0)$ (calcul de la proposition suivante). Le reste est $O(H^{1/2+\varepsilon})$. On double pour $h<0$.
+\end{proof}
+
+\begin{proposition}[Kuperberg pondéré]\label{prop:Kw}
+Pour $c\not\equiv0\pmod N$ et $m=N/\pgcd(c,N)$,
+\[
+\sum_{\substack{h\ne0\\ h\equiv c\ (N)}}r(h)\big(\Sing^{(N)}(h)-1\big)=-r(0)\,\frac{\varphi(N)}{N}\,\frac{\Lambda(m)}{\varphi(m)}+O\big(r(0)H^{-1/2+\varepsilon}\big).
+\]
+\end{proposition}
+
+\begin{proof}
+Soit $a(h)=\Sing^{(N)}(h)-1$ sur la classe $c$, et $T(y)=\sum_{0<h<y,\,h\equiv c}(y-h)a(h)$. Le lemme 3.1 de~\cite{Kup} s'écrit $T(y)=-\kappa y+O(y^{1/2+\varepsilon})$, avec $\kappa=\tfrac12\frac{\varphi(N)}{N}\frac{\Lambda(m)}{\varphi(m)}$ pour chaque signe de $h$. Il n'y a pas de terme en $y\ln y$, car $c\not\equiv0$. Comme dans la preuve précédente,
+\[
+\sum_{h>0}r(h)a(h)=-r'(H)T(H)+\int T\,dr'.
+\]
+Avec $T(y)=-\kappa y$, ceci vaut $\kappa Hr'(H)-\kappa\big([yr']_0^H-\int_0^Hr'\big)=-\kappa r(0)$. Le reste est $\int O(y^{1/2+\varepsilon})|dr'|=O(r(0)H^{-1/2+\varepsilon})$, car $r'$ est de taille $r(0)/H$.
+\end{proof}
+
+Ainsi, hors de la diagonale, la forme du bloc ne compte pas : elle n'intervient que par $D_w$, sur la diagonale.
+
+\section{Preuve du théorème \ref{thA}}
+
+Notons $X_a$ le compte pondéré des premiers de la colonne $a$, $\mu$ sa moyenne, et $K(a,b)=\operatorname{Cov}(X_a,X_b)/\mu$. Au niveau des séries singulières, $K(a,b)$ ne dépend que de $c=b/a$, parce que $\pgcd(b-a,N)=\pgcd(c-1,N)$ pour des unités. Par la proposition~\ref{prop:Kw}, appliquée avec la normalisation de Hardy--Littlewood restreinte aux colonnes,
+\[
+K(c)=-\delta\,\frac{\Lambda(m)}{\varphi(m)}\qquad(c\ne1).
+\]
+La somme $S_\chi=\sum_a\chi(a)X_a$ a pour variance $\mu\varphi(N)\sum_cK(c)\chi(c)$ et pour moyenne $\E S_{\chi_0}=\varphi(N)\mu$. D'où $\lambda(\chi)=\sum_cK(c)\chi(c)$.
+
+Pour $\chi=\chi_0$, $S_{\chi_0}$ est le compte total des premiers premiers à $N$. Les premiers divisant $N$ étant en nombre fini, la proposition~\ref{prop:MSw} donne
+\[
+\lambda(\chi_0)=1+\delta\Big[\frac1{r(0)}\sum_{h\ne0}r(h)(\Sing(h)-1)-1\Big]=1-\delta\ln\big(2\pi e^\gamma He^{D_w}\big).
+\]
+Le « $-1$ » de la proposition et celui qui vient du carré de la moyenne (le terme $h=0$) se compensent exactement. On n'a donc pas besoin d'un lemme séparé pour la diagonale : $K(1)=\lambda(\chi_0)-\sum_{c\ne1}K(c)$. Par le lemme~\ref{lem:cond} et l'inversion de Fourier,
+\[
+\sum_{c\ne1}\frac{\Lambda(m)}{\varphi(m)}=A(N),\qquad \sum_{c\ne1}\frac{\Lambda(m)}{\varphi(m)}\chi(c)=A(N)-\ln\cond\chi.
+\]
+D'où $\lambda(\chi)=\lambda(\chi_0)+\delta\big(A(N)-A(N)+\ln\cond\chi\big)=\lambda(\chi_0)+\delta\ln\cond\chi$, ce qui est le théorème~\ref{thA}. \qed
+
+\begin{remarque}[localité]
+Comme $\ln\cond\chi=\sum_q\ln\cond\chi_q$, la matrice $K$ est une somme de contributions locales, chacune portée par les seules cousines par $q$. À l'ordre deux, chaque gardien agit seul. À l'ordre trois, cette localité se brise : trois colonnes séparées deux à deux par deux gardiens n'ont aucune covariance, mais un troisième cumulant non nul, qui fait intervenir des sommes de Legendre à trois termes.
+\end{remarque}
+
+\section{La forme moyenne de Hardy--Littlewood}\label{secH2}
+
+Pour les vrais premiers, il faut que la somme pondérée $\sum_hr(h)R(h)$ des écarts au modèle soit négligeable devant $r(0)x/\ln^3x$, classe par classe. C'est l'hypothèse (H2). Sous l'hypothèse de Riemann, Goldston et Montgomery~\cite{GM} ont montré que l'asymptotique de la variance des premiers dans les intervalles courts équivaut à la conjecture de corrélation des paires de Montgomery. Pour le caractère trivial, (H2) est donc exactement la corrélation des paires. Pour les autres caractères, leur preuve, qui passe par la formule explicite, semble s'adapter caractère par caractère (je ne l'ai pas vérifié en détail). Elle demande alors la corrélation des paires de chaque $L(s,\chi)$, et l'indépendance des zéros de fonctions $L$ distinctes. La règle des cousines pour les premiers est donc exactement aussi difficile que la corrélation des paires.
+
+\section{Les criblés}
+
+\begin{proof}[Preuve du théorème \ref{thB}]
+Soit $P=\prod_{p\le z}p$ et $W(\theta)=\sum_nw(n/H)e(n\theta)$. Par le théorème chinois, la densité des paires $(n,n+h)$ toutes deux premières à $P$ vaut $V^2\Sing_z(h)$, avec $\Sing_z(h)=\prod_{p\le z}(1-\nu_p(h)/p)(1-1/p)^{-2}$. Chaque facteur local vaut $1+c_p(h)/(p-1)^2$, d'où $\Sing_z(h)=\sum_{Q\mid P}c_Q(h)/\varphi(Q)^2$. En développant $c_Q(h)=\sum_{(a,Q)=1}e(ah/Q)$ et en utilisant $\sum_hr(h)e(ah/Q)=|W(a/Q)|^2$ et $\sum_{Q\mid P}1/\varphi(Q)=1/V$, on obtient
+\begin{equation}\label{farey}
+\frac{\Var X}{V\,r(0)}=V\sum_{\substack{Q\mid P\\ Q\ge2}}\frac{F_H(Q)}{\varphi(Q)},\qquad F_H(Q)=\frac1{\varphi(Q)}\sum_{(a,Q)=1}\frac{|W(a/Q)|^2}{r(0)}.
+\end{equation}
+Pour $Q\gg H$, $F_H(Q)\approx1$ ; pour $Q\ll H$, $F_H(Q)\approx0$. Donc $\lambda_z(H)\approx1-V\big[G_z(H)+\kappa_w\big]$, avec $G_z(H)=\sum_{Q\le H,\,P^+(Q)\le z}\mu^2(Q)/\varphi(Q)$. Pour $H\le z$, tout $Q\le H$ sans facteur carré est $z$-friable, et $G_z(H)=\ln H+\gamma+\sum_p\frac{\ln p}{p(p-1)}+o(1)$. On retrouve la loi des premiers avec $\delta=V$, et $\kappa_w=\ln2\pi+D_w-\sum_p\frac{\ln p}{p(p-1)}$ ($0{,}0825$ pour le bloc net).
+\end{proof}
+
+Au-delà de $z$, la loi des premiers ne vaut plus : sur une période entière, les blocs ne fluctuent plus du tout. Le théorème suivant décrit la transition jusqu'à l'ordre $V$.
+
+\begin{theoreme}[transition des criblés]\label{thG}
+Soit $\rho$ la fonction de Dickman, $H=z^u$, et des blocs de poids $W(n/H)$ (net, triangle, $\sin^2$). Uniformément pour $u_0\le u\le U$,
+\[
+\lambda_z(z^u)=1-e^{-\gamma}\!\int_0^u\!\rho(v)\,dv-V(z)\,\big(\gamma+\ln2\pi+D_w\big)\,\rho(u)+O_{u_0,U}\Big(\frac{V(z)}{\ln z}\Big).
+\]
+\end{theoreme}
+
+Pour $u\le1$, on a $\int_0^u\rho=u$, $\rho(u)=1$ et $e^{-\gamma}u=V\ln H\,(1+O(e^{-c\sqrt{\ln z}}))$ (Mertens) : on retrouve exactement la loi du théorème~\ref{thA}. Au-delà, la constante $\gamma+\ln2\pi+D_w$ est simplement portée par $\rho(u)$, et $\lambda_z\to0$. La preuve repose sur trois étapes.
+
+\begin{lemme}[identité en $d$]\label{lem:d}
+Posons $\omega_z(d)=\mu^2(d)\,\frac{d}{\varphi(d)^2}\prod_{p\le z,\,p\nmid d}\big(1-\frac1{(p-1)^2}\big)$ pour $d\mid P_z=\prod_{p\le z}p$ (nul si $d$ est impair), $S(d)=\sum_{a\bmod d}|\hat w(a/d)|^2$ et $\Psi_w(d)=\big(d\,r(0)+W^2-S(d)\big)/(d\,r(0))$, où $W=\sum w$. Alors, exactement,
+\[
+\lambda_z(H)=1-V(z)\sum_{d\mid P_z}\omega_z(d)\,\Psi_w(d),\qquad\sum_{d\mid P_z}\omega_z(d)=\frac1{V(z)},\qquad\sum_{d\mid P_z}\frac{\omega_z(d)}d=1.
+\]
+\end{lemme}
+
+\begin{proof}
+On a $\mathfrak S_z(h)=\sum_{Q\mid P_z}\mu^2(Q)c_Q(h)/\varphi(Q)^2$ et $\sum_hr(h)c_Q(h)=\sum_{(a,Q)=1}|\hat w(a/Q)|^2=\sum_{d\mid Q}\mu(Q/d)S(d)$. On échange les sommes ; la somme sur $Q=de$ donne $\omega_z(d)/d$. Avec $S\equiv d\,r(0)$, puis $S\equiv W^2$, on obtient les deux sommes totales. Il reste $\sum_{h\ne0}r(h)(\mathfrak S_z(h)-1)=r(0)\big(1-\sum_d\omega_z(d)\Psi_w(d)\big)$, et l'on conclut par \eqref{farey}.
+\end{proof}
+
+Pour le bloc net, $\Psi$ ne dépend que de $t=d/H$ : $\Psi=1/t$ pour $t\ge1$, et $\Psi\to1$ quand $t\to0$. Pour les autres poids, c'est vrai à $O(1/H)$ près. L'identité redonne à $10^{-4}$ près les variances calculées directement (18 points, $z=10^3$ à $10^5$, $H\le10^7$).
+
+\begin{lemme}[Dickman pondéré à l'ordre deux]\label{lem:Om}
+Soit $\Omega_z(y)=\sum_{d\le y,\,d\mid P_z}\omega_z(d)$ et $L=\ln z$. Uniformément pour $0\le v\le U$,
+\[
+\Omega_z(z^v)=L\!\int_0^v\!\rho+\gamma\,\rho(v)+O_U(1/L).
+\]
+\end{lemme}
+
+\begin{proof}
+Pour $v\le1$ : $\omega_z=(C_z/C)\omega$, et la série de Dirichlet de $\omega$ vaut $\zeta(1+s)G(s)$, avec $G(0)=1$ et $G'(0)=0$. En effet, les facteurs des premiers impairs se compensent exactement, et le facteur en $2$ apporte $\ln2-\ln2$. Le lemme~\ref{lem:SD} donne alors $\Omega(y)=\ln y+\gamma+O(y^{-1/2+\varepsilon})$. Pour $v>1$, on utilise l'identité de Buchstab $\Omega_z(y)=\Omega_y(y)-\sum_{z<p\le y}\omega(p)\Omega_{p^-}(y/p)$, avec $\omega(p)=1/(p-2)$, et l'on raisonne par récurrence sur $\lceil v\rceil$. Le théorème des nombres premiers transforme la somme en $\int_1^v\cdot\,ds/s$, avec une erreur $O(1/L)$ qui vient des $p$ proches de $y$. Les deux termes se propagent par les identités classiques $\rho(v)=1-\int_1^v\rho\big(\frac{v-s}s\big)\frac{ds}s$ et $\int_0^v\rho=v-\int_1^v\big(\int_0^{(v-s)/s}\rho\big)ds$ (la seconde se dérive en la première).
+\end{proof}
+
+\begin{proof}[Preuve du théorème \ref{thG}]
+On écrit $\sum_d\omega_z(d)\Psi(d/H)=-\int\Omega_z(Ht)\,d\Psi(t)$. Par le lemme~\ref{lem:Om}, $\Omega_z(Ht)=\Omega_z(H)+\rho(u)\ln t+O\big((1+\ln^2t)/L\big)$ pour $|\ln t|\le\sqrt L$, car $(\int_0^\cdot\rho)'=\rho$ et $|\rho'|\le1$. Les queues sont négligeables, car $\Psi\ll1/t$ et $1-\Psi\ll t$. On obtient
+\[
+\sum_d\omega_z(d)\Psi(d/H)=\Omega_z(H)+I_\Psi\,\rho(u)+O(1/L),\qquad I_\Psi=\int_0^\infty\big(\Psi(t)-\mathbf 1_{t<1}\big)\frac{dt}t.
+\]
+Pour $u\le1/2$, la comparaison avec le théorème~\ref{thB} (qui repose sur la proposition~\ref{prop:MSw}) donne $\gamma+I_\Psi=\gamma+\ln2\pi+D_w$, d'où $I_\Psi=\ln2\pi+D_w$. On conclut avec le lemme~\ref{lem:Om} et $V(z)L=e^{-\gamma}(1+O(e^{-c\sqrt L}))$.
+\end{proof}
+
+Par intégration numérique directe, $I_\Psi$ vaut $0{,}8380$, $0{,}6977$ et $0{,}5844$ pour les poids net, triangle et $\sin^2$, contre $\ln2\pi+D_w=0{,}8379$, $0{,}6977$ et $0{,}5844$. Sur les variances exactes, l'écart au théorème~\ref{thG} est maximal en $u=1$, où $\rho$ a un coin. Il y vaut $1{,}09\,V/L$, $1{,}02\,V/L$ et $0{,}97\,V/L$ pour $z=10^3$, $10^4$ et $10^5$ : c'est bien un terme en $V/\ln z$. L'ancienne forme $-V[c_1\rho(u)+\kappa_w]$ (version précédente de cette note) était fausse : elle laisse un écart constant de $0{,}08\,V$ quand $u$ grandit, au lieu de tendre vers~$0$.
+
+\section{Les familles}
+
+Soit une famille définie par des résidus permis $A_q$ modulo chaque premier $q\le z$, avec $\nu_q=q-|A_q|$, de densité $\delta_f=\prod|A_q|/q$, et $\Sing_f(h)=\prod_q q|A_q\cap(A_q-h)|/|A_q|^2$. Le même argument (théorème chinois, puis diagonale et carré de la moyenne) donne l'identité exacte
+\begin{equation}\label{famille}
+\frac{\Var X}{\delta_f\,r(0)}=1+\delta_f\Big[\frac1{r(0)}\sum_{h\ne0}r(h)\big(\Sing_f(h)-1\big)-1\Big].
+\end{equation}
+Par Parseval, $\sum_{a\ne0}|\widehat{\mathbf 1}_{A_q}(a)|^2/\widehat{\mathbf 1}_{A_q}(0)^2=q/|A_q|-1=\nu_q/(q-\nu_q)$, d'où, comme pour les criblés, $\lambda_f(H)=1-\delta_f[G_f(H)+O(1)]$ avec $G_f(H)=\sum_{Q\le H}\mu^2(Q)\prod_{q\mid Q}\nu_q/(q-\nu_q)$. Pour une famille de dimension $\kappa$, la méthode de Selberg--Delange donne $G_f(H)\sim(\ln H)^\kappa/(\Gamma(\kappa+1)\Sing_f)$, car le facteur eulérien vaut $\prod(1-1/q)^\kappa q/(q-\nu_q)=1/\Sing_f$. Avec la densité de Hardy--Littlewood $\delta_f=\Sing_f/\ln^\kappa x$, la constante disparaît, ce qui démontre le théorème~\ref{thC} au premier ordre.
+
+Les termes suivants s'écrivent explicitement.
+
+\begin{lemme}[Selberg--Delange explicite]\label{lem:SD}
+Soit $f(Q)=\mu^2(Q)\prod_{q\mid Q}g(q)$ avec $g(q)\ge0$ et $g(q)=\kappa/q+O(q^{-2})$, $\kappa\in\{1,2,3\}$. Posons $G(s)=\prod_p(1+g(p)p^{-s})(1-p^{-1-s})^\kappa$. Alors
+\[
+\sum_{Q\le H}f(Q)=\operatorname{Rés}_{s=0}\Big(\zeta(1+s)^\kappa G(s)\frac{H^s}{s}\Big)+O\big(H^{-1/2+\varepsilon}\big).
+\]
+Pour $\kappa=1$, le résidu vaut $G(0)\ln H+G'(0)+\gamma G(0)$. Pour $\kappa=2$, il vaut $\tfrac12G(0)\ln^2H+(G'(0)+2\gamma G(0))\ln H+\tfrac12G''(0)+2\gamma G'(0)+(\gamma^2-2\gamma_1)G(0)$, où $\gamma_1$ est la première constante de Stieltjes.
+\end{lemme}
+
+\begin{proof}
+On écrit $f=(\tau_\kappa(m)/m)*h$. Les facteurs locaux de $h$ vérifient $h(p)=O(p^{-2})$ et $h(p^j)=O(p^{-j-1})$, donc $\sum_n|h(n)|n^{1/2-\varepsilon}<\infty$. D'autre part, $\sum_{m\le y}\tau_\kappa(m)/m=P_\kappa(\ln y)+O(y^{\alpha_\kappa-1+\varepsilon})$, où $\alpha_\kappa$ est l'exposant du problème des diviseurs, et $\alpha_\kappa<1/2$ pour $\kappa\le3$. On somme sur $d\le H$ en développant $P_\kappa(\ln H-\ln d)$. L'erreur vaut $H^{\alpha_\kappa-1}\sum_{d\le H}|h(d)|d^{1-\alpha_\kappa}\ll H^{-1/2+\varepsilon}$, et les queues $\sum_{d>H}|h(d)|\ln^jd$ aussi. Les sommes complètes reconstituent le résidu.
+\end{proof}
+
+Pour les criblés ($g(q)=1/(q-1)$), on a $G(0)=1$ et $G'(0)=\sum_p\ln p/(p(p-1))$. Pour les jumeaux ($g(2)=1$, $g(q)=2/(q-2)$), on a $G(0)=1/(2C_2)$, $G'(0)=1{,}40671$ et $\tfrac12G''(0)=-1{,}56469$. Dans les deux cas, l'écart au résidu, multiplié par $\sqrt H$, reste borné ($\le0{,}27$ et $\le3{,}5$ pour $10^2\le H\le10^6$). Pour $\kappa\ge4$, la même preuve donne $O(H^{\alpha_\kappa-1+\varepsilon})$.
+
+\section{Polynômes : preuve du théorème \ref{thD}}
+
+Supposons $q$ impair et notons $\Phi_2(F)=\prod_{P\mid F}(|P|-2)$ et $C=\prod_P(1-(|P|-1)^{-2})$.
+
+\begin{proof}
+(1) Chaque facteur local vaut $1+c_P(g)/(|P|-1)^2$, d'où
+\[\Sing(g)=\sum_Q\mu^2(Q)\,c_Q(g)/\Phi(Q)^2,\]
+série absolument convergente pour $g\ne0$.
+
+(2) Une somme de caractères additifs sur $V_k$ vaut $q^k$ ou $0$. Donc $\sum_{g\in V_k}c_Q(g)=q^kN_k(Q)$, où $N_k(Q)$ compte les $a$ premiers à $Q$ avec $\deg a<\deg Q-k$.
+
+(3) En tronquant aux $Q$ dont les facteurs sont de degré $\le D$, en retirant le terme $g=0$, puis en faisant $D\to\infty$, on obtient $\sum_{0\ne g\in V_k}(\Sing(g)-1)=\sum_{Q\ne1}\frac{\mu^2(Q)}{\Phi(Q)}\big[q^kN_k(Q)/\Phi(Q)-1\big]$, série absolument convergente.
+
+(4) Avec $N_k(Q)=\sum_{E\mid Q,\,\deg E\le\deg Q-k}\mu(E)\big(|Q/E|q^{-k}-1\big)$ et $\Phi(Q)=\sum_{EF=Q}\mu(E)|F|$, tout se regroupe en $-\sum_{Q\ne1}\frac{\mu^2(Q)}{\Phi(Q)^2}\sum_{EF=Q}\mu(E)\min(|F|,q^k)$.
+
+(5) À $F$ fixé, $\sum_{(E,F)=1}\mu(E)\mu^2(E)/\Phi(E)^2=C\prod_{P\mid F}(1-(|P|-1)^{-2})^{-1}$. Le poids de $F$ devient $C/(|F|\Phi_2(F))$, d'où la forme exacte.
+
+(6) La série $Y(u)=\sum_F\mu^2(F)u^{\deg F}/\Phi_2(F)=\prod_P(1+u^{\deg P}/(|P|-2))$ s'écrit $J(u)/(1-u)$, avec $J(u)=\prod_P\big(1+(2u^d-u^{2d})/(|P|(|P|-2))\big)$ holomorphe pour $|u|<\sqrt q$, $J(1)=1/C$ et $J'(1)=0$. En effet, la dérivée de $2u^d-u^{2d}$ s'annule en $u=1$. Les coefficients $y_j$ de $Y$ valent donc $1/C+O(q^{-j/2+\varepsilon})$, et l'on obtient $\sum_{j\le k}y_j=(k+1)/C+O(q^{-k/2+\varepsilon})$ et $\sum_{j>k}y_jq^{k-j}=\frac{1}{C(q-1)}+O(q^{-k/2+\varepsilon})$. Il reste $1-(k+1+\frac1{q-1})$.
+\end{proof}
+
+\section{Polynômes : preuve du théorème \ref{thE}}
+
+Notons $d_0=\deg Q_0$, $m=k-d_0$, $w(D)=\mu^2(D)/\Phi_2(D)$ et $C_0=\prod_{P\nmid Q_0}(1-(|P|-1)^{-2})$.
+
+\begin{lemme}[Lerch des polynômes]\label{lem:lerchF}
+Pour $M\ne1$, on a $\sum_{(s,M)=1,\ \deg s<\deg M}\big(\deg M-1-\deg s\big)=\dfrac{\Phi(M)}{q-1}-\Lambda(M)$, où $\Lambda(P^j)=\deg P$.
+\end{lemme}
+
+\begin{proof}
+Par Möbius, la somme vaut $\sum_{E\mid M}\mu(E)F(\deg M-\deg E)$, avec $F(n)=\sum_{i<n}(q-1)q^i(n-1-i)=\frac{q^n-1-n(q-1)}{q-1}$. On conclut avec $\sum_{E\mid M}\mu(E)q^{\deg M-\deg E}=\Phi(M)$, $\sum\mu(E)=0$ et $\sum_{E\mid M}\mu(E)\deg(M/E)=\Lambda(M)$.
+\end{proof}
+
+\begin{proof}[Preuve du théorème \ref{thE}]
+(1) On a $\Sing^{(Q_0)}(g)=C_0\sum_{D\mid g,\,(D,Q_0)=1}w(D)$. La somme étudiée vaut donc $C_0\sum_Dw(D)N(D)-q^m$, où $N(D)$ compte les $g\in V_k$ de la classe $c$ qui sont divisibles par $D$.
+
+(2) Si $\deg D\le m$, on a exactement $N(D)=q^{m-\deg D}$. Si $\deg D=m+j$ avec $j\ge1$, le seul candidat est $g=Ds$, où $s$ représente $cD^{-1}$ modulo $Q_0$ ; alors $N(D)=1$ si $\deg s<d_0-j$, et $0$ sinon.
+
+(3) Comme $C_0\sum_Dw(D)/|D|=1$, la partie complète vaut $-C_0\sum_{j\ge1}y_{m+j}q^{-j}$, avec $y_d=\sum_{\deg D=d}w(D)$.
+
+(4) Pour $\chi$ modulo $Q_0$, on a $\sum_Dw(D)\chi(D)x^{\deg D}=L(x/q,\chi)H_\chi(x)$, avec $H_\chi$ holomorphe pour $|x|<\sqrt q$. Quand $\chi$ n'est pas principal, $L$ est un polynôme. Les $D$ de degré $d$ se répartissent donc dans les classes $b$ modulo $Q_0$ avec le poids $L_0/\Phi(Q_0)+O(q^{-d/2+\varepsilon})$, où $C_0L_0=\Phi(Q_0)/|Q_0|$. La partie complète tend ainsi vers $-\frac{\Phi(Q_0)}{|Q_0|(q-1)}$.
+
+(5) Écrivons $c=Gc'$ avec $G=\pgcd(c,Q_0)$. Quand $b$ parcourt les unités modulo $Q_0$, $s=cb^{-1}$ est $G$ fois une unité $s''$ modulo $M$, atteinte $\Phi(Q_0)/\Phi(M)$ fois, et la condition $\deg s<d_0-j$ équivaut à $\deg s''<\deg M-j$. La partie incomplète tend donc vers $\frac{\Phi(Q_0)}{|Q_0|}\sum_{j\ge1}W_j/\Phi(M)$, où $W_j$ compte les unités modulo $M$ de degré $<\deg M-j$.
+
+(6) Par le lemme~\ref{lem:lerchF}, $\sum_jW_j=\Phi(M)/(q-1)-\Lambda(M)$. Les deux termes en $1/(q-1)$ se compensent, et il reste $-\frac{\Phi(Q_0)}{|Q_0|}\frac{\Lambda(M)}{\Phi(M)}$.
+\end{proof}
+
+\begin{proof}[Preuve du théorème \ref{thEp}]
+Écrivons $g=Q_0g'$ avec $0\ne g'\in V_m$. Pour $(D,Q_0)=1$, $D\mid g$ équivaut à $D\mid g'$, et le nombre de $g'\ne0$ de $V_m$ divisibles par $D$ vaut $q^{m-\deg D}-1$ si $\deg D\le m$, et $0$ sinon. Comme $C_0\sum_{(D,Q_0)=1}w(D)/|D|=1$, la somme vaut exactement
+\[
+1-C_0\sum_{(D,Q_0)=1}w(D)\min\big(1,q^m/|D|\big),
+\]
+c'est-à-dire la forme exacte du théorème~\ref{thD}, avec la série privée des gardiens et $m$ au lieu de $k$. Sa série génératrice vaut $J_0(u)/(1-u)$, avec $J_0(u)=J(u)\prod_{P\mid Q_0}\big(1+u^{\deg P}/(|P|-2)\big)^{-1}$. On a $C_0J_0(1)=\prod_{P\mid Q_0}(|P|-1)/|P|=\delta_0$ et, puisque $J'(1)=0$, $J_0'(1)/J_0(1)=-\sum_{P\mid Q_0}\deg P/(|P|-1)$. Le calcul du point (6) donne alors $1-C_0\big[(m+1+\frac1{q-1})J_0(1)-J_0'(1)\big]$, soit $1-\delta_0\big(m+\frac q{q-1}+\sum_{P\mid Q_0}\frac{\deg P}{|P|-1}\big)$. On conclut avec $m=k-\deg Q_0$.
+\end{proof}
+
+\begin{proof}[Preuve du corollaire]
+Notons $K(c)$ la somme des théorèmes \ref{thE} et \ref{thEp} pour la classe $c$. La valeur propre de la matrice $\big(K(a-b)\big)$ sur les unités vaut $\sum_cK(c)J_\chi(c)$, avec $J_\chi(c)=\Phi(Q_0)^{-1}\sum_{b}\chi(b+c)\bar\chi(b)$ et $J_\chi(0)=1$. D'après le théorème~\ref{thE}, seules comptent les classes $c\ne0$ pour lesquelles $M=P$ est irréductible. Il y en a $|P|-1$ pour chaque $P\mid Q_0$, et le théorème chinois donne $J_\chi(c)=(|P|-2)/(|P|-1)$ si la composante $\chi_P$ est triviale, et $-1/(|P|-1)$ sinon. Leur contribution vaut donc
+\[
+-\delta_0\sum_{P\mid Q_0}\deg P\Big(1-\frac1{|P|-1}\Big)+\delta_0\sum_{P\mid\cond\chi}\deg P=-\delta_0\big(A(Q_0)-\deg\cond\chi\big).
+\]
+Avec le théorème~\ref{thEp}, il reste $1-\delta_0\big(k+\frac q{q-1}-\deg\cond\chi\big)$ : le terme $A(Q_0)$ s'élimine, comme dans le lemme~\ref{lem:cond}. On normalise ensuite par la densité $\delta/\delta_0$ des irréductibles parmi les polynômes premiers à $Q_0$, ce qui donne le corollaire. Du côté des séries singulières, seul le conducteur intervient, jamais la parité. Du côté spectral (Katz), le caractère combiné de $\chi$ et d'un caractère d'intervalle court est toujours pair, puisqu'on ne compte que des unitaires.
+\end{proof}
+
+\section{Vérifications numériques}
+
+\subsection*{Premiers, module $30$}
+Les premiers de $10^9$ à $3\cdot10^9$ et de $10^9$ à $4\cdot10^9$ ont été comptés par blocs de $648$ à $9\,720$, nets, triangulaires ou en $\sin^2$, pour les conducteurs $1,3,5,15$. On a pris $\ln x$ égal à la moyenne de $\ln n$ sur la fenêtre, sans aucun autre paramètre. Sur $80$ valeurs propres, l'écart quadratique à la formule vaut $0{,}0011$, et l'écart maximal $0{,}0025$. Quatre couples de même $H/f=648$ donnent $0{,}6336$, $0{,}6337$, $0{,}6344$ et $0{,}6331$ à $0{,}6339$.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+$H$ & poids & $f=1$ & $f=3$ & $f=5$ & $f=15$\\
+\midrule
+$9\,720$ & net & $0{,}5058$ & $0{,}5531$ & $0{,}578$--$0{,}581$ & $0{,}629$--$0{,}630$\\
+ & prévu & $0{,}5041$ & $0{,}5556$ & $0{,}5795$ & $0{,}6309$\\
+$9\,720$ & triangle & $0{,}5127$ & $0{,}5614$ & $0{,}584$--$0{,}586$ & $0{,}636$--$0{,}637$\\
+ & prévu & $0{,}5107$ & --- & $0{,}5860$ & $0{,}6374$\\
+\bottomrule
+\end{tabular}
+\caption{Quelques valeurs propres mesurées et prévues (premiers de $10^9$ à $3\cdot10^9$).}
+\end{table}
+
+\subsection*{Sommes de séries singulières}
+Pour la proposition~\ref{prop:MSw}, l'écart entre les deux membres, divisé par $r(0)$, est inférieur à $1{,}5\cdot10^{-4}$ pour $H=2\cdot10^4$, $10^5$ et $4\cdot10^5$, pour les trois poids. Pour la proposition~\ref{prop:Kw}, avec $N=30$, on mesure $-0{,}1461$ à $-0{,}1464$ pour $-0{,}14648$ prévus ($m=3$), $-0{,}1069$ à $-0{,}1075$ pour $-0{,}10730$ ($m=5$), et $\pm0{,}0005$ pour $0$ ($m=15$), quel que soit le poids.
+
+\subsection*{Criblés et familles}
+L'identité~\eqref{farey} coïncide à $10^{-15}$ près avec la variance calculée directement sur une période ($z=13$). Pour $z=10^5$ et $10^2\le H\le z$, l'écart à la loi des premiers vaut $0{,}006$ à $0{,}04$ fois $V$. Pour les jumeaux criblés ($z=1000$), $(1-\lambda)/\delta$ suit $G_f(H)$ à $3\,\%$ près pour $H$ de $10^2$ à $10^6$. Pour les vrais jumeaux de $10^9$ à $3\cdot10^9$, la variance mesurée vaut $1{,}001$, $1{,}005$ et $0{,}997$ fois la prévision tirée de \eqref{famille}, pour des blocs de $972$, $9\,720$ et $97\,200$.
+
+\subsection*{Polynômes}
+La forme exacte du théorème~\ref{thD} et l'énumération directe coïncident à $10^{-6}$ près, pour $q=3$ ($k\le10$), $q=5$ ($k\le6$) et $q=7$ ($k\le5$). Par exemple, $S_{10}=-10{,}50006$ pour $q=3$, et $S_6=-6{,}24995$ pour $q=5$. Pour le théorème~\ref{thE} avec $q=3$, la somme vaut $-0{,}22279$ pour $-2/9$ ($Q_0=T(T-1)$, $k=9$), avec un écart qui décroît comme $q^{-(k-d_0)/2}$. Pour le théorème~\ref{thEp}, la forme exacte coïncide avec l'énumération à $10^{-6}$ près pour $Q_0=T$, $T(T-1)$, $T(T^2+1)$ et $T(T-1)(T-2)(T^2+1)$, $7\le k\le10$ ; par exemple $-3{,}66702$ pour $-11/3$ ($Q_0=T(T-1)$, $k=10$). La somme sur toutes les classes redonne $1-\delta_0\big(k+\frac q{q-1}+\sum_{P\mid Q_0}\frac{\deg P}{|P|-1}\big)$ à $10^{-4}$ près. Dans $\mathbb F_3[T]$, $1\,920$ valeurs propres mesurées sur les vrais irréductibles ($n=14$ à $16$) suivent la loi du corollaire à $0{,}003$ près pour $2\le k-\deg\cond\chi\le6$.
+
+\subsection*{Une application : les marches de Brocard}
+Dans la marche de $p^2$ à $q^2$, l'écart $D=\pi_+-\pi_-$ entre les rayons $6k\pm1$ est $S_{\chi_3}$. Sur les $6\,347$ marches de $p=3\cdot10^4$ à $10^5$, on trouve $\sum D^2/\sum(\text{prévision})=1{,}019\pm0{,}018$.
+
+\section{Ce qui reste, et ce qui est connu}
+
+\begin{enumerate}
+\item Pour les premiers, (H2) équivaut à la corrélation des paires : c'est un problème ouvert central.
+\item Dans $\Fq[T]$, la loi est maintenant démontrée au niveau des séries singulières pour tout caractère (théorèmes \ref{thD}, \ref{thE}, \ref{thEp}). Pour les irréductibles eux-mêmes, il faut Hardy--Littlewood à corps fixé. Sawin et Shusterman~\cite{SS} le démontrent quand $q$ est grand devant sa caractéristique, avec une grande uniformité en l'écart ; il faut vérifier que cette uniformité couvre tous les écarts de degré $<k$. Pour $q=3$, aucun résultat quantitatif n'est connu, et Bary-Soroker et Stix~\cite{BSS} montrent qu'en petit degré la prévision n'est pas exacte.
+\item Pour les criblés, la transition est démontrée jusqu'à l'ordre $V$ (théorème~\ref{thG}). Le terme suivant, en $V/\ln z$, n'est pas calculé. Pour les familles, le lemme~\ref{lem:SD} règle $\kappa\le3$ avec une erreur $O(H^{-1/2+\varepsilon})$ ; au-delà, l'exposant dépend du problème des diviseurs.
+\item \emph{État de la littérature} (recherche du 24 décembre 2026).
+\begin{itemize}
+\item Le terme $\ln(2\pi e^\gamma H)$ vient de Montgomery et Soundararajan~\cite{MS}. Le conducteur vient de Fiorilli et Martin~\cite{FM}, et les poids lisses de Kuperberg~\cite{Kup}.
+\item Dans $\Fq[T]$, Keating et Rudnick~\cite[appendice A]{KR} calculent déjà, par la même série génératrice (pôles en $u=1/q$ et $u=1$), la moyenne de $\mathfrak S(JQ)$ sur les multiples de $Q$. Leur calcul est une esquisse heuristique, au premier ordre et pour $q\to\infty$. Les théorèmes \ref{thD} et \ref{thEp} en donnent le terme suivant, exactement, à $q$ fixé, avec une erreur $O(q^{-m/2})$, et pour la série privée des gardiens.
+\item La forme $\Lambda(M)/\Phi(M)$ du théorème~\ref{thE} et l'identité polynomiale du conducteur figurent chez Sedrati~\cite{Sed} (prop.~3.7 et 4.8), mais du côté des zéros des fonctions $L$, pour les courses de premiers. La preuve donnée ici passe par les séries singulières, classe par classe, et l'identité de Lerch polynomiale (lemme~\ref{lem:lerchF}) n'y apparaît pas.
+\item Kuperberg~\cite{Kup2} traite les sommes de séries singulières dans $\Fq[T]$ pour $k=3$ et $5$, par des majorations. Nous n'avons trouvé aucun énoncé exact pour $k=2$ à $q$ fixé, ni pour la transition de Dickman des criblés (théorème~\ref{thG}).
+\end{itemize}
+Les théorèmes \ref{thD}, \ref{thE} (preuve), \ref{thEp} et \ref{thG} paraissent donc nouveaux, sous réserve d'une vérification par un spécialiste. Le dépouillement a porté sur les articles en ligne (arXiv, revues) et non sur les thèses complètes.
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\bibitem{BSS} L.~Bary-Soroker et J.~Stix, \emph{Cubic twin prime polynomials are counted by a modular form}, Canad. J. Math. (2019) ; arXiv:1711.05564.
+\bibitem{FM} D.~Fiorilli et G.~Martin, \emph{Inequities in the Shanks--Rényi prime number race}, J. reine angew. Math. \textbf{676} (2013), 121--212.
+\bibitem{GM} D.~A.~Goldston et H.~L.~Montgomery, \emph{Pair correlation of zeros and primes in short intervals}, in Analytic Number Theory and Diophantine Problems, Birkhäuser, 1987, 183--203.
+\bibitem{KR} J.~P.~Keating et Z.~Rudnick, \emph{The variance of the number of prime polynomials in short intervals and in residue classes}, IMRN (2014), 259--288.
+\bibitem{Kup} V.~Kuperberg, \emph{Sums of singular series along arithmetic progressions and with smooth weights}, Int. J. Number Theory \textbf{21} (2025) ; arXiv:2301.06095.
+\bibitem{MS} H.~L.~Montgomery et K.~Soundararajan, \emph{Primes in short intervals}, Comm. Math. Phys. \textbf{252} (2004), 589--617.
+\bibitem{Kup2} V.~Kuperberg, \emph{Odd moments in the distribution of primes}, Algebra Number Theory \textbf{19} (2025), n\textsuperscript{o}~4 ; arXiv:2109.03767.
+\bibitem{Sed} Y.~Sedrati, \emph{Inequities in the Shanks--Rényi prime number race over function fields}, arXiv:2110.06669 (2021).
+\bibitem{Ten} G.~Tenenbaum, \emph{Introduction à la théorie analytique et probabiliste des nombres}, 4\textsuperscript{e} éd., Belin, 2015 (chap. II.5 et III.5--III.6).
+\bibitem{SS} W.~Sawin et M.~Shusterman, \emph{On the Chowla and twin primes conjectures over $\mathbb F_q[T]$}, Ann. of Math. \textbf{196} (2022), 457--506.
+\end{thebibliography}
+
+\end{document}

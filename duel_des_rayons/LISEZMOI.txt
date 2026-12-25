@@ -1,0 +1,4 @@
+Duel des rayons marche par marche (dossier 4.7, note courte « Deux marches voisines »).
+gcc -O3 -o esc esc.c && ./esc 60000 > m.txt   # comptes des 48 colonnes MS-210 par marche [p², q²[
+python3 an.py   # moyenne de A, cumul Q(m), autocorrélations, énergie MS-210, modèles nuls
+python3 v.py    # variance et covariance de marches voisines contre la prévision Hardy–Littlewood

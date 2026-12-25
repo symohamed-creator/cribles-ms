@@ -1,0 +1,5 @@
+Q=1000 survie 0.16400 hasard 0.16193 rapport 1.0128
+Q=10000 survie 0.09500 hasard 0.12177 rapport 0.7802
+Q=100000 survie 0.07800 hasard 0.09751 rapport 0.8000
+Q=1000000 survie 0.06750 hasard 0.08128 rapport 0.8305
+Q=10000000 survie 0.05500 hasard 0.06967 rapport 0.7895

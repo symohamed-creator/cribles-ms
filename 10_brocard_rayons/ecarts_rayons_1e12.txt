@@ -1,0 +1,2 @@
+Y=500000000000 : rayon + record 1032 (fin 395340713839) ; rayon - record 1068 (fin 423034794341)
+Y=1000000000000 : rayon + record 1068 (fin 759345225829) ; rayon - record 1002 (fin 812147391743)

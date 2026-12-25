@@ -1,0 +1,5 @@
+Brocard des rayons pour presque toutes les marches : les échecs comptés au plus près (dossier technique, 4.C.6).
+mv.c : gcc -O3 -o mv mv.c -lm ; ./mv 1e10
+Calcule I(chi0) et I(chi1), moyennes quadratiques des écarts de theta sur les deux caractères modulo 6,
+dans les fenêtres de longueur h = sqrt(X), x dans [X, 3X], et la borne F(X) <= 2 X^(-3/2) (I0 + I1).
+Résultats : borne 71,5 / 80,9 / 90,5 pour X = 1e8 / 1e9 / 1e10, soit 3,9 ln X ; aucun échec réel.

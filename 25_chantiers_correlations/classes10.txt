@@ -1,0 +1,21 @@
+Q0 de degré 2 k = 10 : écart max à la prévision 0.0003474759777913894
+   classe 1 -0.000045 prévu 0.000000
+   classe 2 -0.000045 prévu 0.000000
+   classe 3 -0.221959 prévu -0.222222
+   classe 4 -0.000347 prévu 0.000000
+   classe 5 -0.221959 prévu -0.222222
+   classe 6 -0.221959 prévu -0.222222
+Q0 de degré 3 k = 10 : écart max à la prévision 0.0009629568383724418
+   classe 1 -0.000452 prévu 0.000000
+   classe 2 -0.000452 prévu 0.000000
+   classe 3 -0.148657 prévu -0.148148
+   classe 4 -0.000269 prévu 0.000000
+   classe 5 -0.000269 prévu 0.000000
+   classe 6 -0.148657 prévu -0.148148
+Q0 de degré 5 k = 10 : écart max à la prévision 0.007013900153420294
+   classe 1 -0.000053 prévu 0.000000
+   classe 2 -0.000053 prévu 0.000000
+   classe 3 -0.005991 prévu 0.000000
+   classe 4 -0.002765 prévu 0.000000
+   classe 5 -0.002765 prévu 0.000000
+   classe 6 -0.005991 prévu 0.000000

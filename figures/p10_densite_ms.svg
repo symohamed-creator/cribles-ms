@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860" font-family="Helvetica,Arial,sans-serif">
+<rect width="1600" height="860" fill="#fff"/>
+<text x="60.0" y="58.0" font-size="36" font-weight="700" fill="#212529" text-anchor="start">LA RÈGLE DU GARDIEN, DU CRIBLE JUSQU'AUX PREMIERS</text>
+<text x="60.0" y="98.0" font-size="22" font-weight="400" fill="#495057" text-anchor="start">Entiers sans facteur premier ≤ z, de 10⁹ à 5·10⁹ : covariance mesurée ÷ prévue, quand z monte jusqu'à √x.</text>
+<text x="60.0" y="215.0" font-size="23.0" font-weight="700" fill="#212529" text-anchor="start">Ce qui survit</text>
+<text x="60.0" y="241.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">sur 10 survivants :</text>
+<text x="60.0" y="267.0" font-size="20.2" font-weight="400" fill="#2b8a3e" text-anchor="start">premiers en vert</text>
+<text x="60.0" y="291.0" font-size="20.2" font-weight="400" fill="#adb5bd" text-anchor="start">faux amis en gris</text>
+<rect x="1345" y="150" width="200" height="670" rx="12" fill="#d3f9d8" opacity="0.45"/>
+<text x="420.0" y="175.0" font-size="23.0" font-weight="700" fill="#212529" text-anchor="middle">z = 10³</text>
+<rect x="338" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="371" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="404" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="437" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="470" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="338" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="371" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<rect x="404" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<rect x="437" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<rect x="470" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<text x="625.0" y="175.0" font-size="23.0" font-weight="700" fill="#212529" text-anchor="middle">z = 3·10³</text>
+<rect x="543" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="576" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="609" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="642" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="675" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="543" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="576" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="609" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<rect x="642" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<rect x="675" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<text x="830.0" y="175.0" font-size="23.0" font-weight="700" fill="#212529" text-anchor="middle">z = 10⁴</text>
+<rect x="748" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="781" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="814" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="847" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="880" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="748" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="781" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="814" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="847" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<rect x="880" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<text x="1035.0" y="175.0" font-size="23.0" font-weight="700" fill="#212529" text-anchor="middle">z = 2·10⁴</text>
+<rect x="953" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="986" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1019" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1052" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1085" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="953" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="986" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1019" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1052" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1085" y="242" width="29" height="36" rx="4" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.2"/>
+<text x="1240.0" y="175.0" font-size="23.0" font-weight="700" fill="#212529" text-anchor="middle">z = 4·10⁴</text>
+<rect x="1158" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1191" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1224" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1257" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1290" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1158" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1191" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1224" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1257" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1290" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<text x="1445.0" y="175.0" font-size="23.0" font-weight="700" fill="#212529" text-anchor="middle">z = √x</text>
+<rect x="1363" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1396" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1429" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1462" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1495" y="200" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1363" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1396" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1429" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1462" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<rect x="1495" y="242" width="29" height="36" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.2"/>
+<text x="1445.0" y="808.0" font-size="21.6" font-weight="700" fill="#2b8a3e" text-anchor="middle">vrais premiers</text>
+<line x1="320" y1="400" x2="1545" y2="400" stroke="#212529" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="1553.0" y="406.0" font-size="20.2" font-weight="700" fill="#212529" text-anchor="start">1</text>
+<text x="60.0" y="394.0" font-size="21.6" font-weight="700" fill="#1c7ed6" text-anchor="start">rapporté à la</text>
+<text x="60.0" y="420.0" font-size="21.6" font-weight="700" fill="#1c7ed6" text-anchor="start">densité réelle</text>
+<polyline points="420,412 625,409 830,396 1035,391 1240,394 1445,391" fill="none" stroke="#1c7ed6" stroke-width="2.4" stroke-opacity="0.6"/>
+<rect x="370" y="393.0" width="100" height="38" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="420.0" y="418.0" font-size="20.2" font-weight="700" fill="#1c7ed6" text-anchor="middle">0,992</text>
+<rect x="575" y="390.0" width="100" height="38" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="625.0" y="415.0" font-size="20.2" font-weight="700" fill="#1c7ed6" text-anchor="middle">0,994</text>
+<rect x="780" y="376.5" width="100" height="38" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="830.0" y="401.5" font-size="20.2" font-weight="700" fill="#1c7ed6" text-anchor="middle">1,003</text>
+<rect x="985" y="372.0" width="100" height="38" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="1035.0" y="397.0" font-size="20.2" font-weight="700" fill="#1c7ed6" text-anchor="middle">1,006</text>
+<rect x="1190" y="375.0" width="100" height="38" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="1240.0" y="400.0" font-size="20.2" font-weight="700" fill="#1c7ed6" text-anchor="middle">1,004</text>
+<rect x="1395" y="372.0" width="100" height="38" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="1445.0" y="397.0" font-size="20.2" font-weight="700" fill="#1c7ed6" text-anchor="middle">1,006</text>
+<line x1="320" y1="540" x2="1545" y2="540" stroke="#212529" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="1553.0" y="546.0" font-size="20.2" font-weight="700" fill="#212529" text-anchor="start">1</text>
+<text x="60.0" y="534.0" font-size="21.6" font-weight="700" fill="#e8590c" text-anchor="start">rapporté à V(z),</text>
+<text x="60.0" y="560.0" font-size="21.6" font-weight="700" fill="#e8590c" text-anchor="start">modèle de Mertens</text>
+<polyline points="420,549 625,536 830,556 1035,598 1240,664 1445,658" fill="none" stroke="#e8590c" stroke-width="2.4" stroke-opacity="0.6"/>
+<rect x="370" y="530.0" width="100" height="38" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="420.0" y="555.0" font-size="20.2" font-weight="700" fill="#e8590c" text-anchor="middle">0,994</text>
+<rect x="575" y="516.5" width="100" height="38" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="625.0" y="541.5" font-size="20.2" font-weight="700" fill="#e8590c" text-anchor="middle">1,003</text>
+<rect x="780" y="537.5" width="100" height="38" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="830.0" y="562.5" font-size="20.2" font-weight="700" fill="#e8590c" text-anchor="middle">0,989</text>
+<rect x="985" y="579.5" width="100" height="38" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="1035.0" y="604.5" font-size="20.2" font-weight="700" fill="#e8590c" text-anchor="middle">0,961</text>
+<rect x="1190" y="645.5" width="100" height="38" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="1240.0" y="670.5" font-size="20.2" font-weight="700" fill="#e8590c" text-anchor="middle">0,917</text>
+<rect x="1395" y="639.5" width="100" height="38" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="1445.0" y="664.5" font-size="20.2" font-weight="700" fill="#e8590c" text-anchor="middle">0,921</text>
+<text x="60.0" y="770.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">Rapportée à la densité réelle des survivants, la règle reste à 1 : la formule des</text>
+<text x="60.0" y="798.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">premiers est le bout d'une loi continue en z, sans marche à z = √x.</text>
+</svg>

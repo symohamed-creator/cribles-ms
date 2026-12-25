@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Helvetica,Arial,sans-serif">
+<rect width="1400" height="860" fill="#fff"/>
+<text x="60.0" y="58.0" font-size="36" font-weight="700" fill="#212529" text-anchor="start">LA LOI DU HASARD, ORDRE PAR ORDRE</text>
+<text x="60.0" y="98.0" font-size="22" font-weight="400" fill="#495057" text-anchor="start">Une colonne du MS-6 près de x = 10⁹, longueurs en √x, constantes omises.</text>
+<text x="60.0" y="128.0" font-size="22" font-weight="400" fill="#495057" text-anchor="start">Chaque ordre connu de la loi de variance interdit des trous plus courts.</text>
+<text x="60.0" y="210.0" font-size="27.0" font-weight="700" fill="#212529" text-anchor="start">Une marche</text>
+<text x="60.0" y="238.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">au moins 4√x de long</text>
+<rect x="500" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="522" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="544" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="566" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="588" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="610" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="632" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="654" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="676" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="698" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="720" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="742" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="764" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="786" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="808" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="830" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="852" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="874" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="896" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="918" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="940" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="962" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="984" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1006" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="1028" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="1050" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="1072" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="1094" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1116" y="194" width="19" height="34" rx="3" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1"/>
+<rect x="1138" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1160" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1182" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1204" y="194" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<line x1="1236" y1="180" x2="1236" y2="790" stroke="#2b8a3e" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="1244.0" y="188.0" font-size="23.0" font-weight="700" fill="#2b8a3e" text-anchor="start">4√x</text>
+<text x="60.0" y="326.0" font-size="27.0" font-weight="700" fill="#212529" text-anchor="start">Ordre de grandeur</text>
+<text x="60.0" y="354.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">Selberg, sous Riemann</text>
+<rect x="500" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="522" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="544" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="566" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="588" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="610" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="632" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="654" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="676" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="698" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="720" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="742" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="764" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="786" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="808" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="830" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="852" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="874" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="896" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="918" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="940" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="962" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="984" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1006" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1028" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1050" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1072" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1094" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1116" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1138" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1160" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1182" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1204" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1226" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1248" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1270" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1292" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1314" y="308" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="496" y="303" width="841" height="44" rx="7" fill="none" stroke="#0c8599" stroke-width="2.6"/>
+<line x1="1307" y1="354" x2="1323" y2="296" stroke="#0c8599" stroke-width="3"/>
+<line x1="1319" y1="354" x2="1335" y2="296" stroke="#0c8599" stroke-width="3"/>
+<text x="500.0" y="376.0" font-size="21.6" font-weight="700" fill="#0c8599" text-anchor="start">trou exclu : plus de √x · ln x, soit 20,7 fois √x</text>
+<text x="500.0" y="400.0" font-size="21.6" font-weight="400" fill="#212529" text-anchor="start">Cramér : un premier dans 45 % des marches</text>
+<text x="60.0" y="496.0" font-size="27.0" font-weight="700" fill="#212529" text-anchor="start">Terme principal</text>
+<text x="60.0" y="524.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">⟺ corrélation de paires forte</text>
+<rect x="500" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="522" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="544" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="566" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="588" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="610" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="632" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="654" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="676" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="698" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="720" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="742" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="764" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="786" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="808" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="830" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="852" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="874" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="896" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="918" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="940" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="962" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="984" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1006" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1028" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1050" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1072" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1094" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1116" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1138" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1160" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1182" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1204" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1226" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1248" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1270" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1292" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="1314" y="478" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="496" y="473" width="841" height="44" rx="7" fill="none" stroke="#e8590c" stroke-width="2.6"/>
+<text x="500.0" y="546.0" font-size="21.6" font-weight="700" fill="#e8590c" text-anchor="start">trou exclu : plus de √(x ln x)</text>
+<text x="500.0" y="570.0" font-size="21.6" font-weight="400" fill="#212529" text-anchor="start">la loi de la partie 10 : s'arrête avant la marche</text>
+<text x="60.0" y="666.0" font-size="27.0" font-weight="700" fill="#212529" text-anchor="start">Second ordre</text>
+<text x="60.0" y="694.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">à chaque hauteur : hypothèse G</text>
+<rect x="500" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="522" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="544" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="566" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="588" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="610" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="632" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="654" y="648" width="19" height="34" rx="3" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<rect x="496" y="643" width="181" height="44" rx="7" fill="none" stroke="#5f3dc4" stroke-width="2.6"/>
+<text x="500.0" y="716.0" font-size="21.6" font-weight="700" fill="#5f3dc4" text-anchor="start">trou exclu : plus de √x</text>
+<text x="500.0" y="740.0" font-size="21.6" font-weight="400" fill="#212529" text-anchor="start">plus court que la marche : Brocard des rayons (partie 4)</text>
+<text x="60.0" y="804.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">Un trou de longueur L pèse L³ dans la variance ; une loi connue à P près ne voit que les trous</text>
+<text x="60.0" y="832.0" font-size="21.6" font-weight="400" fill="#495057" text-anchor="start">où L³ dépasse P. Au second ordre, P ≍ Lx, et la rencontre L² ≍ x tombe sur la marche.</text>
+</svg>

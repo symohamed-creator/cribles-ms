@@ -1,0 +1,7 @@
+q=5 deg P=1 h=3 : C2=0.75685 C3=0.37477 ; K moyen +0.348325 ; amplitude A = +0.000000 ; part de variance expliquée par J 0.000 ; χ(−1)=+1
+q=5 deg P=1 h=4 : C2=0.75685 C3=0.37477 ; K moyen +1.775002 ; amplitude A = +0.000000 ; part de variance expliquée par J 0.000 ; χ(−1)=+1
+q=5 deg P=1 h=5 : C2=0.75685 C3=0.37477 ; K moyen +8.909126 ; amplitude A = +0.000000 ; part de variance expliquée par J 0.000 ; χ(−1)=+1
+q=5 deg P=2 h=3 : C2=0.71078 C3=0.29437 ; K moyen +0.013655 ; amplitude A = +0.000111 ; part de variance expliquée par J 0.160 ; χ(−1)=+1
+q=5 deg P=2 h=4 : C2=0.71078 C3=0.29437 ; K moyen +0.070671 ; amplitude A = +0.000008 ; part de variance expliquée par J 0.063 ; χ(−1)=+1
+q=5 deg P=2 h=5 : C2=0.71078 C3=0.29437 ; K moyen +0.356025 ; amplitude A = +0.000003 ; part de variance expliquée par J 0.292 ; χ(−1)=+1
+q=5 deg P=2 h=6 : C2=0.71078 C3=0.29437 ; K moyen +1.782849 ; amplitude A = +0.000000 ; part de variance expliquée par J 0.023 ; χ(−1)=+1

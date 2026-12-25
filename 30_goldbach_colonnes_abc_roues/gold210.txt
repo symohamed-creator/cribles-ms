@@ -1,0 +1,2 @@
+MS-210, M ≤ 2.0e+06 : dernier M avec un couple ouvert vide = 5002 ; avec un couple ≤ 1 écriture = 5002
+   couple le plus pauvre ÷ prévu, 300 M de [X/2, X] : min 0.910, moyenne 0.960

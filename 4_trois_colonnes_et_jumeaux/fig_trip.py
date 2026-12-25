@@ -1,0 +1,25 @@
+import json,numpy as np,matplotlib
+matplotlib.use('Agg'); import matplotlib.pyplot as plt
+plt.rcParams.update({'font.family':'DejaVu Sans','font.size':8,'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':'#888','axes.linewidth':.6,'xtick.color':'#555','ytick.color':'#555','svg.fonttype':'none'})
+P=json.load(open('pred30_300.json'));M=json.load(open('mes30_300.json'))
+fig,ax=plt.subplots(1,2,figsize=(7.2,2.9))
+a=ax[0]; x=np.array([P['T'][k] for k in M['T']]);y=np.array([M['T'][k][0] for k in M['T']]);e=np.array([M['T'][k][1] for k in M['T']])
+a.plot([-.33,.42],[-.33,.42],color='#bbb',lw=.8,zorder=1)
+a.errorbar(x,y,yerr=e,fmt='o',ms=3.2,color='#4b3fbf',ecolor='#b9b3ea',elinewidth=.8,mec='white',mew=.4,zorder=3)
+a.set_xlabel('prévu par Hardy–Littlewood'); a.set_ylabel('mesuré sur les premiers'); a.set_title('Trois colonnes du MS-30 : 56 triplets',fontsize=8.5,loc='left',color='#222')
+a.grid(color='#eee',lw=.5); a.set_xlim(-.33,.42); a.set_ylim(-.36,.42)
+a.text(.40,-.31,'droite : mesuré = prévu',ha='right',fontsize=7,color='#777')
+b=ax[1]
+def rd(f): 
+    w=open(f).read().split(); return np.array([float(t[2:]) for t in w[0::2]]),np.array([float(t[2:]) for t in w[1::2]])
+h6,j6=rd('tw6.txt');h12,j12=rd('tw12.txt'); hh=np.array([1e3,1e8])
+b.plot(hh,-0.03047*np.log(hh)-0.082,color='#bbb',lw=.8); b.plot(hh,-0.03047*np.log(hh)-0.217,color='#bbb',lw=.8)
+b.plot(h6,j6,'o-',ms=3,lw=1.2,color='#4b3fbf',mec='white',mew=.4); b.plot(h12,j12,'o-',ms=3,lw=1.2,color='#c2185b',mec='white',mew=.4)
+b.errorbar([9720],[-0.365],yerr=[0.019],fmt='D',ms=4,color='#4b3fbf',mec='#222',mew=.6,ecolor='#222',elinewidth=.8,zorder=5)
+b.errorbar([9720],[-0.502],yerr=[0.013],fmt='D',ms=4,color='#c2185b',mec='#222',mew=.6,ecolor='#222',elinewidth=.8,zorder=5)
+b.set_xscale('log'); b.set_xlabel('longueur H du bloc'); b.set_ylabel('covariance ÷ (moyenne × densité)')
+b.set_title('Jumeaux : colonnes cousines par 5',fontsize=8.5,loc='left',color='#222'); b.grid(color='#eee',lw=.5)
+b.text(1.3e8,j6[-1],'11 et 17',fontsize=7,color='#4b3fbf',va='center'); b.text(1.3e8,j12[-1]+0.035,'11 et 29,\n17 et 29',fontsize=7,color='#c2185b',va='center')
+b.text(1.5e5,-0.345,'droites grises : pente − 0,0305 par unité de ln H\nlosanges : vrais jumeaux, de 10⁹ à 4·10¹⁰',fontsize=7,color='#777')
+b.set_xlim(7e2,2.5e9); b.set_ylim(-0.86,-0.27)
+fig.tight_layout(w_pad=2); fig.savefig('triplets.svg')

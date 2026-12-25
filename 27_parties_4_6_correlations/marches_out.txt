@@ -1,0 +1,1 @@
+marches 6347 ; Σ D² / Σ E·λ = 1.0187 ; Σ D² / Σ E = 0.3408 ; λ moyen prévu 0.3346 ; D moyen -0.72

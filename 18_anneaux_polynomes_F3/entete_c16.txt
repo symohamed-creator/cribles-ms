@@ -1,0 +1,2 @@
+n 16 hp 6 intervalles 59049 irreductibles 2690010
+rayonT 1344800 1345210 rayonQ 1344800 1345210 rayon3 1345005 1345005

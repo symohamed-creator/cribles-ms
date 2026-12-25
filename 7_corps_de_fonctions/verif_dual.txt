@@ -1,0 +1,4 @@
+q=5 h=3 P=(2, 0, 1) L=1 : 5 irréductibles, max|K| = 2.584e-03, écart max direct/dual = 5.16e-16
+q=5 h=4 P=(2, 0, 1) L=1 : 5 irréductibles, max|K| = 2.525e-04, écart max direct/dual = 2.54e-15
+q=5 h=4 P=(0, 1) L=1 : 4 irréductibles, max|K| = 2.980e-06, écart max direct/dual = 5.09e-14
+q=3 h=5 P=(1, 0, 1) L=2 : 5 irréductibles, max|K| = 3.473e-03, écart max direct/dual = 1.38e-15

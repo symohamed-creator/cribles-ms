@@ -1,0 +1,5 @@
+Le cas des jumeaux (dossier, 4.C.9) : marches symétriques M_k = [(6k-1)^2, (6k+1)^2] pour tout k.
+sym.c : gcc -O3 -o sym sym.c -lm ; ./sym X z
+Pour les k avec X < (6k-1)^2 <= 2X : nombre d'échecs de Brocard des rayons (tous les k), moments sum d^2 et sum d^4,
+sum d^2 sur la famille criblée ((6k-1)(6k+1) sans facteur entre 5 et z) et sur les jumeaux.
+Vérifié : aucun échec pour (6k-1)^2 <= 2e10 et sur le bloc ]1e11, 2e11].

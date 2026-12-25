@@ -1,0 +1,9 @@
+Goldbach des colonnes et abc des roues (dossier 9.T ; article, partie 7).
+gold.py N X : pour la roue MS-N et tout pair M ≤ X, compte les écritures M = a + b dans chaque couple de colonnes ouvert (une convolution FFT par couple) ; donne le seuil M_N (dernier couple vide) et la part du couple le plus pauvre. N = 6, 30 : X = 4·10⁶ (≈ 1 min) ; N = 210 : X = 2·10⁶ (≈ 6 min) → gold210.txt.
+   Résultats : M_6 = 10, M_30 = 152, M_210 = 5 002 ; plus pauvre ÷ part : 0,981 ; 0,970 ; 0,910.
+abc.c k B : toutes les égalités a + b = c (pgcd 1, a ≤ b) faites des k premiers gardiens, avec c ≤ B.
+   gcc -O3 -o abc abc.c -lm ; ./abc 8 1000000000000000000 (≈ 2 min).
+   Comptes 1, 4, 17, 63, 190, 545, 1433, 3649 (= de Weger ; von Känel–Matschke ; OEIS A362593).
+seuil.c N X pmax : seuil de Goldbach des colonnes par comptage direct (gcc -O3 -o seuil seuil.c ; ./seuil 2310 1000000 11, ≈ 1 min).
+   Résultats : 152 (MS-30), 5 002 (MS-210), 177 404 (MS-2310, jusqu'à 10⁶). Modèle aléatoire et inversion avec abc : dossier 9.U.
+abcd.c : comme abc.c, mais DUMP=1 ./abcd 8 1000000000000000000 écrit la liste des 3 649 égalités → triples8.txt (utilisée pour la mesure RST de 9.V.1 : ln(c/R)/√(ln R/ln ln R), à comparer à 4√3).

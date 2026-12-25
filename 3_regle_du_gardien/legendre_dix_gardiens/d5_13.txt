@@ -1,0 +1,22 @@
+disposition (0, 0) poids 12 : A = -0.008475
+disposition (0, 1) poids 66 : A = +0.000336
+disposition (0, 2) poids 66 : A = +0.002450
+disposition (0, 3) poids 66 : A = +0.000042
+disposition (0, 4) poids 66 : A = +0.001014
+disposition (0, 5) poids 66 : A = +0.004036
+disposition (0, 6) poids 66 : A = +0.002341
+disposition (1, 2) poids 60 : A = -0.009422
+disposition (1, 3) poids 120 : A = +0.002318
+disposition (1, 4) poids 120 : A = +0.002468
+disposition (1, 5) poids 120 : A = +0.002249
+disposition (1, 6) poids 120 : A = -0.002666
+disposition (1, 7) poids 60 : A = +0.009479
+disposition (2, 4) poids 60 : A = +0.009883
+disposition (2, 5) poids 120 : A = -0.003528
+disposition (2, 6) poids 120 : A = -0.003142
+disposition (2, 7) poids 120 : A = -0.003685
+disposition (3, 6) poids 60 : A = -0.008533
+disposition (3, 7) poids 120 : A = +0.002740
+disposition (3, 8) poids 60 : A = +0.007781
+disposition (4, 8) poids 60 : A = -0.010113
+q=5 p=13 (p/5)=-1 m=20000 : A_N reconstruit = 0.010617 ; facteur A_pN(0,0)/A_N = -0.7983

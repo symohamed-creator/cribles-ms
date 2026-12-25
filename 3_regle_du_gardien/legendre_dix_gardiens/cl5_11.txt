@@ -1,0 +1,4 @@
+trois égaux [0.010954]
+deux égaux [0.000373, -0.000849, 0.001144]
+distincts [0.001136, -0.000103, -6.1e-05]
+q=5 p=11 : x1/x0 = 0.0203  x2/x0 = 0.0296  facteur prédit par l'identité = 0.2717

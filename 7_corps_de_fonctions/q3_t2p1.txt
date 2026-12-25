@@ -1,0 +1,9 @@
+TRIPLETS q=3 deg P=2 h=3 : somme moyenne +0.10583 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +3.880e-02 ; part de variance 0.025 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=4 : somme moyenne +0.06336 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +6.036e-02 ; part de variance 0.569 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=5 : somme moyenne +0.07239 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +5.034e-02 ; part de variance 0.559 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=6 : somme moyenne +0.06511 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +2.421e-02 ; part de variance 0.209 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=7 : somme moyenne +0.06679 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +6.676e-03 ; part de variance 0.039 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=8 : somme moyenne +0.06571 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +3.208e-02 ; part de variance 0.880 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=9 : somme moyenne +0.06818 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +1.816e-02 ; part de variance 0.875 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=10 : somme moyenne +0.06888 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +2.813e-02 ; part de variance 0.993 ; χ(−1)=+1
+TRIPLETS q=3 deg P=2 h=11 : somme moyenne +0.07206 (prédiction 3/2·(deg P/|P|)² = 0.07407) ; amplitude du terme en J +1.926e-02 ; part de variance 0.997 ; χ(−1)=+1

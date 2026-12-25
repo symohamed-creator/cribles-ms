@@ -1,0 +1,5 @@
+Annexe R de l'article « Les cribles MS » (24 décembre 2026) : preuves complètes des énoncés E4 à E7.
+- annexe.tex : source XeLaTeX de l'annexe (xelatex deux fois).
+- checkB34.py : vérifie en arithmétique exacte les identités R3 (paires) et R4 (triplets, N | H),
+  sur une période complète (N = 30, z = 13) ; R4 échoue pour H = 45, comme prévu.
+- checkB6.py : vérifie la proposition R6, F(H)/H = -(φ(N)/N) Λ(m)/φ(m), pour N = 30, H ≤ 3·10^5.

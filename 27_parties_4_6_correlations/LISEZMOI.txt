@@ -1,0 +1,4 @@
+Parties 4 et 6 relues par la théorie des corrélations (dossier 9.Q).
+marches.c P0 P1 : D = π+ − π− dans chaque marche [p², q²), comparé sans paramètre à la loi universelle (conducteur 3) → marches_out.txt (p de 3·10⁴ à 10⁵, ≈ 2 min).
+famille.py : identité exacte de variance pour une famille criblée (premiers, jumeaux ; z = 1000) et poids G_f(H) → famille_out.txt.
+tw.c X0 X1 : variance des vrais jumeaux par blocs (972, 9720, 97200), comparée à la série des quadruplets → tw_out.txt (≈ 15 s pour 10⁹–3·10⁹).

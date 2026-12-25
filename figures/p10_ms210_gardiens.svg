@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="800" viewBox="0 0 1260 800" font-family="Helvetica,Arial,sans-serif">
+<rect width="1260" height="800" fill="#fff"/>
+<text x="60.0" y="58.0" font-size="36" font-weight="700" fill="#212529" text-anchor="start">LE MS-210 VU PAR SES TROIS GARDIENS</text>
+<text x="60.0" y="98.0" font-size="22" font-weight="400" fill="#495057" text-anchor="start">Chaque colonne est une position des roues de 3, 5 et 7.</text>
+<text x="60.0" y="128.0" font-size="22" font-weight="400" fill="#495057" text-anchor="start">La colonne 1 ne parle qu'aux colonnes alignées avec elle.</text>
+<text x="228.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 1</text>
+<text x="228.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 1</text>
+<text x="354.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 1</text>
+<text x="354.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 2</text>
+<text x="480.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 1</text>
+<text x="480.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 3</text>
+<text x="606.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 1</text>
+<text x="606.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 4</text>
+<text x="732.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 2</text>
+<text x="732.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 1</text>
+<text x="858.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 2</text>
+<text x="858.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 2</text>
+<text x="984.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 2</text>
+<text x="984.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 3</text>
+<text x="1110.0" y="219.0" font-size="17.6" font-weight="700" fill="#5f3dc4" text-anchor="middle">mod 3 : 2</text>
+<text x="1110.0" y="243.0" font-size="17.6" font-weight="700" fill="#e8590c" text-anchor="middle">mod 5 : 4</text>
+<text x="146.0" y="300.0" font-size="17.6" font-weight="700" fill="#0c8599" text-anchor="end">mod 7 : 1</text>
+<rect x="170.0" y="265.0" width="116.0" height="58.0" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2.2"/>
+<text x="228.0" y="301.2" font-size="27.0" font-weight="700" fill="#1c7ed6" text-anchor="middle">1</text>
+<rect x="296" y="265" width="116" height="58" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="354.0" y="301.0" font-size="27.0" font-weight="700" fill="#e8590c" text-anchor="middle">127</text>
+<rect x="422" y="265" width="116" height="58" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="480.0" y="301.0" font-size="27.0" font-weight="700" fill="#e8590c" text-anchor="middle">43</text>
+<rect x="548" y="265" width="116" height="58" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="606.0" y="301.0" font-size="27.0" font-weight="700" fill="#e8590c" text-anchor="middle">169</text>
+<rect x="674" y="265" width="116" height="58" rx="6" fill="#f3f0ff" stroke="#5f3dc4" stroke-width="2"/>
+<text x="732.0" y="301.0" font-size="27.0" font-weight="700" fill="#5f3dc4" text-anchor="middle">71</text>
+<rect x="800" y="265" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="858.0" y="301.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">197</text>
+<rect x="926" y="265" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="984.0" y="301.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">113</text>
+<rect x="1052" y="265" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="1110.0" y="301.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">29</text>
+<text x="146.0" y="368.0" font-size="17.6" font-weight="700" fill="#0c8599" text-anchor="end">mod 7 : 2</text>
+<rect x="170" y="333" width="116" height="58" rx="6" fill="#e3fafc" stroke="#0c8599" stroke-width="2"/>
+<text x="228.0" y="369.0" font-size="27.0" font-weight="700" fill="#0c8599" text-anchor="middle">121</text>
+<rect x="296" y="333" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="354.0" y="369.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">37</text>
+<rect x="422" y="333" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="480.0" y="369.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">163</text>
+<rect x="548" y="333" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="606.0" y="369.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">79</text>
+<rect x="674" y="333" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="732.0" y="369.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">191</text>
+<rect x="800" y="333" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="858.0" y="369.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">107</text>
+<rect x="926" y="333" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="984.0" y="369.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">23</text>
+<rect x="1052" y="333" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="1110.0" y="369.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">149</text>
+<text x="146.0" y="436.0" font-size="17.6" font-weight="700" fill="#0c8599" text-anchor="end">mod 7 : 3</text>
+<rect x="170" y="401" width="116" height="58" rx="6" fill="#e3fafc" stroke="#0c8599" stroke-width="2"/>
+<text x="228.0" y="437.0" font-size="27.0" font-weight="700" fill="#0c8599" text-anchor="middle">31</text>
+<rect x="296" y="401" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="354.0" y="437.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">157</text>
+<rect x="422" y="401" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="480.0" y="437.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">73</text>
+<rect x="548" y="401" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="606.0" y="437.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">199</text>
+<rect x="674" y="401" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="732.0" y="437.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">101</text>
+<rect x="800" y="401" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="858.0" y="437.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">17</text>
+<rect x="926" y="401" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="984.0" y="437.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">143</text>
+<rect x="1052" y="401" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="1110.0" y="437.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">59</text>
+<text x="146.0" y="504.0" font-size="17.6" font-weight="700" fill="#0c8599" text-anchor="end">mod 7 : 4</text>
+<rect x="170" y="469" width="116" height="58" rx="6" fill="#e3fafc" stroke="#0c8599" stroke-width="2"/>
+<text x="228.0" y="505.0" font-size="27.0" font-weight="700" fill="#0c8599" text-anchor="middle">151</text>
+<rect x="296" y="469" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="354.0" y="505.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">67</text>
+<rect x="422" y="469" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="480.0" y="505.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">193</text>
+<rect x="548" y="469" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="606.0" y="505.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">109</text>
+<rect x="674" y="469" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="732.0" y="505.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">11</text>
+<rect x="800" y="469" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="858.0" y="505.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">137</text>
+<rect x="926" y="469" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="984.0" y="505.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">53</text>
+<rect x="1052" y="469" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="1110.0" y="505.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">179</text>
+<text x="146.0" y="572.0" font-size="17.6" font-weight="700" fill="#0c8599" text-anchor="end">mod 7 : 5</text>
+<rect x="170" y="537" width="116" height="58" rx="6" fill="#e3fafc" stroke="#0c8599" stroke-width="2"/>
+<text x="228.0" y="573.0" font-size="27.0" font-weight="700" fill="#0c8599" text-anchor="middle">61</text>
+<rect x="296" y="537" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="354.0" y="573.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">187</text>
+<rect x="422" y="537" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="480.0" y="573.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">103</text>
+<rect x="548" y="537" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="606.0" y="573.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">19</text>
+<rect x="674" y="537" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="732.0" y="573.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">131</text>
+<rect x="800" y="537" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="858.0" y="573.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">47</text>
+<rect x="926" y="537" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="984.0" y="573.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">173</text>
+<rect x="1052" y="537" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="1110.0" y="573.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">89</text>
+<text x="146.0" y="640.0" font-size="17.6" font-weight="700" fill="#0c8599" text-anchor="end">mod 7 : 6</text>
+<rect x="170" y="605" width="116" height="58" rx="6" fill="#e3fafc" stroke="#0c8599" stroke-width="2"/>
+<text x="228.0" y="641.0" font-size="27.0" font-weight="700" fill="#0c8599" text-anchor="middle">181</text>
+<rect x="296" y="605" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="354.0" y="641.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">97</text>
+<rect x="422" y="605" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="480.0" y="641.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">13</text>
+<rect x="548" y="605" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="606.0" y="641.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">139</text>
+<rect x="674" y="605" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="732.0" y="641.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">41</text>
+<rect x="800" y="605" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="858.0" y="641.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">167</text>
+<rect x="926" y="605" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="984.0" y="641.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">83</text>
+<rect x="1052" y="605" width="116" height="58" rx="6" fill="#f1f3f5" stroke="#ced4da" stroke-width="1"/>
+<text x="1110.0" y="641.0" font-size="24.3" font-weight="400" fill="#adb5bd" text-anchor="middle">209</text>
+<rect x="60" y="709" width="30" height="22" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="100.0" y="727.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">la colonne 1</text>
+<rect x="352" y="709" width="30" height="22" rx="4" fill="#f3f0ff" stroke="#5f3dc4" stroke-width="1.6"/>
+<text x="392.0" y="727.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">1 cousine par 3</text>
+<rect x="644" y="709" width="30" height="22" rx="4" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="684.0" y="727.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">3 cousines par 5</text>
+<rect x="936" y="709" width="30" height="22" rx="4" fill="#e3fafc" stroke="#0c8599" stroke-width="1.6"/>
+<text x="976.0" y="727.0" font-size="20.2" font-weight="400" fill="#495057" text-anchor="start">5 cousines par 7</text>
+<text x="60.0" y="769.0" font-size="20.2" font-weight="400" fill="#212529" text-anchor="start">Les 38 autres diffèrent de la colonne 1 par deux gardiens ou plus : la règle y est nulle.</text>
+</svg>

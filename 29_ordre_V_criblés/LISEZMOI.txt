@@ -1,0 +1,5 @@
+Terme d'ordre V de la transition des criblés (dossier 9.R.2, théorème G de la note).
+exact.py N : λ_z(H) exact par l'identité en d (poids des jumeaux ω_z, bloc net), z = 10³, 10⁴, 10⁵, H ≤ N (N = 10⁷ ≈ 3 min) → exact.npy.
+compare.py : compare λ exact à l'ordre 1, à l'ancienne forme −V[c₁ρ + κ_w] (fausse) et à la forme démontrée −V(γ + ln 2π + D_w)ρ(u).
+lemme.py : vérifie Ω_z(z^v) = ln z ∫ρ + γρ(v) + O(1/ln z) et c_Ω + I_Ψ = γ + ln 2π + D_w.
+ipsi2.py : I_Ψ = ∫(Ψ − 1_{t<1}) dt/t pour les poids net, triangle, sin², contre ln 2π + D_w.

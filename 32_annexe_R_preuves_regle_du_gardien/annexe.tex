@@ -1,0 +1,264 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=20mm,bottom=22mm,left=18mm,right=18mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{DejaVu Sans}
+\setmathfont{DejaVu Math TeX Gyre}
+\setmathfont{Latin Modern Math}[range={it/greek},Scale=1.08]
+\usepackage{polyglossia}\setdefaultlanguage{french}
+\usepackage{xcolor,enumitem,array}
+\usepackage[most]{tcolorbox}
+\definecolor{acc}{HTML}{5F3DC4}
+\definecolor{accm}{HTML}{D0BFFF}
+\definecolor{accl}{HTML}{F6F3FF}
+\definecolor{ink}{HTML}{1F2328}
+\definecolor{okb}{HTML}{DAFBE1}\definecolor{okt}{HTML}{116329}
+\definecolor{obb}{HTML}{FFF1C2}\definecolor{obt}{HTML}{7D4E00}
+\color{ink}
+\pagestyle{empty}
+\linespread{1.18}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\setlist{nosep,leftmargin=16pt,topsep=2pt}
+\newtcbox{\pok}{on line,colback=okb,colframe=okb,coltext=okt,boxrule=0pt,arc=5pt,left=4pt,right=4pt,top=0.6pt,bottom=0.6pt,fontupper=\bfseries\scriptsize}
+\newtcbox{\pob}{on line,colback=obb,colframe=obb,coltext=obt,boxrule=0pt,arc=5pt,left=4pt,right=4pt,top=0.6pt,bottom=0.6pt,fontupper=\bfseries\scriptsize}
+% énoncé : #1 = genre et numéro, #2 = nom, #3 = pastilles
+\newtcolorbox{enonce}[3]{enhanced,breakable,colback=white,colframe=accm,boxrule=0.5pt,toprule=2.2pt,
+  borderline north={2.2pt}{0pt}{acc},arc=2pt,left=9pt,right=9pt,top=5pt,bottom=5pt,before skip=7pt,after skip=5pt,
+  fontupper=\small,title={\textcolor{acc}{\footnotesize\bfseries\MakeUppercase{#1}}\quad{\normalsize\bfseries #2}\hfill #3},
+  coltitle=ink,colbacktitle=white,attach title to upper,after title={\par\smallskip}}
+\newenvironment{preuve}[1][Preuve]{\par\smallskip{\color{acc}\bfseries #1.}~}{\hfill{\color{acc}$\blacksquare$}\par\medskip}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\pgcd}{pgcd}
+\DeclareMathOperator{\cond}{cond}
+\DeclareMathOperator{\li}{li}
+\newcommand{\eg}{\mathrm{e}^{\gamma}}
+\newcommand{\sect}[1]{\par\medskip{\large\bfseries #1}\par\smallskip}
+\begin{document}
+
+{\fontsize{17pt}{21pt}\selectfont\bfseries\color{acc} Annexe R — Les preuves de la règle du gardien\par}
+\vspace{3pt}{\color{acc}\rule{\linewidth}{1.6pt}}
+\vspace{2pt}
+
+Cette annexe démontre les énoncés E4 à E7 du tableau « Ce qui est classique, ce qui est personnel » (partie 11) : la règle du gardien pour les criblés (E4), sa forme à trois colonnes (E5), sa version conditionnelle pour les premiers (E6), et le critère des parts égales (E7). Elle se lit seule : chaque énoncé est suivi de sa preuve complète, et les seuls résultats empruntés sont nommés à l'endroit où ils servent. La note de recherche en anglais en est une version antérieure : la proposition R6 y est seulement esquissée, et la réciproque du théorème R12 y est encore une conjecture. Le tableau final dit à quel énoncé de l'article chaque résultat répond.
+
+\sect{R0. Cadre et notations}
+
+$N$ est sans facteur carré et divisible par $6$ (la largeur d'un crible MS) ; $\varphi$ est l'indicatrice d'Euler et $\rho=N/\varphi(N)$. Deux \emph{colonnes vivantes} sont deux classes $a\neq b$ inversibles modulo $N$. On pose
+\[
+c=b-a,\qquad m=\frac{N}{\pgcd(c,N)},\qquad \beta(a,b)=\frac{\Lambda(m)}{\varphi(m)}=\begin{cases}\dfrac{\ln q}{q-1}&\text{si } m=q \text{ est premier},\\[4pt] 0&\text{sinon.}\end{cases}
+\]
+$\beta(a,b)$ est la \emph{règle du gardien} de la partie 10. Soit $z$ plus grand que tout premier de $N$, $S_z$ l'ensemble des entiers sans facteur premier $\le z$, $P=\prod_{p\le z}p$ (donc $N\mid P$), et
+\[
+W=\prod_{\substack{p\le z\\ p\nmid N}}\Big(1-\frac1p\Big),\qquad V(z)=\prod_{p\le z}\Big(1-\frac1p\Big)=\frac{\varphi(N)}{N}\,W .
+\]
+On tire $t$ uniformément dans $\{0,\dots,P-1\}$ et l'on compte, pour $H\ge1$, $Y_a(t)=\#\{n\in S_z:\ t<n\le t+H,\ n\equiv a\ (N)\}$. Comme $S_z$ est $P$-périodique et a la densité $W/N$ dans chaque colonne vivante, $\E[Y_a]=WH/N$ exactement. Pour $h\neq0$ et $0,h_1,h_2$ distincts, les \emph{séries singulières tronquées} sont
+\[
+\Sg_z(h)=\prod_{\substack{p\le z\\ p\nmid N}}\frac{1-\nu_p(h)/p}{(1-1/p)^2},\qquad
+\Sg_z(0,h_1,h_2)=\prod_{\substack{p\le z\\ p\nmid N}}\frac{1-\nu_p(h_1,h_2)/p}{(1-1/p)^3},
+\]
+où $\nu_p(h)$, resp. $\nu_p(h_1,h_2)$, est le nombre de restes distincts de $\{0,h\}$, resp. $\{0,h_1,h_2\}$, modulo $p$. Les séries \emph{complètes} $\Sg^{(N)}$ sont les mêmes produits sur tous les $p\nmid N$ ; explicitement $\Sg^{(N)}(h)=C_N\prod_{p\mid h,\,p\nmid N}\frac{p-1}{p-2}$, avec $C_N=\prod_{p\nmid N}\big(1-(p-1)^{-2}\big)$. La série \emph{connexe} des triplets est $\Sg_{z,0}(0,h_1,h_2)=\Sg_z(0,h_1,h_2)-\Sg_z(h_1)-\Sg_z(h_2)-\Sg_z(h_2-h_1)+2$.
+
+\sect{R1. Deux identités exactes}
+
+\begin{enonce}{Lemme R1}{Les densités locales}{\pok{démontré}}
+Si $h_1\equiv a_2-a_1$, $h_2\equiv a_3-a_1 \pmod N$ et $0,h_1,h_2$ sont distincts, la proportion des $n\in\{0,\dots,P-1\}$ tels que $n\equiv a_1\pmod N$ et $n,\ n+h_1,\ n+h_2\in S_z$ vaut exactement $N^{-1}W^3\,\Sg_z(0,h_1,h_2)$. De même, pour $h\equiv b-a$, la proportion des $n\equiv a$ avec $n,\ n+h\in S_z$ vaut $N^{-1}W^2\,\Sg_z(h)$.
+\end{enonce}
+\begin{preuve}
+Par le théorème chinois, les conditions sont indépendantes modulo chaque $p\le z$. Pour $p\mid N$, la condition $n\equiv a_1\pmod p$ a la densité $1/p$ et entraîne $n+h_i\equiv a_{i+1}\not\equiv0 \pmod p$ ; ces premiers apportent le facteur $\prod_{p\mid N}1/p=1/N$. Pour $p\le z$, $p\nmid N$, le reste de $n$ doit éviter les $\nu_p$ classes $0,-h_1,-h_2$, d'où la densité $1-\nu_p/p=(1-1/p)^3\cdot\frac{1-\nu_p/p}{(1-1/p)^3}$. Le produit sur $p$ donne l'énoncé ; le cas des paires est identique.
+\end{preuve}
+
+\begin{enonce}{Lemme R2}{Les poids d'un bloc}{\pok{démontré}}
+Soit $c\not\equiv0\pmod N$. Alors $\sum_{0<|h|<H,\ h\equiv c\,(N)}(H-|h|)=H^2/N+E_N(c)$, avec $|E_N(c)|\le N$, et $E_N(c)=0$ si $N\mid H$. Si $N\mid H$, posons $w(h_1,h_2)=\big(H-\operatorname{ét}\{0,h_1,h_2\}\big)_+$, où $\operatorname{ét}$ désigne l'étendue (le plus grand moins le plus petit). Pour tout $h_1$ avec $|h_1|<H$ et toutes classes $c,c'$,
+\[
+\sum_{h_2\equiv c'}w(h_1,h_2)=\frac{H\,(H-|h_1|)}{N},\qquad \sum_{h_1\equiv c,\ h_2\equiv c'}w(h_1,h_2)=\frac{H^3}{N^2},
+\]
+et de même quand on permute les rôles de $h_1$, $h_2$ et $h_2-h_1$.
+\end{enonce}
+\begin{preuve}
+Dans un bloc $B$ de $H$ entiers consécutifs, le nombre de couples $(n,n')\in B^2$ tels que $n'-n=h$ vaut $H-|h|$. Donc $\sum_{h\equiv c}(H-|h|)=\sum_{u\bmod N}n_u\,n_{u+c}$, où $n_u$ compte les $n\in B$ congrus à $u$ (le cas $h=0$ n'apparaît pas, car $c\not\equiv0$). Écrivons $n_u=H/N+\delta_u$, avec $\sum_u\delta_u=0$ et $|\delta_u|<1$ : la somme vaut $H^2/N+\sum_u\delta_u\delta_{u+c}$, d'où $|E_N(c)|\le N$, et $E_N(c)=0$ si $N\mid H$ puisqu'alors tous les $\delta_u$ sont nuls. Pour les triplets, $w(h_1,h_2)$ est le nombre d'entiers $t$ tels que $\{0,h_1,h_2\}\subset\,]t,t+H]$. Pour $h_1$ fixé, il y a $H-|h_1|$ valeurs de $t$ telles que $0,h_1\in\,]t,t+H]$, et, si $N\mid H$, la classe $c'$ a exactement $H/N$ éléments dans chaque $]t,t+H]$. La somme sur $h_1\equiv c$ se fait de la même façon et donne $H(H/N)^2$. Les trois points jouent des rôles symétriques.
+\end{preuve}
+
+\begin{enonce}{Théorème R3 · E4}{Deux colonnes : l'identité exacte}{\pok{démontré}}
+Pour tout $H\ge1$ et toutes colonnes vivantes $a\neq b$,
+\[
+\Cov(Y_a,Y_b)=\frac{W^2}{N}\Big(\sum_{\substack{0<|h|<H\\ h\equiv c\ (N)}}(H-|h|)\big(\Sg_z(h)-1\big)+E_N(c)\Big).
+\]
+\end{enonce}
+\begin{preuve}
+$\E[Y_aY_b]$ est la moyenne sur $t$ du nombre de couples $(n,n')$ du bloc tels que $n\equiv a$, $n'\equiv b$ et $n,n'\in S_z$. Écrivons $n'=n+h$, avec $h\ne0$ puisque $a\ne b$, et $h\equiv c$. Un couple d'écart $h$ est contenu dans $H-|h|$ des $P$ blocs d'une période ; par le lemme R1, $\E[Y_aY_b]=\frac{W^2}{N}\sum_{h\equiv c}(H-|h|)\,\Sg_z(h)$. Par le lemme R2, $\E[Y_a]\E[Y_b]=\frac{W^2H^2}{N^2}=\frac{W^2}{N}\Big(\sum_{h\equiv c}(H-|h|)-E_N(c)\Big)$. On retranche.
+\end{preuve}
+
+\begin{enonce}{Théorème R4 · E5}{Trois colonnes : l'identité exacte, pour $N\mid H$}{\pok{démontré}}
+Soient $a_1,a_2,a_3$ trois colonnes vivantes distinctes, $c_1=a_2-a_1$, $c_2=a_3-a_1$, et supposons $N\mid H$. Le cumulant joint $\kappa_3=\E[Y_1Y_2Y_3]-\sum\E[Y_iY_j]\E[Y_k]+2\prod\E[Y_i]$ vaut
+\[
+\kappa_3=\frac{W^3}{N}\,K_z(H),\qquad K_z(H)=\sum_{h_1\equiv c_1,\ h_2\equiv c_2}w(h_1,h_2)\,\Sg_{z,0}(0,h_1,h_2),
+\]
+et donc $\kappa_3/(\E[Y_1]\,V(z)^2)=\rho^2\,K_z(H)/H$.
+\end{enonce}
+\begin{preuve}
+Comme pour R3, un triplet de positions $(n,n+h_1,n+h_2)$ est contenu dans $w(h_1,h_2)$ blocs, et le lemme R1 donne $\E[Y_1Y_2Y_3]=\frac{W^3}{N}\sum w\,\Sg_z(0,h_1,h_2)$. Pour les produits, le calcul de R3 donne $\E[Y_1Y_2]=\frac{W^2}{N}\sum_{h_1\equiv c_1}(H-|h_1|)\Sg_z(h_1)$, et $\E[Y_3]=WH/N$. Par le lemme R2, $\frac{H}{N}(H-|h_1|)=\sum_{h_2\equiv c_2}w(h_1,h_2)$, donc $\E[Y_1Y_2]\E[Y_3]=\frac{W^3}{N}\sum w\,\Sg_z(h_1)$. De même, avec la forme permutée du lemme R2, $\E[Y_1Y_3]\E[Y_2]=\frac{W^3}{N}\sum w\,\Sg_z(h_2)$ et $\E[Y_2Y_3]\E[Y_1]=\frac{W^3}{N}\sum w\,\Sg_z(h_2-h_1)$. Enfin $\prod\E[Y_i]=\frac{W^3H^3}{N^3}=\frac{W^3}{N}\sum w$. On regroupe ; la forme normalisée suit de $\E[Y_1]=WH/N$ et $W/V(z)=\rho$.
+\end{preuve}
+
+\textbf{Pourquoi $N\mid H$.} Sans cette condition, chaque produit $\E[Y_iY_j]\E[Y_k]$ reçoit une erreur de bord de taille $O(H)$ par classe, du même ordre que $K_z(H)$ : l'identité tombe. La condition est structurelle, pas technique.
+
+\textbf{Vérification.} Les deux identités ont été recalculées en arithmétique rationnelle exacte, sur une période complète ($N=30$, $z=13$, $P=30\,030$) : R3 pour $H=30$ et $H=41$ et cinq paires de colonnes, R4 pour $H=30$ et trois triplets. Pour $H=45$, où $N\nmid H$, l'identité R4 est fausse, comme prévu (programme \texttt{checkB34.py}).
+
+\sect{R2. La somme des séries singulières le long d'une classe}
+
+\begin{enonce}{Lemme R5}{La troncature}{\pok{démontré}}
+Si $0<|h|<z$, alors $\Sg_z(h)=\theta_2\,\Sg^{(N)}(h)$, avec $\theta_2=\prod_{p>z}\big(1-(p-1)^{-2}\big)^{-1}=1+O\big(1/(z\ln z)\big)$. Si de plus $|h_1|,|h_2|,|h_2-h_1|<z$, alors $\Sg_z(0,h_1,h_2)=\theta_3\,\Sg^{(N)}(0,h_1,h_2)$, avec $\theta_3=\prod_{p>z}\frac{(1-1/p)^3}{1-3/p}=1+O\big(1/(z\ln z)\big)$.
+\end{enonce}
+\begin{preuve}
+Un premier $p>z$ ne divise aucun entier non nul de valeur absolue $<z$ : on a $\nu_p=2$, resp. $3$, et le facteur local ne dépend plus de $h$, resp. de $h_1,h_2$.
+\end{preuve}
+
+\begin{enonce}{Proposition R6}{La somme le long d'une classe}{\pok{démontré ici}}
+Pour $c\not\equiv0\pmod N$, $m=N/\pgcd(c,N)$ et tout $\varepsilon>0$,
+\[
+F(H):=\sum_{\substack{0<|h|<H\\ h\equiv c\ (N)}}(H-|h|)\big(\Sg^{(N)}(h)-1\big)=-H\,\frac{\varphi(N)}{N}\,\frac{\Lambda(m)}{\varphi(m)}+O_{N,\varepsilon}\big(H^{1/2+\varepsilon}\big).
+\]
+\end{enonce}
+\begin{preuve}
+La forme d'un seul côté, où $h>0$ seulement, est le lemme 3.1 de Kuperberg (2025) ; elle porte en plus des termes en $L(0,\chi)L(1,\chi)$. On traite ici directement la forme symétrique. Posons $g=\pgcd(c,N)$ et $c=gc'$, de sorte que $m=N/g$ et $\pgcd(c',m)=1$.
+
+\emph{1. Les diviseurs.} Pour $h\neq0$, $\Sg^{(N)}(h)=C_N\sum_{d\mid h}f(d)$, avec $f(d)=\mu^2(d)\,\mathbf 1_{(d,N)=1}\prod_{p\mid d}(p-2)^{-1}$, car $\frac{p-1}{p-2}=1+\frac1{p-2}$. On a $C_N\sum_d f(d)/d=1$ : le facteur en $p\nmid N$ de $\sum f(d)/d$ vaut $1+\frac1{p(p-2)}=\big(1-(p-1)^{-2}\big)^{-1}$.
+
+\emph{2. La série de Dirichlet.} Pour $\Re s>1$, posons $D(s)=\sum_{h\equiv c,\,h\ne0}\Sg^{(N)}(h)\,|h|^{-s}$ et $Z_m(s;u)=\sum_{k\equiv u\,(m),\,k\ne0}|k|^{-s}$. Si $d\mid h$ avec $(d,N)=1$, on écrit $h=gdk$ avec $k\equiv c'\bar d\pmod m$, d'où
+\[
+D(s)=C_N\,g^{-s}\sum_d f(d)\,d^{-s}\,Z_m(s;c'\bar d).
+\]
+Par orthogonalité, et parce que $\sum_{u}\chi(u)Z_m(s;u)=(1+\chi(-1))L(s,\chi)$ pour $\chi$ modulo $m$ (on compte $k>0$ et $k<0$),
+\[
+D(s)=\frac{2C_N\,g^{-s}}{\varphi(m)}\sum_{\substack{\chi\bmod m\\ \chi(-1)=1}}\bar\chi(c')\,L(s,\chi)\,L(s+1,\chi)\,B_\chi(s),
+\]
+avec $B_\chi(s)=\prod_{p\nmid N}\Big(1+\frac{\chi(p)}{(p-2)p^{s}}\Big)\big(1-\chi(p)p^{-1-s}\big)\prod_{p\mid N,\,p\nmid m}\big(1-\chi(p)p^{-1-s}\big)$. Chaque facteur de $B_\chi$ vaut $1+O(p^{-2-\sigma})+O(p^{-1-2\sigma})$ : le produit converge absolument pour $\sigma=\Re s>-\frac12$. \emph{Les caractères impairs ont disparu} : c'est l'effet de la somme sur les deux signes de $h$. La somme d'un seul côté, celle du lemme 3.1 de Kuperberg, les garde, à travers des termes $L(0,\chi)L(1,\chi)$.
+
+\emph{3. Les pôles.} En $s=1$, la première écriture de $D$ et l'étape 1 donnent un pôle simple de résidu $C_N\sum_d f(d)/d\cdot\frac2N=\frac2N$. En $s=0$, $D$ est holomorphe. Pour $\chi$ pair non principal, $L(s,\chi)$ s'annule en $0$ (c'est vrai pour le caractère primitif associé, et le passage à $\chi$ multiplie par un polynôme de Dirichlet), tandis que $L(1,\chi)$ est fini : ces termes sont nuls en $s=0$. Pour $\chi_0$, $L(s,\chi_0)L(s+1,\chi_0)=\zeta(s)\zeta(s+1)\prod_{p\mid m}(1-p^{-s})(1-p^{-1-s})$. Comme $m>1$, le zéro de $\prod_{p\mid m}(1-p^{-s})$ compense le pôle de $\zeta(s+1)$. Si $m$ a deux facteurs premiers, le produit s'annule en $0$. Si $m=q$, il vaut $\zeta(0)\,\ln q\,(1-1/q)=-\frac12\ln q\,(1-1/q)$. Enfin $B_{\chi_0}(0)=C_N^{-1}\prod_{p\mid N,\,p\nmid m}(1-1/p)$, par le calcul de l'étape 1. D'où, $N$ étant sans facteur carré,
+\[
+D(0)=\frac{2}{\varphi(m)}\Big(-\frac12\Lambda(m)\Big)\Big(1-\frac1q\Big)\prod_{p\mid N,\ p\ne q}\Big(1-\frac1p\Big)=-\frac{\varphi(N)}{N}\,\frac{\Lambda(m)}{\varphi(m)},
+\]
+et $D(0)=0$ si $\Lambda(m)=0$.
+
+\emph{4. La formule de Perron.} On a $\sum_{0<|h|<H,\,h\equiv c}(H-|h|)\Sg^{(N)}(h)=\frac1{2\pi i}\int_{(2)}D(s)\,\frac{H^{s+1}}{s(s+1)}\,ds$. On déplace la droite d'intégration en $\Re s=-\frac12+\varepsilon$. On traverse le pôle $s=1$, de résidu $H^2/N$, et le pôle simple $s=0$ du noyau, de résidu $D(0)H$. Sur la nouvelle droite, l'équation fonctionnelle donne $|L(s,\chi)|\ll|t|^{1-\varepsilon}$, et la moyenne quadratique donne $\int_T^{2T}|L(s+1,\chi)|\,dt\ll T^{1+\varepsilon/2}$. Chaque tranche dyadique $|t|\in[T,2T]$ apporte donc $O\big(H^{1/2+\varepsilon}T^{-\varepsilon/2}\big)$, et la somme sur les tranches converge. Il reste $\sum(H-|h|)\Sg^{(N)}(h)=H^2/N+D(0)H+O(H^{1/2+\varepsilon})$. On retranche $\sum(H-|h|)=H^2/N+E_N(c)$ (lemme R2), avec $E_N(c)=O(N)$.
+\end{preuve}
+
+\textbf{Vérification.} Pour $N=30$ et $H=3\cdot10^5$, $F(H)/H$ vaut $-0{,}14644$ pour $c=10$ ($m=3$ ; prévu $-0{,}14648$), $-0{,}10725$ pour $c=6$ ($m=5$ ; prévu $-0{,}10730$) et $-0{,}00001$ pour $c=2$ ($m=15$ ; prévu $0$) (programme \texttt{checkB6.py}). La somme d'un seul côté s'écarte de la moitié de $F$ de $40\,\%$ pour $c=12$ et $c=18$, avec des signes opposés ; les deux écarts s'annulent dans $F$.
+
+\sect{R3. La règle du gardien}
+
+\begin{enonce}{Théorème R7 · E4}{La règle du gardien pour les criblés}{\pok{démontré, sans hypothèse}}
+Pour $N\le H\le z$ et tout $\varepsilon>0$,
+\[
+\frac{\Cov(Y_a,Y_b)}{\E[Y_a]}=-V(z)\,\frac{\Lambda(m)}{\varphi(m)}+O_{N,\varepsilon}\big(V(z)\,H^{-1/2+\varepsilon}\big)+O\Big(\frac{V(z)\,H}{z\ln z}\Big).
+\]
+\end{enonce}
+\begin{preuve}
+Comme $H\le z$, le lemme R5 s'applique à tous les $h$ du théorème R3, et
+\[
+\sum_{h\equiv c}(H-|h|)\big(\Sg_z(h)-1\big)=\theta_2\,F(H)+(\theta_2-1)\sum_{h\equiv c}(H-|h|).
+\]
+Divisons le théorème R3 par $\E[Y_a]=WH/N$. Par la proposition R6 et $W\varphi(N)/N=V(z)$, le terme principal vaut
+\[\theta_2\,\frac{W}{H}\,F(H)=-\theta_2\,V(z)\,\frac{\Lambda(m)}{\varphi(m)}+O\big(V(z)H^{-1/2+\varepsilon}\big),\]
+et $\theta_2-1=O(1/(z\ln z))$. Le second terme est $O\big(\frac WH\cdot\frac{H^2}{N}\cdot\frac1{z\ln z}\big)$, et $E_N(c)$ apporte $O(V(z)/H)$.
+\end{preuve}
+
+\begin{enonce}{Corollaire R8 · E5}{Trois colonnes, séries complètes}{\pok{démontré}}
+Si $N\mid H$ et $H\le z$, alors $\dfrac{\kappa_3}{\E[Y_1]\,V(z)^2}=\rho^2\,\dfrac{K(H)}{H}+O\Big(\dfrac{H^2}{z\ln z}\Big)$, où $K(H)$ est $K_z(H)$ calculé avec les séries complètes $\Sg^{(N)}$.
+\end{enonce}
+\begin{preuve}
+Toutes les étendues sont $<H\le z$ : le lemme R5 s'applique à chaque terme, et chacune des quatre séries change d'un facteur $1+O(1/(z\ln z))$, la constante $2$ restant fixe. Par la borne de Gallagher pour la moyenne des séries singulières, $\sum w\,\big(\Sg^{(N)}(0,h_1,h_2)+\Sg^{(N)}(h_1)+\Sg^{(N)}(h_2)+\Sg^{(N)}(h_2-h_1)\big)\ll H^3$. On divise par $H$.
+\end{preuve}
+Que $\rho^2K(H)/H$ ait une limite quand $H\to\infty$ est ouvert ; pour les premiers, c'est elle qui réglerait une loi à trois colonnes.
+
+\textbf{Les premiers.} Soit $X_a(t)$ le nombre de premiers $p\equiv a\pmod N$ de $]t,t+H]$, avec $t$ uniforme dans $[x,2x]$, et $\tilde X_a=X_a-\mu(t)$, avec $\mu(t)=\varphi(N)^{-1}\int_t^{t+H}du/\ln u$. Les deux hypothèses de la partie 10 s'écrivent :
+\begin{itemize}
+\item[\textbf{H1}] pour toute colonne vivante $a$ et tout $y\le3x$, $\pi(y;N,a)=\li(y)/\varphi(N)+O(y^{1/2+\varepsilon})$ (Riemann pour les caractères modulo $N$) ;
+\item[\textbf{H2}] uniformément pour $0<|h|\le\sqrt x$ et $x\le y<y'\le3x$, le nombre de $n\in\,]y,y']$, $n\equiv a\ (N)$, tels que $n$ et $n+h$ soient premiers vaut $\frac{\rho^2}{N}\Sg^{(N)}(h)\int_y^{y'}\frac{du}{\ln u\,\ln(u+h)}+O(x^{1/2+\varepsilon})$.
+\end{itemize}
+
+\begin{enonce}{Corollaire R9 · E6}{La règle du gardien pour les premiers}{\pob{conditionnel à H1 et H2}}
+Sous H1 et H2, si $H\to\infty$ avec $H\le x^{1/2-\eta}$ pour un $\eta>\varepsilon$,
+\[
+\frac{\E[\tilde X_a\tilde X_b]}{\E[X_a]}=-\frac{\Lambda(m)/\varphi(m)}{\ln x}\Big(1+O\Big(\frac1{\ln x}\Big)\Big)+O\Big(\frac{H^{-1/2+\varepsilon}}{\ln x}\Big)+O\big(H\,x^{-1/2+\varepsilon}\ln x\big).
+\]
+\end{enonce}
+\begin{preuve}
+Un couple de premiers d'écart $h$ est compté dans $H-|h|$ fenêtres, et H2 donne $\E[X_aX_b]=\frac{\rho^2}{N}E_2\sum_{h\equiv c}(H-|h|)\Sg^{(N)}(h)+O(H^2x^{-1/2+\varepsilon})$, où $E_2$ est la moyenne de $1/\ln^2t$ sur $[x,2x]$. Pour le centrage, écrivons $X_a-\mu=\Delta(t+H)-\Delta(t)$, avec $\Delta(y)=\pi(y;N,a)-\li(y)/\varphi(N)$. Le changement de variable $s=t+H$, où $\mu$ varie lentement ($\mu(s-H)-\mu(s)=O(H^2/(x\ln^2x))$), et les deux bords de longueur $H$ donnent $\int_x^{2x}\mu\,(X_a-\mu)\,dt=O\big(\tfrac{H}{\ln x}\cdot H\,x^{1/2+\varepsilon}\big)$ par H1, donc $\E[\mu X_a]=\E[\mu^2]+O(H^2x^{-1/2+\varepsilon})$, et de même pour $b$. Or $\E[\mu^2]=(H/\varphi(N))^2E_2\,(1+O(H/x))$, et, par le lemme R2, ce terme compense exactement la part $H^2/N$ de $\sum(H-|h|)$. Il reste
+\[
+\E[\tilde X_a\tilde X_b]=\frac{\rho^2}{N}E_2\big(F(H)+E_N(c)\big)+O\big(H^2x^{-1/2+\varepsilon}\big).
+\]
+On divise par $\E[X_a]=\frac{H}{\varphi(N)}E_1+O(Hx^{-1/2+\varepsilon})$, où $E_1$ est la moyenne de $1/\ln t$ ; on applique la proposition R6, et $E_2/E_1=\frac1{\ln x}\big(1+O(\frac1{\ln x})\big)$.
+\end{preuve}
+Le centrage par $\mu(t)$ est nécessaire : centrer par la moyenne globale ajoute la variance de $\mu(t)$, positive et commune à toutes les paires. Pour $N=30$ vers $10^9$, elle domine dès $H\approx3{,}6\cdot10^4$.
+
+\begin{enonce}{Corollaire R10}{La forme spectrale}{\pok{démontré}}
+Soit $K$ la matrice indexée par les colonnes vivantes, avec $K_{a,b}=-\Lambda(m)/\varphi(m)$ pour $a\neq b$ et $K_{a,a}=0$. Les caractères de Dirichlet modulo $N$ la diagonalisent, et la valeur propre de $\chi$ vaut
+\[
+\lambda_\chi=\ln\cond\chi-\sum_{q\mid N}\frac{q-2}{q-1}\,\ln q .
+\]
+\end{enonce}
+\begin{preuve}
+Comme $\pgcd(a,N)=1$, $\pgcd(b-a,N)=\pgcd(u-1,N)$ avec $u=ba^{-1}$ : $K_{a,b}$ ne dépend que de $u$, et $K$ est un opérateur de convolution sur le groupe $(\Z/N\Z)^\times$, diagonalisé par ses caractères, avec $\lambda_\chi=\sum_{u\ne1}K(u)\chi(u)$. Comme $N$ est sans facteur carré, $\Lambda(m_u)\neq0$ exactement quand $m_u=q$ pour un premier $q\mid N$, c'est-à-dire $u\equiv1\pmod{N/q}$ et $u\not\equiv1\pmod q$. Écrivons $\chi=\prod_q\chi_q$. Pour un tel $u$, $\chi(u)=\chi_q(u\bmod q)$, et $u\bmod q$ parcourt $\F_q^\times\setminus\{1\}$ ; donc $\sum_u\chi(u)=(q-1)\mathbf 1[\chi_q=1]-1$. Ainsi
+\[
+\lambda_\chi=-\sum_{q\mid N}\frac{\ln q}{q-1}\Big((q-1)\mathbf 1[\chi_q=1]-1\Big)=-\sum_{q:\,\chi_q=1}\ln q+\sum_{q\mid N}\frac{\ln q}{q-1},
+\]
+et $\prod_{q:\,\chi_q=1}q=N/\cond\chi$.
+\end{preuve}
+L'hypothèse « sans facteur carré » n'est pas nécessaire : pour tout module $M$, le même calcul, mené sur la filtration $\{v\equiv1\ (q^i)\}$, donne $\lambda_\chi=\ln\cond\chi-\ln M+\sum_{q\mid M}\frac{\ln q}{q-1}$ (vérifié par diagonalisation directe pour $M=12$, $30$, $36$, $100$, $210$, $1000$, $2310$, à $10^{-12}$ près). Le caractère trivial, qui compte toutes les colonnes ensemble, a la plus petite valeur propre : c'est la règle du gardien vue globalement.
+
+\sect{R4. Les parts égales (E7)}
+
+Pour $f\in\Z[x,y]$ et un premier $q$, notons $N_q(r)=\#\{(x,y)\in\F_q^2:\ f(x,y)=r\}$.
+
+\begin{enonce}{Proposition R11 · E7}{Les couples ouverts}{\pok{démontré}}
+Pour $N$ sans facteur carré, le nombre de couples $(x,y)$ modulo $N$ tels que $\pgcd(f(x,y),N)=1$ vaut $\prod_{q\mid N}\big(q^2-N_q(0)\big)$, et le nombre de couples tels que $f(x,y)\equiv r\pmod N$ vaut $\prod_{q\mid N}N_q(r\bmod q)$.
+\end{enonce}
+\begin{preuve}
+Par le théorème chinois, un couple modulo $N$ est une famille de couples modulo chaque $q\mid N$, et les conditions « $f\not\equiv0$ » ou « $f\equiv r$ » se lisent premier par premier.
+\end{preuve}
+
+\begin{enonce}{Théorème R12 · E7}{Les parts égales pour $x^m+y^n$}{\pok{démontré, dans les deux sens}}
+Soit $q$ un premier impair, $m,n\ge1$, $d=\pgcd(m,q-1)$ et $e=\pgcd(n,q-1)$, et $f=x^m+y^n$. Les nombres $N_q(r)$, $r\not\equiv0$, sont tous égaux si et seulement si $d=1$, ou $e=1$, ou $d=e=2$.
+\end{enonce}
+\begin{preuve}
+\emph{1. Le développement.} Pour $u\neq0$, le nombre de $x$ tels que $x^m=u$ vaut $\sum_{\chi^d=1}\chi(u)$. Par orthogonalité, pour $r\not\equiv0$,
+\[
+N_q(r)=q+\kappa+\sum_{\lambda\neq1}c_\lambda\,\lambda(r),\qquad c_\lambda=\sum_{\substack{\chi^d=\psi^e=1,\ \chi,\psi\ne1\\ \chi\psi=\lambda}}J(\chi,\psi),
+\]
+où $J$ est la somme de Jacobi et $\kappa=-\sum_{\chi\psi=1}\chi(-1)$ ne dépend pas de $r$. Les parts sont égales si et seulement si $c_\lambda=0$ pour tout $\lambda\neq1$. Si $d=1$ ou $e=1$, la somme est vide ; si $d=e=2$, son seul terme a $\lambda=\chi_2^2=1$. Cela démontre le sens « si ».
+
+\emph{2. Les exposants.} Soit $\omega$ le caractère de Teichmüller ; tout caractère s'écrit $\omega^{-a}$. On a $\chi^d=1$ si et seulement si $a\in\alpha\Z$, avec $\alpha=(q-1)/d$, et $\psi^e=1$ si et seulement si $b\in\beta'\Z$, avec $\beta'=(q-1)/e$ ; on prend $1\le a,b\le q-2$.
+
+\emph{3. Le caractère témoin.} Supposons $d,e\ge2$ et $(d,e)\neq(2,2)$. Alors $\gamma'=\alpha+\beta'<q-1$, et $\lambda=\omega^{-\gamma'}\neq1$. Les couples $(a,b)$ tels que $a+b\equiv\gamma'\pmod{q-1}$ vérifient $a+b=\gamma'$ ou $a+b=\gamma'+(q-1)$. Le premier cas n'a qu'une solution, $(\alpha,\beta')$ : si $a=i\alpha$ et $b=j\beta'$ avec $i,j\ge1$, alors $(i-1)\alpha+(j-1)\beta'=0$ force $i=j=1$.
+
+\emph{4. La congruence de Stickelberger.} Pour $0\le a<q-1$, la somme de Gauss vérifie $g(\omega^{-a})\equiv-\pi^a/a!\pmod{\pi^{a+1}}$, où $\pi^{q-1}=-q$ (Washington, \emph{Introduction to Cyclotomic Fields}, § 6.2). Comme $J(\omega^{-a},\omega^{-b})=g(\omega^{-a})g(\omega^{-b})/g(\omega^{-(a+b)})$ pour $a+b\not\equiv0$, on a $J\equiv-\binom{a+b}{a}\pmod\pi$ si $a+b<q-1$, et $q\mid J$ si $a+b>q-1$, la valuation en $\pi$ valant alors $q-1$.
+
+\emph{5. Conclusion.} $c_\lambda$ est un entier de $\Z_q[\zeta_{q-1}]$, anneau non ramifié en $q$, congru à $-\binom{\alpha+\beta'}{\alpha}$ modulo $\pi$, donc modulo $q$. Comme $\alpha+\beta'<q$, ce coefficient binomial n'est pas divisible par $q$ : $c_\lambda\neq0$, et les parts sont inégales.
+\end{preuve}
+
+\textbf{Vérification.} Pour les $429$ cas tels que $d,e>1$ et $(d,e)\neq(2,2)$, avec $1\le m\le n\le6$ et $5\le q<400$, le coefficient de Fourier de $N_q$ en $\lambda$, calculé directement à partir des $N_q(r)$, n'est jamais nul (programme \texttt{e7.py}).
+
+\sect{R5. Ce que prouve l'annexe, énoncé par énoncé}
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright}p{10mm}>{\raggedright}p{52mm}>{\raggedright}p{34mm}>{\raggedright\arraybackslash}p{60mm}@{}}
+\textbf{N°} & \textbf{Dans l'article} & \textbf{Ici} & \textbf{Ce qui est emprunté}\\\hline
+E4 & la règle du gardien pour les criblés (partie 10) & R1, R2, R3, R5, R6, R7 & rien ; R6 utilise l'équation fonctionnelle et la moyenne quadratique des fonctions $L$\\
+E5 & trois colonnes de criblés & R4, R8 & la borne de Gallagher (1976)\\
+E6 & la règle du gardien pour les premiers & R9 & H1 (Riemann modulo $N$) et H2 (Hardy--Littlewood en moyenne)\\
+E7 & couples ouverts, parts égales & R11, R12 & la congruence de Stickelberger\\
+E11 & la loi spectrale (partie 10, P3) & R10 & rien\\
+\end{tabular}
+\end{center}
+
+Ne sont pas démontrés ici : la loi universelle sur la diagonale (la constante $2\pi\eg$ de Montgomery et Soundararajan, partie 10), la transition au-delà de $H=z$ (profil de Dickman) et les énoncés dans $\F_q[T]$. Leurs preuves sont dans la note de recherche, théorèmes A, D, E et G.
+
+\end{document}

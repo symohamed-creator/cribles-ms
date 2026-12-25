@@ -1,0 +1,7 @@
+Cribles MS dans F3[x].
+sieve3.c : crible des polynômes unitaires irréductibles jusqu'au degré 13 (gcc -O3 sieve3.c -o sieve3 && ./sieve3 -> comp3.bin).
+lib3.py : lecture, formule de Gauss, colonnes (f(0), f(1), f(2)).
+cols.py : course des 8 colonnes du MS-(x³ − x) et fonctions L.
+twins.py : paires (P, P + h) et rapports de séries singulières.
+sieve2.c / f2.py : crible de F2[x] jusqu'au degré 24 et roue x² + x + 1 (formule des cubes).
+fig1.py : figure de la course des colonnes.
