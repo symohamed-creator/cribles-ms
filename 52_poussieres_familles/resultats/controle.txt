@@ -1,0 +1,36 @@
+1. Familles jusqu'à 10^8 (crible numpy indépendant)
+  jumeaux(p,p+2)               jusqu'à 10^8 :    440312   (10^11 : 224376048)
+  cousins(p,p+4)               jusqu'à 10^8 :    440258   (10^11 : 224373161)
+  sexy(p,p+6)                  jusqu'à 10^8 :    879908   (10^11 : 448725003)
+  sophie(p,2p+1)               jusqu'à 10^8 :    423140   (10^11 : 218116524)
+  triplet(p,p+2,p+6)           jusqu'à 10^8 :     55600   (10^11 : 20093124)
+  triplet(p,p+4,p+6)           jusqu'à 10^8 :     55556   (10^11 : 20081601)
+  quadruplet(p,p+2,p+6,p+8)    jusqu'à 10^8 :      4768   (10^11 : 1209318)
+  triplet(p,p+2,p+4)           jusqu'à 10^8 :         1   (10^11 : 1)
+2. Marches p² → q² jusqu'à q² ≤ 10^8
+  1228 marches comparées (de 3² à 9 973² → 10 007²), et la marche de 2 : (3, 1, 0, 0)
+3. Polynômes par la poussière, n ≤ 10^7
+  n < 10^7 : n² + 1 premier 456362, n² + n + 41 premier 2208196 (Miller–Rabin : (456362, 2208196))
+4. Colonnes ouvertes et théorème chinois
+  jumeaux      colonnes MS-6/30/210/2310 : 1, 3, 15, 135 ; éternels [-1]
+  cousins      colonnes MS-6/30/210/2310 : 1, 3, 15, 135 ; éternels []
+  sexy         colonnes MS-6/30/210/2310 : 2, 6, 30, 270 ; éternels []
+  sophie       colonnes MS-6/30/210/2310 : 1, 3, 15, 135 ; éternels [-1]
+  triplet_026  colonnes MS-6/30/210/2310 : 1, 2, 8, 64 ; éternels []
+  triplet_046  colonnes MS-6/30/210/2310 : 1, 2, 8, 64 ; éternels []
+  quadruplet   colonnes MS-6/30/210/2310 : 1, 1, 3, 21 ; éternels []
+  triplet_024  colonnes MS-6/30/210/2310 : 0, 0, 0, 0 ; éternels []
+  n2+1         colonnes MS-6/30/210/2310 : 3, 9, 63, 693 ; éternels [0]
+  euler41      colonnes MS-6/30/210/2310 : 6, 30, 210, 2310 ; éternels []
+  n2+n+2       colonnes MS-6/30/210/2310 : 0, 0, 0, 0 ; éternels []
+5. Constantes
+  2C2 = 1.3203236312 ; triplets 2.8582485928 ; quadruplets 4.1511808547
+  n² + 1 : 1.3728134628 ; n² + n + 41 : 6.639546 (produit direct jusqu'à 2·10^8 : 6.639622)
+6. Exposants
+  Sierpiński 78557 : 7 gardiens, cycle 36, recouvrement complet et minimal
+  Riesel 509203 : 6 gardiens, cycle 24, recouvrement complet et minimal
+  facteurs de Fermat, plus petits facteurs de M_p (p ≤ 113), gardiens des exposants 2 à 64 : vérifiés
+7. Loi de Mersenne
+  y = 82 589 933 : 51 connus, LPW 51.6, Gillies 54.1
+
+BILAN : 1473 contrôles, 0 échec(s)

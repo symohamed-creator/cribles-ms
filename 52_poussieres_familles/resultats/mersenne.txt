@@ -1,0 +1,13 @@
+y =         100 : connus 10 ; LPW (somme)   12.5 ; LPW (e^γ/ln 2) ln y   11.8 ; Gillies (somme)   12.3
+y =        1000 : connus 14 ; LPW (somme)   19.5 ; LPW (e^γ/ln 2) ln y   17.7 ; Gillies (somme)   19.6
+y =       10000 : connus 22 ; LPW (somme)   26.2 ; LPW (e^γ/ln 2) ln y   23.7 ; Gillies (somme)   26.7
+y =      100000 : connus 28 ; LPW (somme)   32.8 ; LPW (e^γ/ln 2) ln y   29.6 ; Gillies (somme)   33.8
+y =     1000000 : connus 33 ; LPW (somme)   39.3 ; LPW (e^γ/ln 2) ln y   35.5 ; Gillies (somme)   40.8
+y =    10000000 : connus 38 ; LPW (somme)   45.7 ; LPW (e^γ/ln 2) ln y   41.4 ; Gillies (somme)   47.7
+y =   100000000 : connus 51 ; LPW (somme)   52.1 ; LPW (e^γ/ln 2) ln y   47.3 ; Gillies (somme)   54.7
+y =    82589933 : connus 51 ; LPW (somme)   51.6 ; LPW (e^γ/ln 2) ln y   46.8 ; Gillies (somme)   54.1
+y =   136279841 : connus 52 ; LPW (somme)   52.9 ; LPW (e^γ/ln 2) ln y   48.1 ; Gillies (somme)   55.6
+exposants <= 82589933 : 51  doublements : 26.3  par doublement : 1.939  (e^γ = 1.781 , Gillies 2)
+rapport moyen de deux exposants consécutifs : 1.4243  LPW 2^(e^-γ) = 1.4758  Gillies 2^(1/2) = 1.4142
+défaut de Mertens 2e^-γ = 1.1229189671337703
+somme k>=5 : 0.8905362088557897  somme k>=33 : 1.4789467219316528e-08 exact e^γ*36/2^32 = 1.4928776549093223e-08

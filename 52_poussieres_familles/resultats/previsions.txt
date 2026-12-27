@@ -1,0 +1,15 @@
+1000 {'jumeaux': 46, 'cousins': 46, 'sexy': 92, 'sophie': 39, 'triplet_026': 26, 'triplet_046': 26, 'quadruplet': 16}
+10000 {'jumeaux': 214, 'cousins': 214, 'sexy': 428, 'sophie': 195, 'triplet_026': 69, 'triplet_046': 69, 'quadruplet': 24}
+100000 {'jumeaux': 1249, 'cousins': 1249, 'sexy': 2497, 'sophie': 1166, 'triplet_026': 279, 'triplet_046': 279, 'quadruplet': 53}
+1000000 {'jumeaux': 8248, 'cousins': 8248, 'sexy': 16496, 'sophie': 7811, 'triplet_026': 1446, 'triplet_046': 1446, 'quadruplet': 184}
+10000000 {'jumeaux': 58754, 'cousins': 58754, 'sexy': 117508, 'sophie': 56128, 'triplet_026': 8591, 'triplet_046': 8591, 'quadruplet': 863}
+100000000 {'jumeaux': 440368, 'cousins': 440368, 'sexy': 880736, 'sophie': 423294, 'triplet_026': 55491, 'triplet_046': 55491, 'quadruplet': 4735}
+1000000000 {'jumeaux': 3425308, 'cousins': 3425308, 'sexy': 6850616, 'sophie': 3307888, 'triplet_026': 379803, 'triplet_046': 379803, 'quadruplet': 28397}
+10000000000 {'jumeaux': 27411417, 'cousins': 27411417, 'sexy': 54822833, 'sophie': 26568824, 'triplet_026': 2715292, 'triplet_046': 2715292, 'quadruplet': 181075}
+100000000000 {'jumeaux': 224368865, 'cousins': 224368865, 'sexy': 448737729, 'sophie': 218116102, 'triplet_026': 20089654, 'triplet_046': 20089654, 'quadruplet': 1209956}
+poly 1000 122 583
+poly 10000 855 4130
+poly 100000 6610 31962
+poly 1000000 53970 261019
+poly 10000000 456404 2207371
+poly 100000000 3955219 19129221

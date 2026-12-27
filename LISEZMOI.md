@@ -174,3 +174,15 @@ Conjecture F (un premier sur chaque rayon dans chaque tranche ]n², (n + 1)²[) 
 | `seuils.py`, `colonnes.py`, `loi_colonnes.py` | seuils par rayon, derniers échecs des colonnes (316, 3 025, 68 730), loi e^(−1,2·λ) et ses prévisions | `python3 colonnes.py tranches_3e5.bin` |
 | `tiroirs.py`, `oppermann.py` | certificat par les tiroirs ; version d'Oppermann (moitiés de tranche) | `python3 tiroirs.py` |
 | `controle.py` | contrôles par des calculs indépendants | `python3 controle.py` |
+
+## 52_poussieres_familles — partie 4, encart IV : chaque famille a sa poussière
+
+Théorème I (la poussière d'une famille : verrou, dimension 1, constante de Hardy–Littlewood comme rapport des longueurs, escalier comme frontière), loi J (les comptes suivent la poussière) et théorème K (poussières d'exposants : Mersenne, Fermat, Sierpiński). Détail, durées et résultats dans `52_poussieres_familles/LISEZMOI.md` ; `make` puis `make controle` dans le dossier.
+
+| Programme | Ce qu'il calcule | Usage |
+|---|---|---|
+| `familles.c` | crible segmenté : huit familles jusqu'à 10¹¹ (224 376 048 paires de jumeaux, 218 116 524 premiers de Sophie Germain…), paires de jumeaux, cousins et sexy de chaque marche p² → q² | `./familles 1e11` |
+| `polynomes.c` | premiers de n² + 1 et de n² + n + 41 pour n < 10⁸, Miller–Rabin déterministe sur 64 bits | `./polynomes 1e8` |
+| `familles.py`, `constantes.py`, `previsions.py` | restes fermés ν(p), colonnes ouvertes, entiers éternels, constantes de Hardy–Littlewood et de Bateman–Horn, prévisions | `make analyses` |
+| `expo.py`, `mersenne.py` | gardiens des exposants de 2ⁿ − 1, facteurs de Fermat, recouvrements de 78 557·2ⁿ + 1 et 509 203·2ⁿ − 1, loi de Mersenne (Lenstra–Pomerance–Wagstaff, Gillies) | `make analyses` |
+| `controle.py` | 1 473 contrôles indépendants, dont les polynômes rayés gardien par gardien | `python3 controle.py` |

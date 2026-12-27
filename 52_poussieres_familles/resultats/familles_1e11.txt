@@ -1,0 +1,16 @@
+# familles X = 100000000000 ; comptes cumulés des p <= 10^k
+jumeaux(p,p+2) 2 8 35 205 1224 8169 58980 440312 3424506 27412679 224376048
+cousins(p,p+4) 2 9 41 203 1216 8144 58622 440258 3424680 27409999 224373161
+sexy(p,p+6) 2 16 74 411 2447 16386 117207 879908 6849047 54818296 448725003
+sophie(p,2p+1) 3 10 37 190 1171 7746 56032 423140 3308859 26569515 218116524
+triplet(p,p+2,p+6) 1 4 15 55 259 1393 8543 55600 379508 2713347 20093124
+triplet(p,p+4,p+6) 1 5 15 57 248 1444 8677 55556 379748 2712226 20081601
+quadruplet(p,p+2,p+6,p+8) 1 2 5 12 38 166 899 4768 28388 180529 1209318
+triplet(p,p+2,p+4) 1 1 1 1 1 1 1 1 1 1 1
+# marches p_m^2 -> p_(m+1)^2 completes ; par famille : min des paires (marche de p >= 3), derniere marche sous 1, 2, 5, 10, 100
+jumeaux(p,p+2) min 2 (marche 3^2) ; derniere marche avec moins de 1,2,5,10,100 paires : 0 0 71 269 6779 ; marches completes : jusqu'a 316223^2
+MARCHE2 jumeaux(p,p+2) : 1
+cousins(p,p+4) min 2 (marche 3^2) ; derniere marche avec moins de 1,2,5,10,100 paires : 0 0 71 227 6359 ; marches completes : jusqu'a 316223^2
+MARCHE2 cousins(p,p+4) : 0
+sexy(p,p+6) min 3 (marche 3^2) ; derniere marche avec moins de 1,2,5,10,100 paires : 0 0 11 101 2267 ; marches completes : jusqu'a 316223^2
+MARCHE2 sexy(p,p+6) : 0

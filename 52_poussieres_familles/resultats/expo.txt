@@ -1,0 +1,71 @@
+gardien de chaque exposant n (plus petit facteur de 2^n - 1) :
+{2: 3, 3: 7, 4: 3, 5: 31, 6: 3, 7: 127, 8: 3, 9: 7, 10: 3, 11: 23, 12: 3, 13: 8191, 14: 3, 15: 7, 16: 3, 17: 131071, 18: 3, 19: 524287, 20: 3, 21: 7, 22: 3, 23: 47, 24: 3, 25: 31, 26: 3, 27: 7, 28: 3, 29: 233, 30: 3, 31: 2147483647, 32: 3, 33: 7, 34: 3, 35: 31, 36: 3, 37: 223, 38: 3, 39: 7, 40: 3, 41: 13367, 42: 3, 43: 431, 44: 3, 45: 7, 46: 3, 47: 2351, 48: 3, 49: 127, 50: 3, 51: 7, 52: 3, 53: 6361, 54: 3, 55: 23, 56: 3, 57: 7, 58: 3, 59: 179951, 60: 3, 61: 'M_n', 62: 3, 63: 7, 64: 3}
+exposants premiers p : plus petit facteur de M_p (M = premier de Mersenne)
+  p=  2 ord : M_p PREMIER  
+  p=  3 ord : M_p PREMIER  
+  p=  5 ord : M_p PREMIER  
+  p=  7 ord : M_p PREMIER  
+  p= 11 ord : 23  ≡1 mod 2p
+  p= 13 ord : M_p PREMIER  
+  p= 17 ord : M_p PREMIER  
+  p= 19 ord : M_p PREMIER  
+  p= 23 ord : 47  ≡1 mod 2p
+  p= 29 ord : 233  ≡1 mod 2p
+  p= 31 ord : M_p PREMIER  
+  p= 37 ord : 223  ≡1 mod 2p
+  p= 41 ord : 13367  ≡1 mod 2p
+  p= 43 ord : 431  ≡1 mod 2p
+  p= 47 ord : 2351  ≡1 mod 2p
+  p= 53 ord : 6361  ≡1 mod 2p
+  p= 59 ord : 179951  ≡1 mod 2p
+  p= 61 ord : M_p PREMIER  
+  p= 67 ord : 193707721  ≡1 mod 2p
+  p= 71 ord : 228479  ≡1 mod 2p
+  p= 73 ord : 439  ≡1 mod 2p
+  p= 79 ord : 2687  ≡1 mod 2p
+  p= 83 ord : 167  ≡1 mod 2p
+  p= 89 ord : M_p PREMIER  
+  p= 97 ord : 11447  ≡1 mod 2p
+  p=101 ord : None  
+  p=103 ord : None  
+  p=107 ord : M_p PREMIER  
+  p=109 ord : 745988807  ≡1 mod 2p
+  p=113 ord : 3391  ≡1 mod 2p
+  p=127 ord : M_p PREMIER  
+ordre d'arrivée des premiers l <= 61 (l, gardien q_l) : [(2, 'M_l'), (3, 'M_l'), (11, 23), (5, 'M_l'), (23, 47), (7, 'M_l'), (37, 223), (29, 233), (43, 431), (47, 2351), (53, 6361), (13, 'M_l'), (41, 13367), (17, 'M_l'), (59, 179951), (19, 'M_l'), (31, 'M_l'), (61, 'M_l')]
+F_0 : ('premier', 3, True)
+F_1 : ('premier', 5, True)
+F_2 : ('premier', 17, True)
+F_3 : ('premier', 257, True)
+F_4 : ('premier', 65537, True)
+F_5 : ('facteur', 641, True, True, True)
+F_6 : ('facteur', 274177, True, True, True)
+F_7 : ('facteur', 59649589127497217, True, True, True)
+F_8 : ('facteur', 1238926361552897, True, True, True)
+F_9 : ('facteur', 2424833, True, True, True)
+F_10 : ('facteur', 45592577, True, True, True)
+F_11 : ('facteur', 319489, True, True, True)
+F_12 : ('facteur', 114689, True, True, True)
+F_13 : ('facteur', 2710954639361, True, True, True)
+F_15 : ('facteur', 1214251009, True, True, True)
+F_16 : ('facteur', 825753601, True, True, True)
+F_17 : ('facteur', 31065037602817, True, True, True)
+F_18 : ('facteur', 13631489, True, True, True)
+F_19 : ('facteur', 70525124609, True, True, True)
+F_21 : ('facteur', 4485296422913, True, True, True)
+F_23 : ('facteur', 167772161, True, True, True)
+F_5 : 641 est le plus petit facteur ? True
+F_6 : 274177 est le plus petit facteur ? True
+F_9 : 2424833 est le plus petit facteur ? True
+F_10 : 45592577 est le plus petit facteur ? True
+F_11 : 319489 est le plus petit facteur ? True
+F_12 : 114689 est le plus petit facteur ? True
+F_15 : 1214251009 est le plus petit facteur ? True
+F_16 : 825753601 est le plus petit facteur ? True
+F_18 : 13631489 est le plus petit facteur ? True
+F_23 : 167772161 est le plus petit facteur ? True
+ord_q(2) = 2^(k+1) pour chaque facteur listé : vérifié
+Sierpinski 78557 ordres {3: 2, 5: 4, 7: 3, 13: 12, 19: 18, 37: 36, 73: 9} cycle 36 colonnes non couvertes [] somme des 1/ord = 1.3611 classes {3: [0], 5: [1], 7: [1], 13: [11], 19: [15], 37: [27], 73: [3]}
+   premier gardien de chaque colonne : [3, 5, 3, 73, 3, 5, 3, 7, 3, 5, 3, 13, 3, 5, 3, 19, 3, 5, 3, 7, 3, 5, 3, 13, 3, 5, 3, 37, 3, 5, 3, 7, 3, 5, 3, 13]
+Riesel 509203 ordres {3: 2, 5: 4, 7: 3, 13: 12, 17: 8, 241: 24} cycle 24 colonnes non couvertes [] somme des 1/ord = 1.3333 classes {3: [0], 5: [1], 7: [2], 13: [7], 17: [7], 241: [3]}
+   premier gardien de chaque colonne : [3, 5, 3, 241, 3, 5, 3, 13, 3, 5, 3, 7, 3, 5, 3, 17, 3, 5, 3, 13, 3, 5, 3, 7]
