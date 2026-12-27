@@ -1,0 +1,23 @@
+d =  1 : 2^d − 1 =     1 ; S = 1.3203 (produit direct 1.3203) ; p < 10^9 :   3308859 comptés,      3307888 prévus ; rapport 1.00029
+d =  2 : 2^d − 1 =     3 ; S = 2.6406 (produit direct 2.6406) ; p < 10^9 :   6392963 comptés,      6396567 prévus ; rapport 0.99944
+d =  3 : 2^d − 1 =     7 ; S = 1.5844 (produit direct 1.5844) ; p < 10^9 :   3715962 comptés,      3714882 prévus ; rapport 1.00029
+d =  4 : 2^d − 1 =    15 ; S = 3.5209 (produit direct 3.5209) ; p < 10^9 :   7995518 comptés,      7998880 prévus ; rapport 0.99958
+d =  5 : 2^d − 1 =    31 ; S = 1.3659 (produit direct 1.3659) ; p < 10^9 :   3010302 comptés,      3009555 prévus ; rapport 1.00025
+d =  6 : 2^d − 1 =    63 ; S = 3.1688 (produit direct 3.1688) ; p < 10^9 :   6776947 comptés,      6778059 prévus ; rapport 0.99984
+d =  7 : 2^d − 1 =   127 ; S = 1.3309 (produit direct 1.3309) ; p < 10^9 :   2765296 comptés,      2765942 prévus ; rapport 0.99977
+d =  8 : 2^d − 1 =   255 ; S = 3.7556 (produit direct 3.7556) ; p < 10^9 :   7586608 comptés,      7589628 prévus ; rapport 0.99960
+d =  9 : 2^d − 1 =   511 ; S = 1.6067 (produit direct 1.6067) ; p < 10^9 :   3159183 comptés,      3159743 prévus ; rapport 0.99982
+d = 10 : 2^d − 1 =  1023 ; S = 3.0352 (produit direct 3.0352) ; p < 10^9 :   5812021 comptés,      5812935 prévus ; rapport 0.99984
+d = 11 : 2^d − 1 =  2047 ; S = 1.3991 (produit direct 1.3991) ; p < 10^9 :   2610487 comptés,      2611189 prévus ; rapport 0.99973
+d = 12 : 2^d − 1 =  4095 ; S = 4.6091 (produit direct 4.6091) ; p < 10^9 :   8386786 comptés,      8388422 prévus ; rapport 0.99981
+chiffre 0 : κ = 1.1111 ; p < 10^9 : 24649318 premiers, 24652912 prévus, rapport 0.99985
+chiffre 1 : κ = 0.8333 ; p < 10^9 : 16312743 premiers, 16311822 prévus, rapport 1.00006
+chiffre 2 : κ = 1.1111 ; p < 10^9 : 21831323 premiers, 21831453 prévus, rapport 0.99999
+chiffre 3 : κ = 0.8333 ; p < 10^9 : 16413535 premiers, 16413574 prévus, rapport 1.00000
+chiffre 4 : κ = 1.1111 ; p < 10^9 : 21925170 premiers, 21924470 prévus, rapport 1.00003
+chiffre 5 : κ = 1.1111 ; p < 10^9 : 21955845 premiers, 21956256 prévus, rapport 0.99998
+chiffre 6 : κ = 1.1111 ; p < 10^9 : 21984207 premiers, 21982854 prévus, rapport 1.00006
+chiffre 7 : κ = 0.8333 ; p < 10^9 : 16503238 premiers, 16504341 prévus, rapport 0.99993
+chiffre 8 : κ = 1.1111 ; p < 10^9 : 22023132 premiers, 22025993 prévus, rapport 0.99987
+chiffre 9 : κ = 0.8333 ; p < 10^9 : 16531372 premiers, 16533063 prévus, rapport 0.99990
+entiers sans le chiffre 7 sous 10^9 : 387420488 = (10^9)^0.9542 ; ln 9/ln 10 = 0.9542

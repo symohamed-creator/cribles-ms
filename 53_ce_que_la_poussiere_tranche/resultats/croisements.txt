@@ -1,0 +1,7 @@
+gardien   2 : jumeaux 1/2, progressions 1/4, densité relative commune 2
+gardien   3 : jumeaux 1/3, progressions 2/9, densité relative commune 3/4
+gardien   5 : jumeaux 3/5, progressions 12/25, densité relative commune 15/16
+gardien   7 : jumeaux 5/7, progressions 30/49, densité relative commune 35/36
+gardien  11 : jumeaux 9/11, progressions 90/121, densité relative commune 99/100
+gardien  13 : jumeaux 11/13, progressions 132/169, densité relative commune 143/144
+densités relatives égales pour tous les gardiens jusqu'à 199 : vérifié

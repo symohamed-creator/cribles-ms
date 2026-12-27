@@ -1,0 +1,16 @@
+1. Tiroirs de Sophie Germain jusqu'à 10^6 (Miller–Rabin en Python)
+  12 tiroirs comparés jusqu'à 10^6 ; tiroir 1 (Sophie Germain) : [3, 10, 37, 190, 1171, 7746]
+2. Premiers sans un chiffre donné jusqu'à 10^8 (crible numpy)
+  dix chiffres comparés jusqu'à 10^8 ; sans 7 : 2079512 premiers
+3. Prévisions des chiffres : somme de 1/ln n jusqu'à 10^7
+  sommes vérifiées pour les dix chiffres jusqu'à 10^7
+4. Colonnes d'Euclide
+  colonnes d'Euclide = colonnes de signes, 2^(k−1) colonnes, du MS-6 au MS-30030
+5. Machine d'Euclide (premiers primoriaux)
+  listes conformes à OEIS A014545 et A057704 jusqu'à p = 2 000 ; paires jumelles pour p = 3, 5, 11
+6. Croisements : jumeaux et progressions de trois premiers
+  densités relatives égales à chaque gardien jusqu'à 397 : même constante 2C2
+7. Constantes des tiroirs
+  formule fermée = produit direct ; rapports mesurés / prévus à 0,1 % (tiroirs) et 0,03 % (chiffres)
+
+BILAN : 214 contrôles, 0 échec(s)

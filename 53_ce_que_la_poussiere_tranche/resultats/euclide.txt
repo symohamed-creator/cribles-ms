@@ -1,0 +1,15 @@
+MS-6              2 colonnes d'Euclide sur          2  (part 1.000000) ; ln 2^(k-1) / ln N = 0.387
+MS-30             4 colonnes d'Euclide sur          8  (part 0.500000) ; ln 2^(k-1) / ln N = 0.408
+MS-210            8 colonnes d'Euclide sur         48  (part 0.166667) ; ln 2^(k-1) / ln N = 0.389
+MS-2310          16 colonnes d'Euclide sur        480  (part 0.033333) ; ln 2^(k-1) / ln N = 0.358
+MS-30030         32 colonnes d'Euclide sur       5760  (part 0.005556) ; ln 2^(k-1) / ln N = 0.336
+MS-510510        64 colonnes d'Euclide sur      92160  (part 0.000694) ; ln 2^(k-1) / ln N = 0.316
+MS-9699690      128 colonnes d'Euclide sur    1658880  (part 0.000077) ; ln 2^(k-1) / ln N = 0.302
+MS-223092870    256 colonnes d'Euclide sur   36495360  (part 0.000007) ; ln 2^(k-1) / ln N = 0.288
+MS-6469693230   512 colonnes d'Euclide sur 1021870080  (part 0.000001) ; ln 2^(k-1) / ln N = 0.276
+MS-30 : colonnes d'Euclide [1, 11, 19, 29]
+   signes : {1: '++', 11: '−+', 19: '+−', 29: '−−'}
+   colonnes de Dirichlet : {7: '+ ±2', 13: '+ ±2', 17: '− ±2', 23: '− ±2'}
+MS-210 : colonnes d'Euclide [1, 29, 41, 71, 139, 169, 181, 209]
+   signes : {1: '+++', 29: '−−+', 41: '−+−', 71: '−++', 139: '+−−', 169: '+−+', 181: '++−', 209: '−−−'}
+rayon − : 6·5·11 − 1 = 329 = {7: 1, 47: 1} ; rayon + : (2·7·13)² + 3 = 33127 = {157: 1, 211: 1}

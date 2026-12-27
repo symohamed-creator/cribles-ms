@@ -186,3 +186,14 @@ Théorème I (la poussière d'une famille : verrou, dimension 1, constante de Ha
 | `familles.py`, `constantes.py`, `previsions.py` | restes fermés ν(p), colonnes ouvertes, entiers éternels, constantes de Hardy–Littlewood et de Bateman–Horn, prévisions | `make analyses` |
 | `expo.py`, `mersenne.py` | gardiens des exposants de 2ⁿ − 1, facteurs de Fermat, recouvrements de 78 557·2ⁿ + 1 et 509 203·2ⁿ − 1, loi de Mersenne (Lenstra–Pomerance–Wagstaff, Gillies) | `make analyses` |
 | `controle.py` | 1 473 contrôles indépendants, dont les polynômes rayés gardien par gardien | `python3 controle.py` |
+
+## 53_ce_que_la_poussiere_tranche — partie 7 : facile ou difficile
+
+Théorème L (la poussière d'Euclide : une colonne du MS-N a une démonstration d'Euclide si et seulement si elle vaut ±1 à chaque gardien), théorème M (croisements et parallèles), théorème N (tiroirs de Sophie Germain, par le théorème de Maynard) et loi O (la ligne de partage). Détail, durées et résultats dans `53_ce_que_la_poussiere_tranche/LISEZMOI.md` ; `make` puis `make controle` dans le dossier.
+
+| Programme | Ce qu'il calcule | Usage |
+|---|---|---|
+| `tiroirs_chiffres.c` | jusqu'à 10⁹ : premiers p avec 2^d (p + 1) − 1 premier pour d = 1 à 12 (3 308 859 premiers de Sophie Germain), premiers sans chacun des dix chiffres (16 503 238 sans le 7) | `./tiroirs_chiffres 1e9 12` |
+| `analyse.py` | constantes et prévisions des tiroirs et des chiffres manquants | `python3 analyse.py resultats/tiroirs_1e9.txt` |
+| `euclide.py`, `croisements.py`, `machine.py` | colonnes d'Euclide et leurs signes ; densités des jumeaux et des progressions ; primorielles N_k ± 1 jusqu'à 2 000 | `make analyses` |
+| `controle.py` | 214 contrôles indépendants | `python3 controle.py` |

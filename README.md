@@ -43,6 +43,7 @@ Les fichiers `.txt`, `.log` et `.json` sont les sorties obtenues, gardées pour 
 | `10`, `33`–`35` | le Brocard des rayons |
 | `51_escalier_fin` | l'escalier fin : un premier sur chaque rayon entre deux carrés consécutifs, colonnes vides des cribles (partie 4, encart III) |
 | `52_poussieres_familles` | chaque famille a sa poussière : jumeaux, cousins, sexy, Sophie Germain, triplets, polynômes jusqu'à 10¹¹, exposants de Mersenne et de Fermat, recouvrements de Sierpiński (partie 4, encart IV) |
+| `53_ce_que_la_poussiere_tranche` | facile ou difficile : poussière d'Euclide, croisements et parallèles, tiroirs de Sophie Germain (Maynard), chiffres manquants jusqu'à 10⁹ (partie 7) |
 | `26_sophie_germain`, `22_artin_2_3_5` | Sophie Germain, la règle du 2, Artin |
 | `30`, `31`, `42`, `43` | Goldbach en colonnes, abc |
 | `addition_multiplication`, `duel_des_rayons`, `theoremes_generaux` | textes compagnons |
