@@ -45,6 +45,7 @@ Les fichiers `.txt`, `.log` et `.json` sont les sorties obtenues, gardées pour 
 | `52_poussieres_familles` | chaque famille a sa poussière : jumeaux, cousins, sexy, Sophie Germain, triplets, polynômes jusqu'à 10¹¹, exposants de Mersenne et de Fermat, recouvrements de Sierpiński (partie 4, encart IV) |
 | `53_ce_que_la_poussiere_tranche` | facile ou difficile : poussière d'Euclide, croisements et parallèles, tiroirs de Sophie Germain (Maynard), chiffres manquants jusqu'à 10⁹ (partie 7) |
 | `54_trois_ponts` | trois ponts : la roue 24 comme dernière roue d'Euclide, le crible des gardiens de Mersenne (Euler, Gauss, chaînes de Cunningham), la montée de Collatz et la répunit ternaire gardée par Sophie Germain (parties 4 à 6, encart VI) |
+| `55_mesure_exacte_et_loi_j` | la mesure exacte d'une poussière (jauge r (ln ln 1/r)^m : e^(−mγ) 𝔖_F, valeur déjà publiée par J. H. Cona dans l'espace des restes) et la loi J démontrée en partie : une forme, presque toutes les paires, moyenne de Gallagher, plafond, aucun plancher ; paires (p, p + h) jusqu'à 10¹⁰ (parties 4 et 9, encart VII) |
 | `26_sophie_germain`, `22_artin_2_3_5` | Sophie Germain, la règle du 2, Artin |
 | `30`, `31`, `42`, `43` | Goldbach en colonnes, abc |
 | `addition_multiplication`, `duel_des_rayons`, `theoremes_generaux` | textes compagnons |

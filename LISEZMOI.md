@@ -206,3 +206,13 @@ Théorème P (la marche p² tombe en colonne 1 si et seulement si la colonne de 
 |---|---|---|
 | `calcul.py` | colonnes d'Euclide et de marches des roues 6 à 30 030 ; gardiens de M_ℓ pour ℓ < 128 ; Euler, Gauss et chaînes jusqu'à 10⁷ (28 090 et 17 670 premières cases) ; montées, répunits et partenaires de Sophie Germain jusqu'à 10⁷ | `python3 calcul.py > resultats/calcul.txt` |
 | `controle.py` | 1 303 contrôles indépendants | `python3 controle.py` |
+
+## 55_mesure_exacte_et_loi_j — parties 4 et 9, encart VII : la mesure exacte d'une poussière, et la loi J démontrée en partie
+
+Théorème S (la poussière d'une famille d'ordre m a, pour la jauge r · (ln ln 1/r)^m, la mesure de Hausdorff exacte e^(−mγ) 𝔖_F : e^(−γ) = 0,561459 pour les premiers, 0,416215 pour les jumeaux ; la même valeur, dans l'espace des suites de restes, est due à J. H. Cona, prépublication Zenodo du 30 novembre 2026) et théorème T (la loi J est démontrée pour une forme, pour presque toutes les paires mais aucune désignée, et en moyenne ; plafonnée, jamais minorée). Détail, durées et résultats dans `55_mesure_exacte_et_loi_j/LISEZMOI.md` ; `make calcul` puis `make controle` dans le dossier (`make paires` pour refaire le crible).
+
+| Programme | Ce qu'il calcule | Usage |
+|---|---|---|
+| `paires.c` | paires (p, p + h) pour les 500 écarts pairs h ≤ 1 000 jusqu'à 10⁹ et 10¹⁰ (27 412 679 jumeaux sous 10¹⁰), π(X) et colonnes du MS-30 | `./paires 1e10 1e9 1000` |
+| `calcul.py` | constantes et mesures exactes de neuf familles, poids de jauge jusqu'au gardien 99 999 989, prévisions de la loi J, moyennes de Gallagher et somme pondérée de Montgomery et Soundararajan | `python3 calcul.py resultats/paires_1e10.txt > resultats/calcul.txt` |
+| `controle.py` | 668 contrôles indépendants, dont un second crible jusqu'à 10⁹ | `python3 controle.py` |
