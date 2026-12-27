@@ -197,3 +197,12 @@ Théorème L (la poussière d'Euclide : une colonne du MS-N a une démonstration
 | `analyse.py` | constantes et prévisions des tiroirs et des chiffres manquants | `python3 analyse.py resultats/tiroirs_1e9.txt` |
 | `euclide.py`, `croisements.py`, `machine.py` | colonnes d'Euclide et leurs signes ; densités des jumeaux et des progressions ; primorielles N_k ± 1 jusqu'à 2 000 | `make analyses` |
 | `controle.py` | 214 contrôles indépendants | `python3 controle.py` |
+
+## 54_trois_ponts — parties 4 à 6, encart VI : trois ponts
+
+Théorème P (la marche p² tombe en colonne 1 si et seulement si la colonne de p est d'Euclide ; colonnes de marches × colonnes d'Euclide = colonnes vivantes ; la roue 24 est la plus grande où Euclide suffit partout), théorème Q (le crible des gardiens de Mersenne : premier et dernier gardien dans la même colonne du crible 8ℓ, Euler, Gauss, chaînes de Cunningham) et théorème R (la montée de Collatz : M_ℓ mené sur la répunit ternaire, que le partenaire de Sophie Germain divise toujours). Détail, durées et résultats dans `54_trois_ponts/LISEZMOI.md` ; `make calcul` puis `make controle` dans le dossier.
+
+| Programme | Ce qu'il calcule | Usage |
+|---|---|---|
+| `calcul.py` | colonnes d'Euclide et de marches des roues 6 à 30 030 ; gardiens de M_ℓ pour ℓ < 128 ; Euler, Gauss et chaînes jusqu'à 10⁷ (28 090 et 17 670 premières cases) ; montées, répunits et partenaires de Sophie Germain jusqu'à 10⁷ | `python3 calcul.py > resultats/calcul.txt` |
+| `controle.py` | 1 303 contrôles indépendants | `python3 controle.py` |

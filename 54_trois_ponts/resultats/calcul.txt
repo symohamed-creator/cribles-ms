@@ -1,0 +1,85 @@
+# Encart VI : trois ponts. Résumé des calculs (détail dans resultats/calcul.json)
+
+## P. Marches et colonnes d'Euclide : C(m) × E(m) = φ(m)
+roue        φ(m)   E(m)   C(m)
+     6         2      2      1
+     8         4      4      1
+    12         4      4      1
+    24         8      8      1
+    30         8      4      2
+    48        16      8      2
+    60        16      8      2
+   120        32     16      2
+   210        48      8      6
+  2310       480     16     30
+ 30030      5760     32    180
+roues de largeur ≤ 10 000 où toutes les marches tiennent dans une colonne : [1, 2, 3, 4, 6, 8, 12, 24]
+MS-30 : colonnes d'Euclide [1, 11, 19, 29] ; colonnes de marches [1, 19] ; paquets {'1': [1, 11, 19, 29], '19': [7, 13, 17, 23]}
+MS-210 : colonnes de marches [1, 79, 109, 121, 151, 169]
+part des premiers ≤ 10^7 dont la marche tombe en colonne 1 (comptés, en colonne 1, prévu E/φ) :
+  roue    24 : 664 577 premiers, 664 577 en colonne 1, soit 1.00000 (prévu 1.00000)
+  roue    30 : 664 576 premiers, 332 136 en colonne 1, soit 0.49977 (prévu 0.50000)
+  roue   210 : 664 575 premiers, 110 688 en colonne 1, soit 0.16655 (prévu 0.16667)
+  roue  2310 : 664 574 premiers, 22 152 en colonne 1, soit 0.03333 (prévu 0.03333)
+
+## Q. Le crible des gardiens de Mersenne
+  l  l%4      c_l   gardien g(l)                          k   colonne  lecture
+  3    3        7   7                                         1       c    premier
+  5    1       31   31                                        3       c    premier
+  7    3       15   127                                       -       c    premier
+ 11    3       23   23                                        1       c    Euler
+ 13    1       79   8191                                      -       c    premier
+ 17    1      103   131071                                    -       c    premier
+ 19    3       39   524287                                    -       c    premier
+ 23    3       47   47                                        1       c    Euler
+ 29    1      175   233                                       4       1    
+ 31    3       63   2147483647                                -       c    premier
+ 37    1      223   223                                       3       c    Gauss
+ 41    1      247   13367                                   163       c    
+ 43    3       87   431                                       5       c    
+ 47    3       95   2351                                     25       c    
+ 53    1      319   6361                                     60       1    
+ 59    3      119   179951                                 1525       c    
+ 61    1      367   2305843009213693951                       -       c    premier
+ 67    3      135   193707721                           1445580       1    
+ 71    3      143   228479                                 1609       c    
+ 73    1      439   439                                       3       c    Gauss
+ 79    3      159   2687                                     17       c    
+ 83    3      167   167                                       1       c    Euler
+ 89    1      535   M_89 (27 chiffres)                        -       c    premier
+ 97    1      583   11447                                    59       c    
+101    1      607   7432339208719                   36793758459       c    
+103    3      207   2550183799                         12379533       c    
+107    3      215   M_107 (33 chiffres)                       -       c    premier
+109    1      655   745988807                           3421967       c    
+113    1      679   3391                                     15       c    
+127    3      255   M_127 (39 chiffres)                       -       c    premier
+Euler (5 ≤ l ≤ 10^7) : 28 090 cas l ≡ 3 (mod 4) sur 28 090 où 2l+1 divise M_l ; miroir : 2l+1 divise 2^l + 1 dans 27 940 cas l ≡ 1 (mod 4) sur 27 940
+Gauss (l ≡ 1 mod 4, 6l+1 premier, l ≤ 10^7) : 17 670 gardiens sur 52 733 (33.51 %) ; forme x² + 27y² vérifiée sur 7 276 cas l < 10^6 sur 7 276
+premières cases, comptées et prévues :
+  l ≤    100000 : Euler 580 (prévu 583.0) ; Gauss 350 (prévu 352.3)
+  l ≤   1000000 : Euler 3 911 (prévu 3905.3) ; Gauss 2 390 (prévu 2402.6)
+  l ≤  10000000 : Euler 28 090 (prévu 28064.0) ; Gauss 17 670 (prévu 17473.5)
+chaînes de Cunningham partant sous 10^6 : 29 de longueur ≥ 5 ; maillons de reste 3 gardés par le suivant : 4 464, échecs : 0
+exemples de chaînes : [[89, 179, 359, 719, 1439, 2879], [63419, 126839, 253679, 507359, 1014719, 2029439], [127139, 254279, 508559, 1017119, 2034239, 4068479]]
+exposants de Mersenne connus (52) de Sophie Germain : [2, 3, 5, 89, 9689, 21701, 859433, 43112609] ; dont ≡ 3 (mod 4) : [3]
+exposants qui suivent un premier dans une chaîne : [5, 7, 107] ; classes 1 et 3 (mod 4) : [32, 19]
+
+## R. La montée de Collatz
+loi de la montée vérifiée pour les impairs < 2·10^6 : True ; vol des répunits pour l < 400 : True
+vol de 31 : [31, 47, 71, 107, 161, 242, 121]
+vol de 2047 : [2047, 3071, 4607, 6911, 10367, 15551, 23327, 34991, 52487, 78731, 118097, 177146, 88573]
+2l+1 divise R3(l) = (3^l − 1)/2 pour 56 030 premiers de Sophie Germain 5 ≤ l ≤ 10^7 sur 56 030
+  l =  3 : q = 7 premier True, colonne 7 de la roue 24 ; q | R3 False, q | M_l True, q | 2^l + 1 False ; R3 = {13: 1}
+  l =  5 : q = 11 premier True, colonne 11 de la roue 24 ; q | R3 True, q | M_l False, q | 2^l + 1 True ; R3 = {11: 2}
+  l =  7 : q = 15 premier False, colonne 15 de la roue 24 ; q | R3 False, q | M_l False, q | 2^l + 1 False ; R3 = {1093: 1}
+  l = 11 : q = 23 premier True, colonne 23 de la roue 24 ; q | R3 True, q | M_l True, q | 2^l + 1 False ; R3 = {23: 1, 3851: 1}
+  l = 13 : q = 27 premier False, colonne 3 de la roue 24 ; q | R3 False, q | M_l False, q | 2^l + 1 False ; R3 = {797161: 1}
+  l = 23 : q = 47 premier True, colonne 23 de la roue 24 ; q | R3 True, q | M_l True, q | 2^l + 1 False ; R3 = {47: 1, 1001523179: 1}
+  l = 29 : q = 59 premier True, colonne 11 de la roue 24 ; q | R3 True, q | M_l False, q | 2^l + 1 True ; R3 = {59: 1, 28537: 1, 20381027: 1}
+  l = 41 : q = 83 premier True, colonne 11 de la roue 24 ; q | R3 True, q | M_l False, q | 2^l + 1 True 
+  l = 53 : q = 107 premier True, colonne 11 de la roue 24 ; q | R3 True, q | M_l False, q | 2^l + 1 True 
+  l = 83 : q = 167 premier True, colonne 23 de la roue 24 ; q | R3 True, q | M_l True, q | 2^l + 1 False 
+  l = 89 : q = 179 premier True, colonne 11 de la roue 24 ; q | R3 True, q | M_l False, q | 2^l + 1 True 
+chaine2 : [(2, '10', 0, 2), (5, '101', 1, 8), (11, '1011', 2, 26), (23, '10111', 3, 80), (47, '101111', 4, 242)]
+chaine89 : [(89, '1011001', 1, 134), (179, '10110011', 2, 404), (359, '101100111', 3, 1214), (719, '1011001111', 4, 3644), (1439, '10110011111', 5, 10934), (2879, '101100111111', 6, 32804)]
