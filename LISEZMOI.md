@@ -227,3 +227,14 @@ Théorème U (dans F_q[T], la poussière d'une famille d'ordre m mesure e^(−m�
 | `mobius.c` | Möbius des entiers jusqu'à 10¹⁰ : M(10¹⁰) = −33 722 et Σ μ(n)μ(n + 1) = −39 942 | `./mobius 1e10` |
 | `calcul.py` | séries singulières de F_q[T], poids de jauge, rapports compté/prévu, seuils de Sawin et Shusterman, exemple du terme constant | `python3 calcul.py > resultats/calcul.txt` |
 | `controle.py` | 777 contrôles indépendants, dont des recomptes exhaustifs par sympy | `python3 controle.py` |
+
+## 57_galois_et_godel — parties 4, 7, 9 et 11, encart IX : Galois et Gödel dans les cribles MS
+
+Théorème X (Galois : les colonnes du MS-N sont le groupe de Galois de ℚ(ζ_N) ; les rayons sont les symétries de ℚ(√−3) ; l'escalier est une tour de corps et la poussière un groupe profini homéomorphe à l'ensemble de Cantor ; colonnes d'Euclide = ordre 2, marches = carrés ; une roue lit une loi de décomposition si et seulement si elle est abélienne, ce que ni x³ − 2 ni la loi x² + 27y² des gardiens de Mersenne ne sont), théorème Y (Galois dans F_q[T] : fantômes de la marche de Hasse = entiers qui ne sont l'ordre d'aucun corps, Frobenius et formule exacte de Gauss, parité = signature, verrou = équation c^q = c) et théorème Z (Gödel : la roue comme codage, addition et multiplication, complétude et contre-modèles de Selberg, verrous finis, taille des poussières, énoncés Π₁ et Π₂ de l'article, machines de Conway). Les théorèmes sont classiques ; ce qui est ajouté est la lecture et les calculs. Détail, durées et résultats dans `57_galois_et_godel/LISEZMOI.md` ; `make calcul` puis `make controle` dans le dossier.
+
+| Programme | Ce qu'il calcule | Usage |
+|---|---|---|
+| `kw.c` | racines de x² + 1, x² + x + 41, x³ − 2, x³ − x − 1 modulo chaque premier p < 10⁷, et les roues de largeur ≤ 1 000 qui lisent ces lois : les multiples de 4, ceux de 163, aucune, aucune | `./kw 10000000 1000` |
+| `selberg.c` | les deux mondes 1 + λ et 1 − λ jusqu'à 10⁸ : mêmes poids pour les multiples de d à 0,34 % près (d ≤ 1 000), poids 0 et 11 522 910 pour les premiers | `./selberg 100000000 1000` |
+| `calcul.py` | groupes des colonnes, Eisenstein, gardiens 6ℓ + 1, fantômes des 71 marches jumelles, Frobenius dans F₉, Gauss, Legendre, ψ, codage de Gödel, PRIMEGAME | `python3 calcul.py` |
+| `controle.py` | 5 864 contrôles indépendants | `python3 controle.py` |
