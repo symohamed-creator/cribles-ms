@@ -1,0 +1,7 @@
+q 13 n 2 pi 78 sansCarre 156 sommeMu 0 chowla1 -13 chowlaT 0 paires h=1 39 paires h=2 26 paires h=T 36 paires h=T+1 36 paires h=T2+T 0 paires h=T2 0 pellet ok 156 zero 13 echecs 0  temps .002789449
+q 13 n 3 pi 728 sansCarre 2028 sommeMu 0 chowla1 -13 chowlaT -13 paires h=1 221 paires h=2 247 paires h=T 240 paires h=T+1 240 paires h=T2+T 264 paires h=T2 240 pellet ok 2028 zero 169 echecs 0  temps .007938731
+q 13 n 4 pi 7098 sansCarre 26364 sommeMu 0 chowla1 -169 chowlaT 299 paires h=1 1651 paires h=2 1534 paires h=T 1770 paires h=T+1 1770 paires h=T2+T 1900 paires h=T2 1765 pellet ok 26364 zero 2197 echecs 0  temps .019937666
+q 13 n 5 pi 74256 sansCarre 342732 sommeMu 0 chowla1 2366 chowlaT 1651 paires h=1 13676 paires h=2 13676 paires h=T 14780 paires h=T+1 14780 paires h=T2+T 16084 paires h=T2 14796 pellet ok 342732 zero 28561 echecs 0  temps .271611415
+q 13 n 6 pi 804076 sansCarre 4455516 sommeMu 0 chowla1 16107 chowlaT 1856 paires h=1 121407 paires h=2 121290 paires h=T 132944 paires h=T+1 132944 paires h=T2+T 144978 paires h=T2 133216  temps .316418523
+q 13 n 7 pi 8964072 sansCarre 57921708 sommeMu 0 chowla1 -24882 chowlaT -38205 paires h=1 1169506 paires h=2 1169506 paires h=T 1271196 paires h=T+1 1271196 paires h=T2+T 1386233 paires h=T2 1270912  temps 5.337591859
+q 13 n 8 pi 101962770 sansCarre 752982204 sommeMu 0 chowla1 171223 chowlaT -29795 paires h=1 11616059 paires h=2 11584430 paires h=T 12660496 paires h=T+1 12660496 paires h=T2+T 13815039 paires h=T2 12668478  temps 101.863010026

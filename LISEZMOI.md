@@ -216,3 +216,14 @@ Théorème S (la poussière d'une famille d'ordre m a, pour la jauge r · (ln ln
 | `paires.c` | paires (p, p + h) pour les 500 écarts pairs h ≤ 1 000 jusqu'à 10⁹ et 10¹⁰ (27 412 679 jumeaux sous 10¹⁰), π(X) et colonnes du MS-30 | `./paires 1e10 1e9 1000` |
 | `calcul.py` | constantes et mesures exactes de neuf familles, poids de jauge jusqu'au gardien 99 999 989, prévisions de la loi J, moyennes de Gallagher et somme pondérée de Montgomery et Soundararajan | `python3 calcul.py resultats/paires_1e10.txt > resultats/calcul.txt` |
 | `controle.py` | 668 contrôles indépendants, dont un second crible jusqu'à 10⁹ | `python3 controle.py` |
+
+## 56_loi_j_dans_fq — parties 9 et 11, encart VIII : la poussière de F_q[T], la loi J paire par paire, la parité lue par le corps des constantes
+
+Théorème U (dans F_q[T], la poussière d'une famille d'ordre m mesure e^(−mγ) 𝔖_F(q) dans la jauge en base q ; celle des irréductibles mesure e^(−γ) pour tout q, par la formule de Mertens de Rosen), théorème V (la loi J y est démontrée pour une forme, par Weil, et pour chaque paire quand q > 685 090 p², par Sawin et Shusterman ; les corps mesurés, q ≤ 13, sont sous ce seuil et suivent la loi à 0,12 % près) et théorème W (Pellet : μ(f) = (−1)^n χ(disc f) ; le terme constant est une seconde variable où la parité est un caractère ; Chowla démontré dans F_q[T], ouvert dans ℤ). Détail, durées et résultats dans `56_loi_j_dans_fq/LISEZMOI.md` ; `make calcul` puis `make controle` dans le dossier (`make crible` et `make mobius_1e10` pour refaire les comptes).
+
+| Programme | Ce qu'il calcule | Usage |
+|---|---|---|
+| `fq.c` | crible complet des polynômes unitaires de degré n sur F_q : π_q(n), μ, Chowla, paires (f, f + h), contrôle de Pellet ; 1 276 731 paires (f, f + 1) au degré 19 de F₃[T] | `./fq 3 19` |
+| `mobius.c` | Möbius des entiers jusqu'à 10¹⁰ : M(10¹⁰) = −33 722 et Σ μ(n)μ(n + 1) = −39 942 | `./mobius 1e10` |
+| `calcul.py` | séries singulières de F_q[T], poids de jauge, rapports compté/prévu, seuils de Sawin et Shusterman, exemple du terme constant | `python3 calcul.py > resultats/calcul.txt` |
+| `controle.py` | 777 contrôles indépendants, dont des recomptes exhaustifs par sympy | `python3 controle.py` |
