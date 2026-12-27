@@ -1,0 +1,10 @@
+Loi des colonnes vides, g = 1.2
+   crible   φ(N) | tranches en échec  mesure | dernier échec forme fermée   mesure
+     MS-6      2 |               3.1       0 |            16           11    aucun
+    MS-30      8 |              79.3      67 |           242          231      316
+   MS-210     48 |            1281.1    1159 |          3415         3361     3025
+  MS-2310    480 |           27668.0   27001 |         68441        67951    68730
+ MS-30030   5760 |          589453.6  299998 |       1395968      1390352 > 299999
+MS-510510  92160 |        15259809.0       - |      35077044     34989944        -
+
+MS-6 : tranches en échec attendues 2.64 pour 2 <= n <= 16, 0.42 pour n >= 17, 4.4e-05 pour n >= 100 ; mesuré : aucune

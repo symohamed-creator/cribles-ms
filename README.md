@@ -41,6 +41,7 @@ Les fichiers `.txt`, `.log` et `.json` sont les sorties obtenues, gardées pour 
 | `4_familles`, `6_familles_et_colonnes_ouvertes`, `14`–`17` | familles polynomiales et exponentielles, colonnes ouvertes, loi de densité |
 | `7_corps_de_fonctions`, `18`, `20`, `23`, `polynomes_F3`, `50` | les mêmes questions dans F_q[t] |
 | `10`, `33`–`35` | le Brocard des rayons |
+| `51_escalier_fin` | l'escalier fin : un premier sur chaque rayon entre deux carrés consécutifs, colonnes vides des cribles (partie 4, encart III) |
 | `26_sophie_germain`, `22_artin_2_3_5` | Sophie Germain, la règle du 2, Artin |
 | `30`, `31`, `42`, `43` | Goldbach en colonnes, abc |
 | `addition_multiplication`, `duel_des_rayons`, `theoremes_generaux` | textes compagnons |

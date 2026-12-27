@@ -1,0 +1,64 @@
+tranches ]n², (n+1)²[ pour 2 <= n <= 299999
+
+1. Tranches dont un rayon est vide : 0
+
+2. Rayons qui n'ont qu'un premier dans leur tranche :
+   n =   2 : rayon +, seul premier 7
+   n =   2 : rayon -, seul premier 5
+   n =   3 : rayon +, seul premier 13
+   n =   3 : rayon -, seul premier 11
+   n =   4 : rayon +, seul premier 19
+   n =   5 : rayon +, seul premier 31
+   n =   5 : rayon -, seul premier 29
+   n =   7 : rayon +, seul premier 61
+   n =   8 : rayon -, seul premier 71
+   n =   9 : rayon +, seul premier 97
+   n =  14 : rayon -, seul premier 197
+
+3. Seuils : chaque rayon porte au moins m premiers dans chaque tranche à partir de n =
+   m =    1 : n = 2
+   m =    2 : n = 15
+   m =    3 : n = 22
+   m =    4 : n = 50
+   m =    5 : n = 56
+   m =   10 : n = 138
+   m =   20 : n = 290
+   m =   50 : n = 750
+   m =  100 : n = 1761
+   m =  200 : n = 3710
+   m =  500 : n = 9964
+   m = 1000 : n = 21214
+   m = 2000 : n = 44300
+
+4. Rayon le plus pauvre de chaque décade (comptes rapportés au nombre attendu) :
+         2 <= n < 10      : n =      9, rayon +, 1 premier pour 2.1 attendus (rapport 0.47)
+        10 <= n < 100     : n =     14, rayon -, 1 premier pour 2.7 attendus (rapport 0.37)
+       100 <= n < 1000    : n =    137, rayon +, 8 premiers pour 14.0 attendus (rapport 0.57)
+      1000 <= n < 10000   : n =   1015, rayon +, 56 premiers pour 73.3 attendus (rapport 0.76)
+     10000 <= n < 100000  : n =  13638, rayon -, 649 premiers pour 716.3 attendus (rapport 0.91)
+    100000 <= n < 300000  : n = 164216, rayon -, 6596 premiers pour 6837.3 attendus (rapport 0.96)
+
+5. Moyenne et variance des comptes d'un rayon, rapportées au nombre attendu :
+     1000 <= n < 10000  rayon + : moyenne 0.9998, variance 0.404
+     1000 <= n < 10000  rayon - : moyenne 1.0000, variance 0.407
+    10000 <= n < 100000 rayon + : moyenne 1.0000, variance 0.427
+    10000 <= n < 100000 rayon - : moyenne 1.0000, variance 0.432
+   100000 <= n < 300000 rayon + : moyenne 1.0000, variance 0.435
+   100000 <= n < 300000 rayon - : moyenne 1.0000, variance 0.436
+
+6. Marches p² → q² : premiers de chaque rayon, et compte minimal d'une tranche de la marche
+     2² →   3² : 1 tranche,  rayon +    1, rayon -    1, au moins 1 par rayon et par tranche
+     3² →   5² : 2 tranches, rayon +    2, rayon -    3, au moins 1 par rayon et par tranche
+     5² →   7² : 2 tranches, rayon +    3, rayon -    3, au moins 1 par rayon et par tranche
+     7² →  11² : 4 tranches, rayon +    7, rayon -    8, au moins 1 par rayon et par tranche
+    11² →  13² : 2 tranches, rayon +    5, rayon -    4, au moins 2 par rayon et par tranche
+    13² →  17² : 4 tranches, rayon +   10, rayon -   12, au moins 1 par rayon et par tranche
+    17² →  19² : 2 tranches, rayon +    5, rayon -    6, au moins 2 par rayon et par tranche
+    19² →  23² : 4 tranches, rayon +   13, rayon -   14, au moins 2 par rayon et par tranche
+    23² →  29² : 6 tranches, rayon +   24, rayon -   23, au moins 3 par rayon et par tranche
+    29² →  31² : 2 tranches, rayon +    7, rayon -    9, au moins 3 par rayon et par tranche
+    31² →  37² : 6 tranches, rayon +   28, rayon -   29, au moins 3 par rayon et par tranche
+    37² →  41² : 4 tranches, rayon +   22, rayon -   22, au moins 4 par rayon et par tranche
+   marches où un rayon a moins de q - p premiers : 0
+
+écrit : resultats/seuils.json

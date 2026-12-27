@@ -162,3 +162,15 @@ Ajout (après-midi) : `dispositions.py q p` mesure l'amplitude pour les p² disp
 - `4_familles/jumeaux.py` : jumeaux et cousins (lemme 5.8) — rayons opposés 6k − 1 et 6k + 1, produits 36k² − 1 et leurs colonnes modulo 12, marches de l'escalier (p + 1)/6 et (p + 2)/3, et confinement au MS-30. Vérifié sans exception sur 2 159 paires de jumeaux et 2 134 de cousins sous 200 000.
 - `3_regle_du_gardien/spectreH.py` : spectre exact à H fini (lemme 9.12.2) — diagonalise K_H pour le MS-30, montre que seule la symétrie miroir survit à H fini, mesure la levée des dégénérescences par conducteur (47 % de la valeur propre à H = 300, 1,4 % à H = 9 600) et la convergence vers le spectre asymptotique.
 - `5_triangle_et_test_de_la_roue/pascal_cercle.py` : le triangle et le cercle (lemmes 7.13.1 à 7.13.5) — le repliement d'une ligne sur r rayons comme évaluation aux racines de l'unité (formule de Ramus, vérifiée sur sept roues et cinq lignes), l'égalisation exponentielle des parts en cos^n(pi/r), le Frobenius j → 2j identifié au cycle du 2, et le nombre parfait comme case C(2^p, 2).
+
+## 51_escalier_fin — partie 4, encart III : l'escalier fin
+
+Conjecture F (un premier sur chaque rayon dans chaque tranche ]n², (n + 1)²[) et loi H (colonnes vides des cribles MS dans les tranches). Détail, durées et résultats dans `51_escalier_fin/LISEZMOI.md` ; `make` puis `make controle` dans le dossier.
+
+| Programme | Ce qu'il calcule | Usage |
+|---|---|---|
+| `premier_par_rayon.c` | le premier premier de chaque rayon dans chaque tranche, Miller–Rabin déterministe sur 64 bits : conjecture F pour 2 ≤ n < 10⁹ (nombres < 10¹⁸), aucun échec | `./premier_par_rayon 2 1e9` |
+| `tranches.c` | crible exact des tranches jusqu'à 9·10¹⁰ : premiers de chaque rayon, colonnes vides des MS-30, MS-210, MS-2310 et MS-30030 | `./tranches 1 3e5 tranches_3e5.bin` |
+| `seuils.py`, `colonnes.py`, `loi_colonnes.py` | seuils par rayon, derniers échecs des colonnes (316, 3 025, 68 730), loi e^(−1,2·λ) et ses prévisions | `python3 colonnes.py tranches_3e5.bin` |
+| `tiroirs.py`, `oppermann.py` | certificat par les tiroirs ; version d'Oppermann (moitiés de tranche) | `python3 tiroirs.py` |
+| `controle.py` | contrôles par des calculs indépendants | `python3 controle.py` |

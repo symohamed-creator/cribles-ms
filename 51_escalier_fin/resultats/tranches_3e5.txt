@@ -1,0 +1,9 @@
+# tranches 1 300000 : tranches ]n^2, (n+1)^2[ pour 1 <= n < 300000, nombres < 90000000000
+premiers comptes : 3722428991
+tranches (n >= 2) dont un rayon est vide : 0
+tranches (n >= 2) dont un rayon n'a qu'un premier : 2 3 4 5 7 8 9 14
+MS-30    (   8 colonnes) :      67 tranches (n >= 2) avec une colonne vide, la derniere en n = 316
+MS-210   (  48 colonnes) :    1159 tranches (n >= 2) avec une colonne vide, la derniere en n = 3025
+MS-2310  ( 480 colonnes) :   27001 tranches (n >= 2) avec une colonne vide, la derniere en n = 68730
+MS-30030 (5760 colonnes) :  299998 tranches (n >= 2) avec une colonne vide, jusqu'a la derniere tranche calculee (n = 299999)
+fichier : tranches_3e5.bin (299999 fiches)

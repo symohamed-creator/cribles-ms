@@ -1,0 +1,18 @@
+1. Primalité sur 64 bits (premier_par_rayon -t)
+  ok   entiers de 0 à 200 000 comparés au crible
+  ok   33 cas pièges et 60 000 entiers tirés sous 2^64, comparés au Miller–Rabin Python
+2. Premier premier de chaque rayon (premier_par_rayon -d)
+  ok   2 <= n < 5000 comparés au crible
+  ok   les 200 dernières tranches permises (nombres jusqu'à 18446744065119617025)
+3. Résumé de premier_par_rayon
+  ok   même sortie sur un cœur et sur tous les cœurs (2 <= n < 10^6)
+  ok   écarts records des décades 0 à 5 (16/7, 36/49, 138/122, 255/250, 478/469, 669/670)
+4. Crible des tranches (tranches)
+  ok   chaque fiche de 1 <= n < 2001 (comptes, rayons, colonnes vides, masques)
+  ok   découpage différent (1–30000 contre 1–17000 + 17000–30000), mêmes fiches
+  ok   π(9·10^8) = 46 009 215
+5. Valeurs de l'encart
+  ok   n = 14 : 197 est le seul premier du rayon - (199, 211, 223 sur le rayon +)
+  ok   MS-30 : 67 tranches en échec, la dernière en n = 316, colonne 17
+
+Tous les contrôles sont passés.

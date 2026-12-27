@@ -1,0 +1,20 @@
+moitiés de tranche où un rayon est vide, 2 <= n <= 20000 : 18
+   n =   2 : moitié basse, rayon +
+   n =   2 : moitié haute, rayon -
+   n =   3 : moitié basse, rayon +
+   n =   3 : moitié haute, rayon -
+   n =   4 : moitié haute, rayon +
+   n =   5 : moitié basse, rayon +
+   n =   5 : moitié haute, rayon -
+   n =   7 : moitié basse, rayon +
+   n =   8 : moitié haute, rayon -
+   n =   9 : moitié basse, rayon +
+   n =   9 : moitié haute, rayon -
+   n =  10 : moitié haute, rayon +
+   n =  14 : moitié haute, rayon -
+   n =  17 : moitié basse, rayon +
+   n =  18 : moitié basse, rayon -
+   n =  19 : moitié basse, rayon -
+   n =  23 : moitié basse, rayon -
+   n =  36 : moitié haute, rayon +
+14 tranches en échec : [2, 3, 4, 5, 7, 8, 9, 10, 14, 17, 18, 19, 23, 36]
