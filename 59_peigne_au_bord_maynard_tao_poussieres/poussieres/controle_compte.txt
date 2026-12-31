@@ -1,0 +1,7 @@
+N = 510510, ℓ = 2 : 64 cases (attendu 64)
+N = 510510, ℓ = 3 : 9 cases (attendu 9)
+N = 510510, ℓ = 5 : 5 cases (attendu 5)
+N = 510510, ℓ = 7 : 1 cases (attendu 1)
+N = 510510, ℓ = 11 : 1 cases (attendu 1)
+N = 510510, ℓ = 13 : 1 cases (attendu 1)
+42/42 égalités

@@ -1,0 +1,56 @@
+# Sorties du dossier peigne_bord (4.C.154), relevées le 31 décembre 2026
+# Machine : Ubuntu 24.04, 2 cœurs, Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (HiGHS), mpmath 1.3.0
+
+## Programmes linéaires en flottants (A = 2, atome en α₀ = 2, F connue sur ]−2, 2[)
+
+Minorants (primal, lp_bord_ipm.py A n L_p ; méthode intérieure de HiGHS) :
+primal_A2_n20_L16 (IPM): m ≥ 0.626802
+primal_A2_n20_L32 (IPM): m ≥ 0.638344   (3 s)
+primal_A2_n40_L32 (IPM): m ≥ 0.650428   (31 s)
+primal_A2_n20_L64 (IPM): m ≥ 0.642350   (45 s)
+primal_A2_n40_L64 (IPM): m ≥ 0.654393   (1024 s)
+primal_A2_n80_L32 (IPM): m ≥ 0.656574   (755 s)
+
+Majorants (dual, lp_bord.py dual A n L ; plans coupants, HiGHS) :
+dual_A2_n20_L16: m ≤ 0.668258
+dual_A2_n20_L32: m ≤ 0.668243  excès 1.85e-08  (67 s)
+dual_A2_n40_L16: m ≤ 0.667657  excès 8.18e-08  (136 s)
+dual_A2_n40_L24: m ≤ 0.667648  excès 8.22e-08  (471 s)
+
+Contrôle, atome hors du bord (A = 1,95, n = 20, L_p = 32) :
+lp_bord.py      : m ≥ 0.6882819936
+lp_platitude.py : m ≥ 0.6882819935824173  (programme de 4.C.119.5, 60 s)
+
+## Certificats exacts (certif_bord.py)
+
+primal : min A_r ≥ 2.000e-08, min c_k ≥ 9.21e-09 ; m*(2, 2) ≥ 5749689202063135/2^53 = 0.63834373 : VALIDE   (n = 20, L_p = 32)
+primal : min A_r ≥ 2.000e-08, min c_k ≥ 6.250e-10 ; m*(2, 2) ≥ 1464632539486113/2^51 = 0.65042751 : VALIDE   (n = 40, L_p = 32)
+primal : min A_r ≥ 2.000e-08, min c_k ≥ 3.125e-10 ; m*(2, 2) ≥ 2947122967689613/2^52 = 0.65439276 : VALIDE   (n = 40, L_p = 64)
+primal : min A_r ≥ 2.000e-08, min c_k ≥ 6.250e-10 ; m*(2, 2) ≥ 2956944768875009/2^52 = 0.65657363 : VALIDE   (n = 80, L_p = 32)
+dual   : ‖E‖ = 1.217e-05 < η/2 = 5e-05 ; m*(2, 2) ≤ 0.6677546159… : VALIDE   (n = 40, L = 16, η = 1/10000)
+Essais de marge sur le dual n = 40 : η = 1/3000 valide (borne 0.667982) ; η = 1/30000 et 10⁻⁶ refusés (‖E‖ ≥ η/2).
+
+Reconstruction : les certificats refaits depuis primal_A2_n40_L64.npy, primal_A2_n80_L32.npy et dual_A2_n40_L16.npy
+sont identiques octet pour octet aux fichiers fournis (sh reproduire.sh, environ 70 s).
+
+## Vérification autonome (verifie_bord.py, ne lit que les deux JSON)
+
+$ python3 verifie_bord.py certificat_primal_A2_n80_L32.json certificat_dual_A2_n40_L16.json
+minorant (n = 80, L_p = 32) : min A_r ≥ 2.00e-08, min c_k ≥ 6.25e-10 ; m*(2, 2) ≥ 2956944768875009/4503599627370496 = 0.65657363 : VALIDE
+majorant (n = 40, support [−16, 16]) : ‖E‖ = 1.217e-05 < η/2 = 5e-05 ; m*(2, 2) ≤ 0.667755 : VALIDE
+ENCADREMENT CERTIFIÉ : 0.656574 ≤ m*(2, 2) ≤ 0.667755
+code de sortie 0 ; une demi-minute
+(la même commande avec certificat_primal_A2_n40_L64.json donne 0.654393, en 31 s sur machine chargée)
+
+Essais de falsification (sur la paire n = 40, L_p = 64 et n = 40, L = 16) :
+- atome a₈₀ gonflé de 1/20 → minorant INVALIDE, ENCADREMENT CERTIFIÉ : ÉCHEC
+- h₀ relevé de 1/1000 → ‖E‖ = 1.012e-03 ≥ η/2, majorant INVALIDE, ENCADREMENT CERTIFIÉ : ÉCHEC
+
+## Forme des extrémales
+
+Mesure n = 80, L_p = 32 : densité nulle sur ]2 ; 2,8625[ ; atomes groupés près de 2 (0,657), 2,86–2,89 (0,245), 3,13 (0,090),
+3,98–4,00 (0,300), 4,88 (0,349), 5,14 (0,048), 5,98–5,99 (0,223), 6,85–6,89 (0,340), 7,99 (0,077), 8,85–8,89 (0,394).
+Mesure n = 40, L_p = 64 : densité nulle sur ]2 ; 2,9[ ; atomes > 0,03 en
+2,000 (0,654) ; 2,875 (0,132) ; 3,125 (0,062) ; 3,975 (0,055) ; 4,000 (0,207) ; 4,875 (0,098) ; 4,900 (0,033) ;
+5,125 (0,067) ; 5,975 (0,179) ; 6,600 (0,035) ; 6,800 (0,050) ; 6,900 (0,084) ; 7,975 (0,116).
+Fonction test n = 40 : H(0) = −1,2069 ; H(1) = 0,1013 ; max 0,5835 en α = 1,75 ; H(2) = 1/2 ; H ≤ 10⁻³ au-delà de 4,525.

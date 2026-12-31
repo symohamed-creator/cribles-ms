@@ -15,6 +15,8 @@ abstract: >-
   et de ses textes compagnons. Le dossier 58_reproductibilite contient les preuves assistées par ordinateur de
   l'article (théorèmes 6 et 6′ en arithmétique d'intervalles MPFR, certificats rationnels exacts du théorème du
   peigne caché), avec l'environnement exact, les commandes, les sorties de référence et leurs sommes SHA-256.
+  Le dossier 59_peigne_au_bord_maynard_tao_poussieres certifie le cas où l'atome est au bord (0,65657363 ≤
+  m*(2) ≤ 0,6677547) et contient les calculs des poids de Maynard–Tao et des poussières d'exposant ℓ.
 keywords:
   - nombres premiers
   - crible
