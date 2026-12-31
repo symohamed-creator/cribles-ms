@@ -1,0 +1,5 @@
+min P (grille 131072) = 0.000501111, max P = 195.321
+queue du facteur spectral au-delà du degré 799 : 6.054e-07
+‖E‖ = 3.083e-04  (doit être < η/2 = 0.0005)
+borne certifiée : m*(199/100, 2) ≤ 0.678576
+CERTIFICAT DUAL VALIDE

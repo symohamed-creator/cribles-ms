@@ -1,7 +1,9 @@
 {
   "title": "Les cribles MS : programmes",
   "upload_type": "software",
-  "description": "<p>Programmes qui produisent les mesures, tableaux et figures de l'article « Les cribles MS : les nombres premiers en colonnes » et de ses textes compagnons (dossier technique, Collatz vu depuis la racine, Addition et multiplication, note sur la règle du gardien). Les cribles MS rangent les entiers dans les colonnes d'une roue de largeur N = 2 × 3 × 5 × … (MS-6, MS-30, MS-210…). Les programmes en C et en Python mesurent variances et covariances entre colonnes (règle du gardien), loi de Legendre, jumeaux et Sophie Germain, Brocard des rayons, test de la roue, Goldbach en colonnes, et leurs analogues dans F_q[t]. Ce sont des observations sur des bornes finies.</p>",
+  "version": "1.0.0",
+  "publication_date": "2026-12-31",
+  "description": "<p>Programmes qui produisent les mesures, tableaux et figures de l'article « Les cribles MS : les nombres premiers en colonnes » et de ses textes compagnons (dossier technique, Collatz vu depuis la racine, Addition et multiplication, note sur la règle du gardien). Les cribles MS rangent les entiers dans les colonnes d'une roue de largeur N = 2 × 3 × 5 × … (MS-6, MS-30, MS-210…). Les programmes en C et en Python mesurent variances et covariances entre colonnes (règle du gardien), loi de Legendre, jumeaux et Sophie Germain, Brocard des rayons, test de la roue, Goldbach en colonnes, et leurs analogues dans F_q[t] ; ce sont des observations sur des bornes finies.</p><p>Le dossier 58_reproductibilite contient les preuves assistées par ordinateur de l'article : théorèmes 6 et 6′ (un P₃ dans chaque rayon du MS-6 et dans chaque colonne du MS-30), certifiés en arithmétique d'intervalles (g++ 13.3.0, MPFR 4.2.1, GMP 6.3.0), et théorème du peigne caché, prouvé par deux certificats rationnels exacts (0,59603760 ≤ m ≤ 0,678576) qu'un programme autonome revérifie en deux secondes. Pour chaque énoncé : sources, commande, environnement exact, sorties de référence et sommes SHA-256.</p>",
   "creators": [
     {
       "name": "Sy, Mohamed"
@@ -19,6 +21,9 @@
     "Hardy-Littlewood",
     "Collatz",
     "prime numbers",
-    "sieve"
+    "sieve",
+    "interval arithmetic",
+    "computer-assisted proof",
+    "linear programming certificate"
   ]
 }
