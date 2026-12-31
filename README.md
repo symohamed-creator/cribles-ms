@@ -12,7 +12,9 @@ Les programmes mesurent ce que ces colonnes disent des premiers : variances et c
 (règle du gardien), loi de Legendre, jumeaux et Sophie Germain, Brocard des rayons, test de la roue,
 Goldbach en colonnes, analogues dans les anneaux de polynômes F₂[x], F₃[x]…
 
-> Ce sont des observations sur des bornes finies : elles ne démontrent rien au-delà de ces bornes.
+> Ce sont pour la plupart des observations sur des bornes finies : elles ne démontrent rien au-delà de ces bornes.
+> Les exceptions sont les preuves assistées par ordinateur du dossier `58_reproductibilite`, qui certifient des
+> inégalités exactes (arithmétique d'intervalles, certificats rationnels).
 > Le statut de chaque résultat (démontré, classique, calculé, observé, conjecture) est donné dans l'article.
 
 ## Utilisation
@@ -48,6 +50,7 @@ Les fichiers `.txt`, `.log` et `.json` sont les sorties obtenues, gardées pour 
 | `55_mesure_exacte_et_loi_j` | la mesure exacte d'une poussière (jauge r (ln ln 1/r)^m : e^(−mγ) 𝔖_F, valeur déjà publiée par J. H. Cona dans l'espace des restes) et la loi J démontrée en partie : une forme, presque toutes les paires, moyenne de Gallagher, plafond, aucun plancher ; paires (p, p + h) jusqu'à 10¹⁰ (parties 4 et 9, encart VII) |
 | `56_loi_j_dans_fq` | F_q[T] : la poussière garde sa mesure exacte (e^(−γ) pour tout q), la loi J démontrée pour chaque paire (Sawin–Shusterman), la parité lue par le corps des constantes (Pellet, Carmon–Rudnick) ; crible complet de F_q[T] pour q = 3 à 13 (3,5 milliards de polynômes), Möbius des entiers jusqu'à 10¹⁰ (parties 9 et 11, encart VIII) |
 | `57_galois_et_godel` | Galois et Gödel : les colonnes d'un crible sont le groupe de Galois de ℚ(ζ_N), la poussière un groupe profini, une roue ne lit que les lois abéliennes (Kronecker–Weber) ; les fantômes de Hasse sont les entiers sans corps fini ; la roue comme codage de Gödel, les deux mondes de Selberg comme contre-modèles, les énoncés Π₁ et Π₂ de l'article, PRIMEGAME (parties 4, 7, 9 et 11, encart IX) |
+| `58_reproductibilite` | les preuves assistées par ordinateur de l'article : théorèmes 6 et 6′ (un P₃ dans chaque rayon du MS-6 et chaque colonne du MS-30, arithmétique d'intervalles MPFR) et théorème du peigne caché (deux certificats rationnels exacts et leur vérificateur autonome), avec l'environnement exact, les sorties de référence et les sommes SHA-256 |
 | `26_sophie_germain`, `22_artin_2_3_5` | Sophie Germain, la règle du 2, Artin |
 | `30`, `31`, `42`, `43` | Goldbach en colonnes, abc |
 | `addition_multiplication`, `duel_des_rayons`, `theoremes_generaux` | textes compagnons |

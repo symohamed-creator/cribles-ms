@@ -1,0 +1,1 @@
+666 premiers de 7 a 4999 : 0 echec(s) pour A1..A6

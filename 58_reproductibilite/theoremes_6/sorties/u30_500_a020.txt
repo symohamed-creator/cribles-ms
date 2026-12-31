@@ -1,0 +1,9 @@
+Λ = 500 (X ≥ e^Λ), mode 3, umin = 0.040, w = 191 : ln z(Λ) ≤ 100.000000, u_top = 0.200000, 806 blocs en u ; q ≤ 7,5 X + 1
+  A      ≥ 10.52715477   (ln X · V(z))
+  B_I    ≤ 9.4366e-05   (premiers 191 ≤ ℓ < 10^7, α = 0.19974)
+  B_II   ≤ 6.3884e-03 + 3.4961e-107   (10^7 ≤ ℓ < X^umin ; pire δ_j = 1.210e-04)
+  B_III  ≤ 0.56633506   (K1' 0.0000, K2' 0.4237, K3' 0.1427) ; Abel ≤ 1.7383e-03 (η ≤ 5.000e-04)
+  2^(π(w)−3)·ln X/X ≤ 1.958e-203
+  partie S : ln X · S(A,z)/X ≥ 9.95259866   (S/(X·V(z)) ≥ 0.9454)
+  partie U : (ln X/2) · Σ S(A_r,z)/X ≤ 7.63490297   (dont Abel 2.001e-04 ; 553 blocs, u_y ≤ 0.602687) ; carrés ≤ 9.300e-42
+  ln X · W/X ≥ 2.31769568 (W/(X·V(z)) ≥ 0.2202) pour tout X ≥ e^500 → positif (certifié)

@@ -1,14 +1,23 @@
 cff-version: 1.2.0
-message: "Pour citer ces programmes, citez l'article « Les cribles MS » et ce dépôt."
+message: "Pour citer ces programmes, citez l'article « Les cribles MS » et ce dépôt (version et DOI Zenodo)."
 title: "Les cribles MS : programmes"
 type: software
+version: "1.0.0"
+date-released: "2026-12-31"
 authors:
   - family-names: Sy
     given-names: Mohamed
     email: mohamedeosy@gmail.com
 license: MIT
 repository-code: "https://github.com/symohamed-creator/cribles-ms"
+abstract: >-
+  Programmes des mesures, tableaux et figures de l'article « Les cribles MS : les nombres premiers en colonnes »
+  et de ses textes compagnons. Le dossier 58_reproductibilite contient les preuves assistées par ordinateur de
+  l'article (théorèmes 6 et 6′ en arithmétique d'intervalles MPFR, certificats rationnels exacts du théorème du
+  peigne caché), avec l'environnement exact, les commandes, les sorties de référence et leurs sommes SHA-256.
 keywords:
   - nombres premiers
   - crible
   - cribles MS
+  - arithmétique d'intervalles
+  - preuve assistée par ordinateur

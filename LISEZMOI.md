@@ -238,3 +238,21 @@ Théorème X (Galois : les colonnes du MS-N sont le groupe de Galois de ℚ(ζ_N
 | `selberg.c` | les deux mondes 1 + λ et 1 − λ jusqu'à 10⁸ : mêmes poids pour les multiples de d à 0,34 % près (d ≤ 1 000), poids 0 et 11 522 910 pour les premiers | `./selberg 100000000 1000` |
 | `calcul.py` | groupes des colonnes, Eisenstein, gardiens 6ℓ + 1, fantômes des 71 marches jumelles, Frobenius dans F₉, Gauss, Legendre, ψ, codage de Gödel, PRIMEGAME | `python3 calcul.py` |
 | `controle.py` | 5 864 contrôles indépendants | `python3 controle.py` |
+
+## 58_reproductibilite — les preuves assistées par ordinateur de l'article (dossier technique, 4.C.153)
+
+Pour chaque énoncé qui repose sur un calcul : sources, commande, durée, sorties de référence, environnement exact
+(`ENVIRONNEMENT.txt` : Ubuntu 24.04.5, g++ 13.3.0, MPFR 4.2.1, GMP 6.3.0, Python 3.13.18, numpy 2.5.3, scipy 1.18.1,
+mpmath 1.3.0) et sommes SHA-256 de tous les fichiers (`SHA256SUMS.txt`, vérifiables par `sha256sum -c SHA256SUMS.txt`).
+Détail dans `58_reproductibilite/README.md`.
+
+| Dossier | Énoncé | Usage | Durée | Résultat |
+|---|---|---|---|---|
+| `theoremes_6/` | théorèmes 6 (MS-6) et 6′ (MS-30) : un P₃ dans chaque rayon, puis dans chaque colonne | `./reproduire.sh` (compile avec `g++ -O2 -ffp-contract=off`, relance les 18 certificats, compare à `sorties/`) | 13 min sur 2 cœurs | 0 échec ; sorties identiques à l'archive |
+| `peigne_cache/` | théorème du peigne caché : 0,593 ≤ m ≤ 0,710 | `python3 verifie_certificats.py` (relit les deux certificats JSON, sans programme linéaire ni FFT) | 2 s | 0,59603760 ≤ m*(1,99 ; 2) ≤ 0,678576, en rationnels exacts |
+| `lemme_83_4/` | sommes A₁ à A₆ de la famille de Γ₁(3) (lemmes 83.4 et 83.19) | `gcc -O3 -o gamma13_verif gamma13_verif.c && ./gamma13_verif 5 5000 > gamma13_sums.txt && python3 gamma13_check.py` | 30 s | 666 premiers, 0 échec |
+| `proposition_3/` | proposition 3 sous la forme du corollaire 151.3 (totaux de Hurwitz par classe mod 6) | `gcc -O2 -o h12 h12.c && ./h12 130000 > h12.bin && python3 prop3_verif.py 32000` | 1 min | 31 998 égalités, 0 échec |
+| `proposition_75_3/` | identité exacte et majoration du reste de la proposition 75.3 | `python3 p753_verif.py` | 1 s | vérifiées à 40 chiffres |
+
+Pour reconstruire les certificats du peigne caché à partir des programmes linéaires : `python3 run_lp199.py`
+(13 min, HiGHS), puis `python3 certif_primal199.py primal_x.npy` et `python3 certif_dual199.py dual_h.npy 1 1000` (2 s en tout ; les deux JSON reconstruits sont identiques aux fichiers fournis).

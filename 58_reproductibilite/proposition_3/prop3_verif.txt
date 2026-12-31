@@ -1,0 +1,2 @@
+Kronecker–Hurwitz, n < 2000 : échecs 0
+corollaire 151.3 : 31998 égalités (n multiple de 6, n ≤ 32000, six classes), échecs 0
