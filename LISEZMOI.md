@@ -256,3 +256,18 @@ Détail dans `58_reproductibilite/README.md`.
 
 Pour reconstruire les certificats du peigne caché à partir des programmes linéaires : `python3 run_lp199.py`
 (13 min, HiGHS), puis `python3 certif_primal199.py primal_x.npy` et `python3 certif_dual199.py dual_h.npy 1 1000` (2 s en tout ; les deux JSON reconstruits sont identiques aux fichiers fournis).
+
+## 59_peigne_au_bord_maynard_tao_poussieres — dossier technique, 4.C.154 à 4.C.156 : peigne caché au bord, poids de Maynard–Tao, poussières d'exposant ℓ
+
+Même environnement que `58_reproductibilite` ; sommes SHA-256 de tous les fichiers dans `SHA256SUMS.txt`.
+Détail dans `59_peigne_au_bord_maynard_tao_poussieres/README.md`.
+
+| Dossier | Énoncé | Usage | Durée | Résultat |
+|---|---|---|---|---|
+| `peigne_bord/` | théorème 154.2 : masse maximale d'un atome de F en α = 2 quand F = δ₀ + min(\|α\|, 1) est connue sur ]−2, 2[ | `sh reproduire.sh` (vérifie les deux certificats JSON, les refait depuis les solutions flottantes et les compare octet pour octet) | 1 min | 0,65657363 ≤ m*(2) ≤ 0,6677547, en rationnels exacts |
+| `maynard_tao/` | proposition 155.1 : le poids de Selberg de dimension 2 est l'optimum exact de la classe de Maynard–Tao | `python3 mt_selberg.py && python3 mt_trois.py` | 6 s | minimum égal à 1/G₂(R) à 10⁻¹⁵ près pour R ≤ 1 000 |
+| `poussieres/` | théorème 156.1 : poussières de a^ℓ ≡ 1 et courses E_ℓ = π(x ; ℓ, 1) − li(θ(x))/(ℓ − 1) | `gcc -O2 -o dust_ell dust_ell.c -lm && ./dust_ell 1e10 400` | 8 min | A(x) > 0 sur [11, 10¹⁰] ; part positive de E_ℓ de 1,74 % (ℓ = 5) à 19,5 % (ℓ = 13) |
+
+Le minorant du peigne caché vaut aussi pour A = 1,99 : il relève celui de `58_reproductibilite/peigne_cache/`
+(0,59603760) à 0,65657363. Pour refaire les programmes linéaires : `python3 lp_bord_ipm.py 2.0 80 32` (13 min) et
+`python3 lp_bord.py dual 2.0 40 16` (2 min), puis `certif_bord.py` (moins d'une minute).
